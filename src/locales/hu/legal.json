@@ -1,0 +1,401 @@
+{
+  "privacy": {
+    "metadata": {
+      "title": "Adatvédelmi tájékoztató | Changemappers",
+      "description": "Hogyan gyűjti, használja, védi és törli a Changemappers a személyes adatokat."
+    },
+    "title": "Adatvédelmi tájékoztató",
+    "effective": "Hatályos: 2026-12-03 | Verzió: 1.0",
+    "backHome": "Vissza a főoldalra",
+    "sections": [
+      {
+        "heading": "1. Ki kezeli az adataidat",
+        "paragraphs": [
+          "A Changemappers adatkezelője Incze Gáspár, Magyarországon élő magánszemély. A Changemappers jelenleg nem cég, alapítvány, egyesület vagy más bejegyzett szervezet. Adatvédelmi kérdésekkel, kérelmekkel vagy aggályokkal a changemappers@pm.me címen lehet kapcsolatba lépni. Ha az email-kézbesítés nem működik, használd az alkalmazáson belüli Feedback gombot, és kezdd az üzenetet azzal, hogy \"adatvédelmi kérelem\" vagy \"feltételezett incidens\", hogy az üzemeltető adatvédelmi joggyakorlási kérelemként tudja kezelni."
+        ]
+      },
+      {
+        "heading": "2. Adatvédelmi megközelítésünk",
+        "paragraphs": [
+          "A Changemappers adatvédelemre épülő közösségi platform. Csak azokat az adatokat gyűjtjük, amelyek fiókokhoz, közösségi funkciókhoz, biztonsági kontrollokhoz és a szolgáltatás megbízható működéséhez szükségesek. Nem adunk el személyes adatot, nem építünk hirdetési profilokat, és nem használunk harmadik fél általi marketingkövetőket."
+        ]
+      },
+      {
+        "heading": "3. Milyen adatokat gyűjtünk",
+        "bullets": [
+          "Fiókadatok: email-cím, megjelenített név, hitelesítési adatok, kétfaktoros hitelesítési adatok (titkosított hitelesítőalkalmazás-kulcs és hash-elt helyreállító kódok), valamint alapvető profiladatok.",
+          "Profil- és közösségi adatok: hely, helypontossági szint, térkép-láthatóság, névmások, bemutatkozás, készségek, értékek, érdeklődések, szándékok, elérhetőség, ügyek, RDG fókusz és közösségi részvétel, ha ezeket megadod. Te döntesz a profilod helypontosságáról és arról, hogy megjelensz-e a térképen; a pontos koordináták megadása nem kötelező, a térképes megjelenítés alapértelmezetten ki van kapcsolva.",
+          "Összekapcsolási beállítások: szerepek, ajánlatok, igények vagy tanulási irányok, elérhetőségi mód, valamint szándék- és határjelzések, amelyeket csak akkor használunk, ha az összekapcsolás vagy az ajánlások engedélyezve vannak.",
+          "Esetlegesen érzékeny, önkéntesen megadott adatok: egyes opcionális profilmezők vagy tartalmak GDPR szerinti különleges adatot fedhetnek fel. Ilyen adatot nem kérünk kötelezően, és ahol különleges adat kezelése történik, kifejezett hozzájárulásra támaszkodunk.",
+          "Felhasználói tartalom: bejegyzések, hozzászólások, üzenetek, események, térképek, canvas-elemek, közösségi ötletek és szavazatok, kutatási küldetések kérdései, tagságai, eredményei és hivatkozásai, hálózati tagságok és visszatekintések, meghívókampányok nyilvántartásai, a Jelenségek mentett nézetei, megosztási engedélyei és importtevékenységei, visszajelzések, coaching- vagy munkamenet-tartalmak, jelentések és más általad létrehozott vagy beküldött tartalmak.",
+          "Tanulási adatok: ha a tanulási központot használod, a kurzusokra való beiratkozásaid, a leckék haladása, a feladatbeadások (a szabad szöveges válaszokkal együtt), az értékelő visszajelzései és pontszámai, a csoportbeosztásod és a teljesítési tanúsítványok, valamint – ha kurzuskészítő vagy – az általad írt kurzustartalom.",
+          "Preferenciaadatok: adatvédelmi beállítások, hozzájárulások, kommunikációs preferenciák és funkciószintű kontrollok.",
+          "Technikai adatok: IP-címek, böngésző, eszközinformáció, biztonsági naplók, hibatelemetria és használati események, amelyek a stabil és biztonságos működéshez kellenek."
+        ]
+      },
+      {
+        "heading": "4. Sütik és helyi tárolás",
+        "paragraphs": [
+          "Alapvető sütiket, helyi tárhelyet és munkamenet-tárhelyet használunk bejelentkezési munkamenetekhez, regisztráció folytatásához, nyelvi és téma-beállításokhoz, cookie-hozzájáruláshoz, piszkozat-helyreállításhoz, visszavonási előzményekhez és munkamenetenkénti analitikai deduplikációhoz. Az ideiglenes regisztráció-folytatási sütik HttpOnly jelölésűek, nem tartalmazzák a jelszavadat vagy profilválaszaidat, és a regisztráció befejezésekor vagy lejáratakor törlődnek. Az opcionális analitika csak hozzájárulás után fut, és a böngészős deduplikációs kulcsa törlődik az analitikai hozzájárulás visszavonásakor. Nem használunk marketingsütiket vagy webhelyek közötti követő sütiket."
+        ]
+      },
+      {
+        "heading": "5. Miért használjuk az adataidat",
+        "paragraphs": [
+          "Személyes adatot fiókok létrehozására és kezelésére, közösségi és együttműködési funkciókra, kurzusok megtartására, magyarázható ajánlásokra, adatvédelmi és biztonsági beállításokra, visszaélések megelőzésére, támogatási kérelmek kezelésére és megbízhatóság javítására használunk. A jogalap lehet hozzájárulás, szerződés teljesítése, jogos érdek a biztonságban és a platform működtetésében, illetve jogi kötelezettség. A 15. szakasz minden tevékenységhez megadja a jogalapot."
+        ]
+      },
+      {
+        "heading": "6. Tárhely és adatfeldolgozók",
+        "paragraphs": [
+          "A szolgáltatáshoz Hetzner tárhelyet, Upstash Redis rate-limit tárolást, Sentry hibajelentést és monitorozást (az üzemeltető kapcsolja be; a böngészős hibajelentésekből eltávolítjuk a személyes adatokat, például az email-címeket, tokeneket és sütiket; a szerveroldali hibajelentéseket az alapértelmezett személyes adatok, például IP-címek vagy sütik nélkül küldjük), Brevo tranzakciós emailküldési szolgáltatást, Cloudflare DNS/cache/biztonsági és hálózati védelmet használunk. Mailgun csak későbbi bevezetés esetén lehet tranzakciós email feldolgozó. EGT-n kívüli adattovábbításnál szolgáltatói adatfeldolgozási megállapodásokra (DPA) és szükség esetén általános adatvédelmi kikötésekre (Standard Contractual Clauses) támaszkodunk."
+        ]
+      },
+      {
+        "heading": "7. Térképek és helykeresés (OpenStreetMap)",
+        "paragraphs": [
+          "A térképek és a városkeresés az OpenStreetMap Foundation (OSMF) szolgáltatásait használják; az OSMF az Egyesült Királyságban működik. Az OSMF az itt leírt korlátozott technikai adatok önálló címzettje, nem az adatfeldolgozónk, és saját adatvédelmi szabályzata szerint kezeli azokat (https://osmfoundation.org/wiki/Privacy_Policy)."
+        ],
+        "bullets": [
+          "Térképcsempék: amikor térképet jelenítünk meg (a felfedezőtérkép, valamint a jelzések és társadalmi problémák oldalain lévő térkép), a böngésződ közvetlenül az OSMF csempeszervereitől kéri le a térképképeket a tile.openstreetmap.org címen. Az OSMF ezért megkapja az IP-címedet, a böngésző- és eszközadataidat (user agent), oldalunk címét hivatkozóként (a származási helyre csökkentve), valamint a csempék koordinátáit, amelyek a megtekintett térképterületet tükrözik. Ezek a kérések nem tartalmazzák a fiókadataidat, és nem haladnak át a szervereinken.",
+          "Város- és helykeresés: amikor egy város- vagy helymezőbe gépelsz (például regisztrációkor, illetve profil, esemény, közösség, pitch, önkéntes lehetőség, jelzés vagy társadalmi probléma szerkesztésekor), a böngésződ a beírt szöveget közvetlenül az OSMF Nominatim keresőszolgáltatásának küldi a nominatim.openstreetmap.org címen, az IP-címeddel és a böngészőadataiddal együtt, és megkapja a találati helyeket. Nem adunk fiókazonosítót ezekhez a kérésekhez. A végül kiválasztott helyet mi tároljuk, ahogy a tájékoztató többi része leírja.",
+          "Forrásmegjelölés és licenc: a térképadatok © OpenStreetMap contributors, és az Open Database License (ODbL) alatt érhetők el (https://www.openstreetmap.org/copyright). A forrásmegjelölés minden térképen látható.",
+          "Használat és jogalap: ezeket a szolgáltatásokat kizárólag interaktív térképek megjelenítésére és az általad keresett helyek megkeresésére használjuk, a böngésződön keresztül. Az OSMF használati szabályzatai korlátozzák a nagy terhelésű használatot és szolgáltatásonként feltételeket szabnak, ezért a jövőben szolgáltatót válthatunk, és ebben az esetben frissítjük ezt a tájékoztatót. A térképek megjelenítéséhez és a helykereséshez fűződő jogos érdekünkre támaszkodunk (GDPR 6. cikk (1) bekezdés f) pont)."
+        ]
+      },
+      {
+        "heading": "8. Beágyazott harmadik felek szolgáltatásai",
+        "paragraphs": [
+          "Egyes funkciók más szervezetek szolgáltatásait töltik be vagy ágyazzák be. Használatukkor a böngésződ közvetlenül ezekhez a szolgáltatásokhoz kapcsolódik, amelyek megkapják az IP-címedet és a böngészőadataidat, és saját adatvédelmi szabályzatuk szerint kezelik azokat. Önálló címzettek, nem az adatfeldolgozóink. Csak akkor töltjük be őket, ha a funkciót használod, kivéve, ahol lent másként jelezzük."
+        ],
+        "bullets": [
+          "Videóbeszélgetés (Jitsi): videószoba megnyitásakor a meet.jit.si címen elérhető Jitsi Meet szolgáltatás betöltődik az oldalon (üzemeltetője a 8x8, Inc., Egyesült Államok; a Changemappers üzemeltetője más Jitsi szervert is beállíthat). A Jitsi szervernek átadjuk a megjelenített nevedet és a szoba nevét; a fiókod e-mail-címét nem küldjük el. Az általad küldött hang és videó is erre a szerverre kerül.",
+          "YouTube (Google): a YouTube-videók, köztük a regisztrációs oldal bemutatkozó videója is, minden oldalon csak a lejátszás gombra kattintás után töltődnek be. Addig semmilyen kérés nem megy a YouTube-nak vagy a Google-nek, bélyegkép helyett helyi helyőrző jelenik meg. A kattintás után a Google megkapja az IP-címedet és a böngészőadataidat, a videó pedig a fokozott adatvédelmű youtube-nocookie.com tartományból játszódik le. A tagok által a bejegyzésekben megosztott videók más videóplatformokról is származhatnak, például a Vimeóról, a Dailymotionról, az Odyseeről, a Wistiáról, az Internet Archive-ról vagy a Wikimedia Commonsról; ezek kattintás nélkül is betöltődnek: az adott platform lejátszója már a bejegyzés megjelenésekor betöltődik.",
+          "Rajztábla (diagrams.net): a rajztábla megnyitáskor az embed.diagrams.net szerkesztőjét ágyazza be, amelyet a JGraph Ltd (Egyesült Királyság) üzemeltet. A rajzod a böngésződben cserél adatot a beágyazott szerkesztővel.",
+          "World Monitor: a World Monitor oldal a worldmonitor.app szolgáltatást ágyazza be, amely az oldal megnyitásakor megkapja az IP-címedet és a böngészőadataidat.",
+          "Rádió és hang: a rádióadókat az üzemeltető által beállított címekről streameljük, egyes adók a SoundCloud lejátszót (w.soundcloud.com) használják, amely csak a lejátszás megnyomása után töltődik be.",
+          "Külső média és hivatkozások: a bejegyzések és profilok más weboldalakon tárolt képeket, médiát vagy hivatkozásokat tartalmazhatnak. A böngésződ ezeket a képeket és médiát közvetlenül azokról a szerverekről tölti le, amelyek látják az IP-címedet. A követett hivatkozások elhagyják a Changemappers oldalt, és az általad meglátogatott webhelyek szabályzata vonatkozik rájuk.",
+          "Fediverzum (ActivityPub): a föderáció alapértelmezetten ki van kapcsolva. Ha bekapcsolod, az általad kiválasztott nyilvános tartalmat más fediverzum-szerverekre juttatjuk el, amelyek üzemeltetői önálló adatkezelők, és saját szabályaik szerint másolhatják vagy megőrizhetik azt; mi nem tudjuk visszavonni a rendszereikből."
+        ]
+      },
+      {
+        "heading": "9. Megosztás és adattovábbítás",
+        "paragraphs": [
+          "Nem adjuk el a személyes adatokat. Adatot csak akkor osztunk meg, ha ez a szolgáltatás nyújtásához, jogszabály betartásához, felhasználók vagy a platform védelméhez, illetve a láthatósági döntéseid teljesítéséhez szükséges. A nyilvános tartalom és nyilvános profilmezők a beállítások szerint láthatók lehetnek. Az adatfeldolgozóinkon (6. szakasz), az OpenStreetMap szolgáltatásokon (7. szakasz) és a beágyazott harmadik felek szolgáltatásain (8. szakasz) kívül nem küldjük el a személyes adataidat harmadik feleknek saját céljaikra."
+        ]
+      },
+      {
+        "heading": "10. Nyilvános hozzájárulások és nyílt adatok",
+        "paragraphs": [
+          "A Changemappers egyes területei közérdekű tanulást és térképezést támogatnak. A kutatási küldetések eredményei, valamint a Jelenségek adatkészletei és mentett nézetei csak az általad választott közzétételi és megosztási beállításoknak, illetve az adatkészlet érzékenységi besorolásának megfelelő közönség számára jelennek meg. A nyilvános hozzájárulások társadalmi hatású célból összesített vagy nyílt adatkészletekbe kerülhetnek, ha ezt a kapcsolódó megosztási beállítás lehetővé teszi."
+        ]
+      },
+      {
+        "heading": "11. Tanulási központ",
+        "paragraphs": [
+          "Amikor beiratkozol egy kurzusra, a beiratkozásodat, a leckék haladását, a feladatbeadásaidat (a szabad szöveges válaszokkal együtt), az értékelő visszajelzéseit és pontszámait, a csoportbeosztásodat és a teljesítési tanúsítványokat kezeljük a kurzus megtartása, a haladásod követése és a teljesítés igazolása érdekében. A beadásokat a kurzus készítője átnézheti. A letöltött tanúsítvány a megjelenített nevedet, a kurzust és egy QR-kódot mutat.",
+          "A kurzuskatalógus általad kurzuskészítőként írt tartalma hozzád van rendelve, amíg nem törlöd, illetve amíg a fiókodat nem törlik. A fiók törlésekor a beiratkozásaid, a leckék haladása, a beadások és a tanúsítványok törlődnek, az általad létrehozott kurzusok leválnak rólad, és a bennük általad írt szöveg eltávolításra kerül."
+        ]
+      },
+      {
+        "heading": "12. Megőrzés",
+        "paragraphs": [
+          "Személyes adatot addig őrzünk, amíg a fiók aktív, vagy amíg a jelen tájékoztatóban leírt célokhoz szükséges. A bejelentkezett használat frissíti a fiókaktivitás időpontját. 180 nap inaktivitás után a profilt inaktívnak jelöljük, majd 30 napos exportálási türelmi időt tartunk. Ha ezalatt sincs aktivitás, a fiók és a személyes adatok az utolsó aktivitás után 210 nappal törlődnek. Biztonsági és technikai naplók 90 nap után törlődnek vagy anonimizálódnak, hacsak visszaélési, biztonsági vagy jogi okból hosszabb megőrzés nem szükséges."
+        ]
+      },
+      {
+        "heading": "13. Fióktörlés",
+        "paragraphs": [
+          "Bármikor kérheted a fiók törlését. A törlés az aktív rendszerekből eltávolítja vagy anonimizálja a személyes adatokat, a biztonsági, jogi megfelelési vagy mentési célú korlátozott megőrzés, illetve a közösségi integritás fenntartásához nem azonosítható formában megőrzendő nyilvántartások kivételével.",
+          "A gyakorlatban a fiók törlésekor törlődnek a tagságok, az ötletekre leadott szavazatok, a tanulási adatok, a kétfaktoros hitelesítési adatok, a Jelenségek mentett nézetei és a megosztási engedélyek, a megosztott terekben általad létrehozott tartalom – például ötletek, hozzászólások, kutatási szövegek, hálózati visszatekintések és kurzustartalom – pedig anonimizálódik."
+        ]
+      },
+      {
+        "heading": "14. GDPR szerinti jogaid",
+        "paragraphs": [
+          "Hozzáférhetsz az adataidhoz, kérheted a pontatlan adatok helyesbítését, a törlést, az adatkezelés korlátozását vagy tiltakozhatsz ellene, visszavonhatod a hozzájárulást, és hordozható másolatot kérhetsz.",
+          "Először használd az alkalmazáson belüli eszközöket profilmódosításra, adatvédelmi és láthatósági beállításokra, az összekapcsolásból való kilépésre, adatexportra és fióktörlésre. A changemappers@pm.me címet csak azokhoz a joggyakorlási kérelmekhez használd, amelyeket nem tudsz önkiszolgáló módon intézni. Ha az email-kézbesítés nem működik, használd az alkalmazáson belüli Feedback gombot, és kezdd az üzenetet azzal, hogy \"adatvédelmi kérelem\". A kérelmeket 3 munkanapon belül visszaigazoljuk és 30 napon belül válaszolunk, hacsak a GDPR 12. cikk (3) bekezdése hosszabbítást nem tesz lehetővé, amelyről ez esetben értesítünk.",
+          "Ha aggályod van azzal kapcsolatban, hogyan kezeljük a személyes adataidat, kérjük, először írj a changemappers@pm.me címre. 14 napon belül válaszolunk, és megpróbáljuk az ügyet veled közvetlenül rendezni. Ha ez nem vezet eredményre, közvetítést (mediációt) kínálunk olyan közvetítővel, akit te és mi közösen választunk, és ha személynek vagy a közösségnek okozott sérelemről van szó, helyreállító gyakorlatot, vagyis független facilitátor által vezetett kört vagy konferenciát. Emellett panaszt is tehetsz a Nemzeti Adatvédelmi és Információszabadság Hatóságnál (NAIH, naih.hu) vagy a lakóhelyed, a munkahelyed vagy a feltételezett jogsértés helye szerinti felügyeleti hatóságnál (GDPR 77. cikk), és megmarad a hatékony bírósági jogorvoslathoz való jogod is (GDPR 78–79. cikk)."
+        ]
+      },
+      {
+        "heading": "15. Jogalapok és adatkezelési térkép",
+        "table": {
+          "headers": [
+            "Adatkezelés",
+            "Cél",
+            "GDPR jogalap"
+          ],
+          "rows": [
+            [
+              "Fiók- és azonosságkezelés",
+              "Fiók létrehozása, hitelesítése és adminisztrációja",
+              "Szerződés teljesítése (6(1)(b))"
+            ],
+            [
+              "Kétfaktoros hitelesítés",
+              "Fiókok védelme hitelesítőalkalmazás beállításával és egyszer használatos helyreállító kódokkal; adminisztrátorok és moderátorok számára kötelező.",
+              "Jogos érdek a fiókok biztonságában (6(1)(f)); jogi kötelezettség a hozzáférés védelmére (6(1)(c))"
+            ],
+            [
+              "Közösségi ötletek és szavazás",
+              "Lehetővé teszi a tagoknak közösségi ötletek javaslatát, megvitatását és rangsorolását.",
+              "Szerződés teljesítése a beküldött tartalomra (6(1)(b)); jogos érdek a közösségi prioritások meghatározásában (6(1)(f))"
+            ],
+            [
+              "Kutatási küldetések",
+              "Időben behatárolt kutatási küldetések lebonyolítása tagsággal, eredményekkel, hivatkozásokkal és opcionális közzététellel.",
+              "Hozzájárulás a részvételhez és a közzétételhez (6(1)(a)); jogos érdek a küldetések adminisztrációjában (6(1)(f))"
+            ],
+            [
+              "Ernyőhálózatok",
+              "Lehetővé teszi szervezetek számára hálózatok létrehozását tagsággal, visszatekintésekkel és összesített állapotnézetekkel.",
+              "Jogos érdek a hálózatok koordinációjában (6(1)(f)); szerződés teljesítése a beküldött tartalomra (6(1)(b))"
+            ],
+            [
+              "Meghívókampányok",
+              "Meghívási csoportok kezelése és a bevezetés mérése.",
+              "Jogos érdek (6(1)(f))"
+            ],
+            [
+              "Jelenségek mentett nézetei és megosztása",
+              "Jelenségek-adatkészletek és nézetek mentése, megtekintése és megosztása az általad választott közönséggel.",
+              "Jogos érdek (6(1)(f)); hozzájárulás a kifejezett megosztáshoz (6(1)(a))"
+            ],
+            [
+              "Tanulási központ",
+              "Kurzusok megtartása, haladás követése, beadások értékelése és a teljesítés igazolása tanúsítványokkal.",
+              "Szerződés teljesítése a beiratkozott tanulásra és a beadott feladatokra (6(1)(b)); jogos érdek a kurzusadminisztrációban és a teljesítés igazolásában (6(1)(f))"
+            ],
+            [
+              "Térképek és helykeresés (OpenStreetMap)",
+              "Térképcsempék megjelenítése és az általad keresett helyek megkeresése az OSMF szolgáltatásain keresztül.",
+              "Jogos érdek (6(1)(f))"
+            ],
+            [
+              "Beágyazott harmadik felek szolgáltatásai",
+              "Videóbeszélgetések, videók, a rajztábla, a World Monitor, a rádió és a megnyitni választott külső média megjelenítése; önkéntes föderáció.",
+              "Jogos érdek (6(1)(f)); hozzájárulás az önkéntes föderációhoz (6(1)(a))"
+            ],
+            [
+              "Profilmegjelenítés és láthatóság",
+              "Profilmezők megjelenítése a választott láthatóság szerint",
+              "Szerződés teljesítése; hozzájárulás opcionális nyilvános láthatósághoz"
+            ],
+            [
+              "Opcionális profilmezők és preferenciák",
+              "Opcionális mezők, például névmások, bemutatkozás, készségek, értékek, érdeklődések, ügyek, szándékok, elérhetőség és preferenciák tárolása",
+              "Hozzájárulás (6(1)(a))"
+            ],
+            [
+              "Összekapcsolási és ajánló funkciók",
+              "Opcionális ajánlások készítése profil- és aktivációs adatokból",
+              "Hozzájárulás; különleges adatnál kifejezett hozzájárulás"
+            ],
+            [
+              "Biztonsági, csalás- és visszaélés-ellenes monitorozás",
+              "Kockázatkezelés és platformvédelem",
+              "Jogos érdek; jogi kötelezettség"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "16. Megőrzés adatkategóriánként",
+        "table": {
+          "headers": [
+            "Kategória",
+            "Megőrzés",
+            "Ok"
+          ],
+          "rows": [
+            [
+              "Fiókprofil és beállítások",
+              "Fióktörlésig vagy anonimizálásig",
+              "Szolgáltatási folytonosság és felhasználói nyilvántartás"
+            ],
+            [
+              "Kétfaktoros hitelesítési adatok",
+              "Amíg ki nem kapcsolod, vagy amíg a fiókodat nem törlik",
+              "Fiókbiztonság"
+            ],
+            [
+              "Tanulási nyilvántartások",
+              "A beiratkozás megszüntetéséig, törlésig vagy a fiók törléséig",
+              "Kurzusmegtartás és a teljesítés igazolása"
+            ],
+            [
+              "PII-t tartalmazó audit naplók",
+              "90 nap, majd tisztítás vagy megőrzési döntés",
+              "Biztonsági visszakövethetőség és csalásmegelőzés"
+            ],
+            [
+              "Oldallátogatási naplók",
+              "30 nap",
+              "Használati biztonság és visszaélés-figyelés"
+            ],
+            [
+              "Frissítő token munkamenetek",
+              "Legfeljebb 7 nap vagy token-lejáratig",
+              "Munkamenet-biztonság"
+            ],
+            [
+              "Üzenetek és közvetlen kommunikáció",
+              "Törlési kérésig vagy anonimizálásig",
+              "Felhasználói kommunikáció folytonossága"
+            ],
+            [
+              "Térképcsempe- és helykeresési kérések",
+              "Nem mi tároljuk; az OSMF kezeli a saját szabályzata szerint",
+              "Térképek megjelenítése és helykeresés"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "17. Biztonság",
+        "paragraphs": [
+          "TLS-titkosítást, hozzáférés-szabályozást, biztonságos hitelesítési gyakorlatokat, monitorozást és más technikai és szervezési intézkedéseket alkalmazunk a személyes adatok védelmére. Egyetlen online szolgáltatás sem garantálhat tökéletes biztonságot, de azon dolgozunk, hogy csökkentsük a kockázatot, és gyorsan reagáljunk, ha problémát találunk."
+        ]
+      },
+      {
+        "heading": "18. Adatvédelmi incidensek",
+        "paragraphs": [
+          "Amint tudomásunkra jut egy adatvédelmi incidens, indokolatlan késedelem nélkül, lehetőség szerint legkésőbb 72 órán belül bejelentjük az illetékes felügyeleti hatóságnak, a késedelem okainak megjelölésével, kivéve, ha az incidens valószínűsíthetően nem jár kockázattal a jogaidra és szabadságaidra nézve; ha valószínűsíthetően magas kockázattal jár, az érintett felhasználókat is indokolatlan késedelem nélkül tájékoztatjuk, a jogszabályi kivételek fenntartásával. A feltételezett incidenseket a changemappers@pm.me címre kell elküldeni, vagy az alkalmazáson belüli Feedback gombbal, ha az email-kézbesítés nem működik."
+        ]
+      },
+      {
+        "heading": "19. Gyermekek",
+        "paragraphs": [
+          "A Changemappers nem 16 év alatti gyermekeknek szól. A regisztráció előtt a felhasználónak meg kell erősítenie, hogy legalább 16 éves. Ha úgy gondolod, hogy egy gyermek személyes adatot adott meg nekünk, írj a changemappers@pm.me címre, vagy használd az alkalmazáson belüli Feedback gombot, ha az email-kézbesítés nem működik."
+        ]
+      },
+      {
+        "heading": "20. Helyi hálózati felderítés (mDNS)",
+        "paragraphs": [
+          "A helyi hálózati felderítés (mDNS) lehetővé teszi, hogy a közeli eszközök az internet érintése nélkül megtalálják az ugyanazon a helyi hálózaton futó, saját üzemeltetésű példányodat. Alapértelmezetten ki van kapcsolva: semmi sem kerül közvetítésre, amíg az adminisztrációs beállításokban kifejezetten be nem kapcsolod a LAN-felderítést.",
+          "Bekapcsolt állapotban a példányod a helyi hálózaton közvetíti a helyi gépnevét (például changemappers-abc123.local), a LAN IP-cím rekordjait és a _changemappers._tcp.local szolgáltatáshirdetést. Ez a forgalom nem hagyja el a helyi hálózatot, és az ugyanazon a hálózaton lévő bárki számára látható.",
+          "A felderítést bármikor kikapcsolhatod az adminisztrációs beállításokban; a példány enélkül is normálisan működik. A felhőben üzemeltetett példányokon a felderítés véglegesen le van tiltva."
+        ]
+      },
+      {
+        "heading": "21. A tájékoztató verziója",
+        "paragraphs": [
+          "Ez az Adatvédelmi tájékoztató 1.0 verziója, hatályos 2026-12-03-tól. Frissítésekor az új verziót új verziószámmal és hatálybalépési dátummal tesszük közzé itt, lényeges módosításnál pedig emailben, alkalmazáson belüli értesítéssel vagy egyértelmű webhely-értesítéssel tájékoztatjuk a felhasználókat."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "metadata": {
+      "title": "Felhasználási feltételek | Changemappers",
+      "description": "A Changemappers használatára vonatkozó szabályok és felelősségek."
+    },
+    "title": "Felhasználási feltételek",
+    "effective": "Hatályos: 2026-12-03 | Verzió: 1.0",
+    "backHome": "Vissza a főoldalra",
+    "sections": [
+      {
+        "heading": "1. Üzemeltető",
+        "paragraphs": [
+          "A Changemappers jelenleg független, korai fázisú közösségi platform, amelyet Incze Gáspár, Magyarországon élő magánszemély üzemeltet. A Changemappers jelenleg nem cég, alapítvány, egyesület vagy más bejegyzett szervezet. Az üzemeltető jóhiszeműen működteti a szolgáltatást, de a felhasználóknak tudniuk kell, hogy a projektnek nincs olyan jogi, pénzügyi, biztonsági, támogatási vagy működési erőforrása, mint egy nagyobb szervezetnek. A szolgáltatás a Hetzner által biztosított infrastruktúrán fut. Az adatfeldolgozók teljes listáját az Adatvédelmi tájékoztató tartalmazza. Kérdések: changemappers@pm.me."
+        ]
+      },
+      {
+        "heading": "2. Hatály",
+        "paragraphs": [
+          "Ezek a feltételek a https://changemappers.org/, a kapcsolódó alkalmazások, közösségi funkciók, együttműködési eszközök és minden Changemappers szolgáltatás használatára vonatkoznak."
+        ]
+      },
+      {
+        "heading": "3. A szolgáltatás",
+        "paragraphs": [
+          "A Changemappers digitális közösségi platform kezdeményezések térképezésére, tudásmegosztásra, együttműködés koordinációjára és rendszerszintű változás támogatására. Kísérleti és erőforrás-korlátozott. A szolgáltatás jelen állapotában érhető el, és a platform fejlődésével fejlődhet, szünetelhet, romolhat, funkciókat veszthet vagy változhat."
+        ]
+      },
+      {
+        "heading": "4. Fiókok és felelősség",
+        "paragraphs": [
+          "Te felelsz az általad megadott információkért, a fiókodon keresztüli tevékenységért és a bejelentkezési adatok biztonságáért. A regisztráció összekapcsolási beállításokat is tartalmaz, mert hasznos ajánlásokhoz pontos ajánlatok, igények, ügyek, szerepek, elérhetőség és határok kellenek. Tartsd ezeket észszerűen naprakészen, és jelezd azonnal, ha jogosulatlan hozzáférést vagy visszaélést gyanítasz."
+        ]
+      },
+      {
+        "heading": "5. Tartalmak és közösségi licenc",
+        "paragraphs": [
+          "Az általad beküldött tartalom tulajdonjoga nálad marad. Beküldéssel megerősíted, hogy rendelkezel a megosztáshoz szükséges jogokkal és engedélyekkel, és nem sérted más személy adatvédelmét, titkait, szerzői jogát, védjegyét, személyhez fűződő vagy más jogait.",
+          "A nyilvános tudáshozzájárulások a Creative Commons Nevezd meg! – Így add tovább! 4.0 Nemzetközi (Creative Commons Attribution-ShareAlike 4.0 International, CC BY-SA 4.0) licenc alatt kerülnek beküldésre. Mások másolhatják, terjeszthetik, átdolgozhatják, átalakíthatják és építhetnek a nyilvános tartalomra, akár kereskedelmi célra is, ha betartják a licenc feltételeit.",
+          "Csak akkor küldj be nyilvános közösségi tartalmat, ha elfogadod a széles újrafelhasználási jogokat. Csak olyan információt tegyél közzé, amelyet nem tekintesz érzékenynek, és amelynek másolása, tárolása, indexelése, idézése vagy újrafelhasználása elfogadható számodra.",
+          "Nem nyilvános beküldésekre, magánüzenetekre, vázlatokra, fiókinformációkra és működési adatokra a Changemappersnek nem kizárólagos, világszintű, jogdíjmentes engedélyt adsz a tárolásra, megjelenítésre, többszörözésre, moderálásra, mentésre és feldolgozásra, kizárólag a szolgáltatás működtetéséhez, védelméhez, moderálásához, támogatásához és fejlesztéséhez szükséges mértékben, a láthatósági beállítások és az Adatvédelmi tájékoztató szerint."
+        ]
+      },
+      {
+        "heading": "6. Tanulási, kutatási és közösségi funkciók",
+        "paragraphs": [
+          "A kurzusok, kutatási küldetések, közösségi ötletek és szavazatok, hálózatok, meghívókampányok és Jelenségek-nézetek a szolgáltatás részei. Az ezekhez hozzáadott tartalomra az 5. szakasz szabályai vonatkoznak, és hogy mások mit láthatnak, az általad választott közzétételi és megosztási beállításoktól függ.",
+          "A tanulási központban a feladatbeadásokat és az értékelő visszajelzéseit a kurzus megtartásához használjuk, és nem minősülnek nyilvános közösségi (commons) tartalomnak. A teljesítési tanúsítvány azt igazolja, hogy elvégeztél egy kurzust a Changemappersen; nem tanulmányi (akadémiai) vagy szakmai akkreditáció, hacsak a kurzus mást nem közöl."
+        ]
+      },
+      {
+        "heading": "7. Elfogadható használat",
+        "paragraphs": [
+          "Ne használd a Changemapperst jogellenes tevékenységre, zaklatásra, gyűlöletre, fenyegetésre, spamre, megtévesztésre, jogosulatlan adatgyűjtésre, kártékony kódra, engedély nélküli biztonsági tesztelésre vagy a szolgáltatás megzavarására. Tartsd tiszteletben mások magánéletét, biztonságát és beleegyezését. A felhasználóktól elvárjuk a közjavak, a kapcsolódás, az együttalkotás, a belső fejlődés, a regeneráció, a rendszerszemlélet, a felelős skálázás, a nyitottság, az átláthatóság, az etika és a gyakorlati hatás melletti elköteleződést."
+        ]
+      },
+      {
+        "heading": "8. Moderáció",
+        "paragraphs": [
+          "Tartalmat felülvizsgálhatunk, korlátozhatunk, címkézhetünk, eltávolíthatunk vagy megőrizhetünk, ha ez a feltételek érvényesítéséhez, jogszabály betartásához, felhasználók védelméhez vagy platformintegritáshoz szükséges. Kockázatot okozó vagy ismételten a közösségi elvárásokat sértő fiókokat korlátozhatunk vagy felfüggeszthetünk."
+        ]
+      },
+      {
+        "heading": "9. A fiók megszüntetése",
+        "paragraphs": [
+          "Bármikor abbahagyhatod a Changemappers használatát vagy kérheted a fiók törlését. Felfüggeszthetjük vagy megszüntethetjük a hozzáférést, ha lényegesen megszeged ezeket a feltételeket, biztonsági vagy védelmi kockázatot okozol, vagy a szolgáltatást más felhasználóknak vagy a platformnak ártó módon használod.",
+          "Fiók fenntartásával elfogadod, hogy 180 nap hitelesített aktivitás nélkül a Changemappers inaktívnak tekintheti a fiókot. A küszöb előtt 30, 15 és 3 nappal inaktivitási figyelmeztető emaileket küldünk. 180 napnál a profil inaktív lesz, és végső értesítést küldünk arról, hogy az adataidat még 30 napig exportálhatod. Ha ezalatt sincs aktivitás, a fiók és a személyes adatok az utolsó aktivitás után 210 nappal törlődnek."
+        ]
+      },
+      {
+        "heading": "10. Biztonság, rendelkezésre állás és felelősség",
+        "paragraphs": [
+          "Észszerű erőfeszítéseket teszünk, hogy a Changemappers hasznos, biztonságos és megbízható legyen, de egyetlen internetes szolgáltatás sem garantálhat megszakítás nélküli elérhetőséget, hibamentes működést, végleges adatmegőrzést vagy teljes biztonságot. Megfontoltan használd, és csak olyan információt tegyél közzé, amelyet nem tekintesz érzékenynek.",
+          "A Changemappers használatával tudatos és tájékozott beleegyezést adsz ezekhez a korlátokhoz. A magyar jog és a közvetlenül alkalmazandó uniós jog által megengedett legnagyobb mértékben a Changemappers és üzemeltetője nem felel közvetett, járulékos, következményes, különleges, büntető jellegű, elmaradt nyereséggel, adatvesztéssel, biztonsági incidenssel, szolgáltatáskieséssel vagy felhasználói tartalommal kapcsolatos károkért."
+        ]
+      },
+      {
+        "heading": "11. Harmadik felek szolgáltatásai és térképadatok",
+        "paragraphs": [
+          "A térképeket és a helykeresést OpenStreetMap szolgáltatások biztosítják. A térképadatok © OpenStreetMap contributors, és az Open Database License (ODbL) alatt érhetők el. Amikor térképet vagy helykeresést használsz, a böngésződ közvetlenül ezekkel a szolgáltatásokkal lép kapcsolatba, ahogy az Adatvédelmi tájékoztató leírja. A további beágyazott szolgáltatásokat (videóbeszélgetés, videók, rajztábla, World Monitor, rádió, fediverzum-föderáció) az Adatvédelmi tájékoztató 8. szakasza sorolja fel."
+        ]
+      },
+      {
+        "heading": "12. Adatvédelem",
+        "paragraphs": [
+          "A szolgáltatás használatára az Adatvédelmi tájékoztató is vonatkozik, amely elmagyarázza, milyen adatot gyűjtünk, hogyan használjuk, és milyen döntési lehetőségeid vannak."
+        ]
+      },
+      {
+        "heading": "13. Adatvédelmi tájékoztatások és jogok",
+        "paragraphs": [
+          "Adatjogokhoz, törlési támogatáshoz vagy adatvédelmi fiókkontrollokhoz használd az Adatvédelmi tájékoztatót és a fiók adatvédelmi beállításait, írj a changemappers@pm.me címre hozzáférési, helyesbítési, törlési, korlátozási, tiltakozási, hordozhatósági és panasszal kapcsolatos kérelmekkel, vagy használd az alkalmazáson belüli Feedback gombot, ha az email-kézbesítés nem működik."
+        ]
+      },
+      {
+        "heading": "14. Irányadó jog és vitarendezés",
+        "paragraphs": [
+          "Ezekre a feltételekre Magyarország joga és a közvetlenül alkalmazandó uniós jog vonatkozik.",
+          "Ha véleménykülönbség adódik közted és az üzemeltető között, azt közösen, három lépésben oldjuk meg: először párbeszéd, majd közvetítés (mediáció), végül helyreállító gyakorlat.",
+          "1. lépés, párbeszéd: írj a changemappers@pm.me címre, és írd le, mi történt, és mit szeretnél megváltoztatni. 14 napon belül válaszolunk, és megpróbáljuk az ügyet veled közvetlenül rendezni.",
+          "2. lépés, közvetítés: ha a párbeszéd nem vezet eredményre, bármelyik fél kérhet közvetítést. A közvetítőt te és az üzemeltető közösen választjátok ki, és mindkét féltől függetlennek kell lennie.",
+          "3. lépés, helyreállító gyakorlat: ha a közvetítés nem vezet eredményre, vagy ha az ügy egy személynek vagy a közösségnek okozott sérelemről szól, bármelyik fél kérhet helyreállító gyakorlatot, vagyis független facilitátor által vezetett kört vagy konferenciát, ahol minden érintett elmondhatja, mi történt, ez hogyan hatott rá, és mi tenné jóvá.",
+          "Ezen Feltételek egyetlen rendelkezése sem korlátozza a fogyasztóként törvény alapján megillető jogaidat, ideértve azt a jogodat, hogy a lakóhelyed szerint illetékes békéltető testülethez fordulj."
+        ]
+      },
+      {
+        "heading": "15. A feltételek verziója",
+        "paragraphs": [
+          "Ez a Felhasználási feltételek 1.0 verziója, hatályos 2026-12-03-tól. A feltételek frissítésekor az új verziót új verziószámmal és hatálybalépési dátummal tesszük közzé itt. Lényeges módosításnál emailben, alkalmazáson belüli értesítéssel vagy egyértelmű webhely-értesítéssel tájékoztatjuk a felhasználókat. A szolgáltatás további használata az új feltételek elfogadását jelenti."
+        ]
+      }
+    ]
+  }
+}

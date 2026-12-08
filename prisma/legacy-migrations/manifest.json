@@ -1,0 +1,251 @@
+{
+  "formatVersion": 1,
+  "reason": "Frozen pre-baseline Prisma migration history. SQL and Prisma checksums are preserved outside the active migration path.",
+  "count": 61,
+  "migrations": [
+    {
+      "name": "20260204140556_init",
+      "sha256": "0385ff46af50fb6275a3cc56e15d56423a632d3bf353aec7ffba177228aad6d5"
+    },
+    {
+      "name": "20260321101826_sync_schema",
+      "sha256": "79a094426e65113805604b9b25d630422f31a011f69e5c6e98480ab5c5d75953"
+    },
+    {
+      "name": "20260325203741_rename_training_levels_and_add_delivery_mode",
+      "sha256": "b04cc2584ae5cb954361ddbe0de6146edce908807985f687207a4c47c244cce5"
+    },
+    {
+      "name": "20260419_change_uilanguage_default_to_en",
+      "sha256": "812f3bf13940645ab3cb7213da2fe252462209cdae95c98968358381b6b351ed"
+    },
+    {
+      "name": "20260421230000_add_federation_settings",
+      "sha256": "335ee7ef8c836e350959160a29663653289730618744f226149147ec8c90f17b"
+    },
+    {
+      "name": "20260423143000_add_stories",
+      "sha256": "304e06782ef71e4a7be039ca44e07b8600fc8d45537b73bae624cccfe2812c24"
+    },
+    {
+      "name": "20260428211500_add_feedback",
+      "sha256": "41fa64779c94d034bf333c6e32e7fa9f03020250540343dad54c8b450181a654"
+    },
+    {
+      "name": "20260429120000_add_perf_indexes",
+      "sha256": "5940bd7097138f5618732112e3cd4887d4e49c0ed629c77c4bf51ee255cab9d1"
+    },
+    {
+      "name": "20260429154500_add_refresh_token_sessions",
+      "sha256": "7ce060c6bf4b1b3cd7e0f69070c2b33dc5c530fdb37e0efd4b38a716d1f41574"
+    },
+    {
+      "name": "20260504164500_default_fediverse_sharing_disabled",
+      "sha256": "c2b4c594c54775f9630fca25cee41499f9361ee0eed81d52ab7a3f295e48369a"
+    },
+    {
+      "name": "20260504173500_add_user_privacy_control_columns",
+      "sha256": "ecf53b6b1a35349e1ce9b24abbd8874330717f5bde24ea60e5fd2d14684e37c4"
+    },
+    {
+      "name": "20260506102000_add_user_show_on_map",
+      "sha256": "3c63003504ed84716d7f1191780e53d5ec08fa7278ccbdb42ea0a8f609c51660"
+    },
+    {
+      "name": "20260506111500_ensure_user_show_on_map_column",
+      "sha256": "a13d63403d18f60234f3a4766363c9c66ccfd33bd4dc68d1df43110179af3c6b"
+    },
+    {
+      "name": "20260506120000_add_event_public_listing_index",
+      "sha256": "fffee6667fc6eb6bfdfd1e3df4f13dbb58d751d13afdcec7d0f23516703c16a0"
+    },
+    {
+      "name": "20260506130000_add_onboarding_journey_steps",
+      "sha256": "9a3d6e0960b9020d179d16399285577754d1fc6a0777611c4dba461da27f4f80"
+    },
+    {
+      "name": "20260506143000_add_coachme_scaling_fields",
+      "sha256": "33337546e57e8d4a3d7b3bbf56e17864d3ad174423ffdeb7d691b48b54f50f44"
+    },
+    {
+      "name": "20260508120000_add_user_token_invalidated_at",
+      "sha256": "3e8c31baa101be028e7e56b09c27552271e40dfcc6eae6e82aa03cb8dcc81589"
+    },
+    {
+      "name": "20260508120000_enable_registration_approval_or_invite",
+      "sha256": "e4cfa3fa3b39cd0dbba63beb6f33099564bd6b1b92fd2484acd2068f21350366"
+    },
+    {
+      "name": "20260509140000_add_direct_invites",
+      "sha256": "d23b3357a67790e7b3781244bb36620c64a8089064ddd17b1831c13df6f40eb7"
+    },
+    {
+      "name": "20260510193000_add_consent_and_scheduling_response_user",
+      "sha256": "76d3e408f2a4a5f41485d2041facdb03d25d1e16b8671de63ab2e8bbe64140e2"
+    },
+    {
+      "name": "20260515102000_pending_registration_lifecycle",
+      "sha256": "1f1fa163522d53f3fd0f38f8999d849eb8fba137c2558a4a3883e677381c620d"
+    },
+    {
+      "name": "20260517120000_add_board_community_audience",
+      "sha256": "24e3e5af159c4e7fe10b448979f90a3ae93382cd563db914b4b7a748a8655b58"
+    },
+    {
+      "name": "20260518120000_rename_appreciate_domain",
+      "sha256": "15b9ed24dcd865b27d5198da0acc20f6241138ec6d7b84b3fd594a94e8f06676"
+    },
+    {
+      "name": "20260518173000_add_user_registration_pending_flag",
+      "sha256": "28d5153f883fcff83f118ab91d8d92d12d4762aa0b680610262ff67fcccc80d9"
+    },
+    {
+      "name": "20260520120000_auth_onboarding_flow_gaps",
+      "sha256": "a07aa744ed7f611d3ca520ff42d654fee491027b69126b3dbf6f29957b4e01a0"
+    },
+    {
+      "name": "20260521120000_inactivity_lifecycle",
+      "sha256": "07596837e03380ae4f84e16002beea5bcc4960f68036d86869af667b05fc9c9c"
+    },
+    {
+      "name": "20260526120000_special_category_consent",
+      "sha256": "f0aef9d30e62a31c5ce82b8e7e24d90c9c142e979393e2587a45d8fb4d15bfa4"
+    },
+    {
+      "name": "20260526180000_null_plaintext_verification_tokens",
+      "sha256": "d11a5e0128131afc6d4493499dd27216477a126437e52dde2b08c8c7cb04c612"
+    },
+    {
+      "name": "20260526210000_normalize_user_location_precision",
+      "sha256": "4deeeff02b5df2bc5ee93c31bfd8b448e483c8dca2cea3ad07e1c290f5f4b5ac"
+    },
+    {
+      "name": "20260527120000_cmap2_v1_ship_scope",
+      "sha256": "dea75081fc356e333d477467f8404136b15ba1f76b60391937f1a12a7fd5efc9"
+    },
+    {
+      "name": "20260527150000_feed_reactions_annotations",
+      "sha256": "7f6c26fc021dcea0a41d464adf58daa1e3de76afd90b32c7226141ac15fd8cb4"
+    },
+    {
+      "name": "20260528120000_rdg_taxonomy_consistency",
+      "sha256": "e784da8191217f163059a04f43dc590bf0ba23ac60f4799942e0cd347a262cb7"
+    },
+    {
+      "name": "20260601120000_roles_linkages_ux",
+      "sha256": "a3e3a0eadd83b519d46ad08e54bb141cb75fc09e7cff217f748d2dda8bc9ed59"
+    },
+    {
+      "name": "20260602120000_show_on_map_default_true",
+      "sha256": "86782f934aaf98e2557780d9685587279d6dd0c4bfa86390f8512b21efc88405"
+    },
+    {
+      "name": "20260604120000_add_user_timezone",
+      "sha256": "857fb7d4ac4e7fcab0dd740b1e55dc9d4f07b64d63ca98a7fc701c2b69fb8bdc"
+    },
+    {
+      "name": "20260604130000_add_pending_registration_mode",
+      "sha256": "ef71585e6c9798c1e01c6136008e3b7c9ab6743b3ab4eafdb1f65a75b286f56d"
+    },
+    {
+      "name": "20260607120000_add_experimental_features",
+      "sha256": "4f00d1ddca6b5cee5bfd4a3fe3fda935efddb261efb1213d5629e14334cc68b9"
+    },
+    {
+      "name": "20260607175415_add_bottom_banner_tables",
+      "sha256": "d71ac20f107ad06fdb237101a9d94b81501fecd8dc44882e9c8f2e2557a63cfa"
+    },
+    {
+      "name": "20260607183207_add_radio_station_language",
+      "sha256": "596c47695917a1224d436d934ba3aedc93fc7220fad2af7afde413a7bde53ec8"
+    },
+    {
+      "name": "20260612200000_audit_008_gdpr_cascades_feedback_type_enum",
+      "sha256": "0fb12b63ffa57a3f45e77285082a8843aea448db6a1e17e1d3a67a24707ab5d3"
+    },
+    {
+      "name": "20260613100000_audit_029_message_unread_index",
+      "sha256": "30e12c52508761cb9882b378633ff9fa303c4e2b772e5049b642cc604938c4bd"
+    },
+    {
+      "name": "20260613180000_audit_041_account_lockout",
+      "sha256": "66a8b3adc549fcecf12a321a77acd779dca0b74b7db45e794cbc2ae8bdbeb688"
+    },
+    {
+      "name": "20260613190000_audit_041_totp_2fa",
+      "sha256": "fe5353b885835bb619ea638104e177a872b03478d16f63ce2eeb9e58e9cc6194"
+    },
+    {
+      "name": "20260616100000_mlp_menu_personalization",
+      "sha256": "e1f367d16508fc577e0ea80061b789d81ef4ee31e2876faa59baa66d9f0af8b2"
+    },
+    {
+      "name": "20260616200000_mlp_reflection_habit_loop",
+      "sha256": "be5d52897310c210bba31bb5403985a1e0aaa2455873e78d0233cf0c53a31b6d"
+    },
+    {
+      "name": "20260616210000_mlp_matchmaking_polish",
+      "sha256": "c644e818465f101d15145d6f4107e260ea53b979dfe1e7acfa0c5b6868902ded"
+    },
+    {
+      "name": "20260616220000_mlp_onboarding_delight",
+      "sha256": "c1687783789f7642fec718fb84e67ede2d6231c709e235028a250a7327c0a349"
+    },
+    {
+      "name": "20260617190000_add_community_ideas",
+      "sha256": "eafc5d0366adb9c54e95df712dcbcf4c864ef9cab7f90b9930504ac165036494"
+    },
+    {
+      "name": "20260618120000_add_feedpost_rss_source_index",
+      "sha256": "8b4cc30450eae611dc1548d115c1c82982da59b221d459105d5ce7f4a909c10f"
+    },
+    {
+      "name": "20260622214757_extend_event_category_conference_convergence_gathering",
+      "sha256": "f2cea4a484518641a88f6b6976637e96372b95eb64ee3983ce0c11485295a634"
+    },
+    {
+      "name": "20260623120000_add_step_up_audit_actions",
+      "sha256": "3726821e2de1349dac2f8f3f44c70421fd1df45472d33df17d6627c212d88ddc"
+    },
+    {
+      "name": "20260623160000_add_invite_campaign",
+      "sha256": "3f30da20129de4a6a769491b484ca38361e1e3a2fe958ff412b6889b80fcc528"
+    },
+    {
+      "name": "20260623170000_add_radio_station_kind",
+      "sha256": "6ddbe8afda6595132034d920743b03cb87ab3982c60928a74460772fbdb1e05e"
+    },
+    {
+      "name": "20260705120000_add_ngo_networks",
+      "sha256": "efcb75c6e9baf7d34fce86a1fc9ef3d23ea7e72e2c29c53361dbdad36dc6f508"
+    },
+    {
+      "name": "20260706120000_phase2_network_retro_health",
+      "sha256": "fb26a7c5f32ed101607bb7fd10ab8d8b09b3f323ad66926e58a6c908a7b5fe0e"
+    },
+    {
+      "name": "20260904100000_add_phenomena_batch_substrate",
+      "sha256": "dfc1942eba968e3b1fa47aa2f47373cad3e29b1eb802532c4864be80142eb529"
+    },
+    {
+      "name": "20260906100000_add_phenomena_phase2_query_views",
+      "sha256": "fa3fb78d4088f9e43b91adbf2748d1bd04e3e36fb7cdd9a60e9a92ae6f28f8ca"
+    },
+    {
+      "name": "20260906120000_add_phenomena_graph_projection",
+      "sha256": "ce78fcbd6aba0289a77a8dd98f34e46628ba031ba6223c302523efbd0dfc6447"
+    },
+    {
+      "name": "20260906140000_add_phenomena_recurring_sources",
+      "sha256": "e30d5ebb630ac43c9b48c15d790e5b4144c1a127efab985ebb02480126ddf01b"
+    },
+    {
+      "name": "20260906160000_phenomena_slice_b_runtime_activation",
+      "sha256": "bb9c33edc7d67c7b3345d73d8bb87c92b589c48e63ea6c322bdafb449edb71c6"
+    },
+    {
+      "name": "20260930130000_joint_action_research",
+      "sha256": "ea21d13396d7d0b362c9468de2f1885d84953e08eace54e8e775a2670662b515"
+    }
+  ]
+}

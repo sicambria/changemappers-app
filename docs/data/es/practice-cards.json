@@ -1,0 +1,84 @@
+{
+  "cards": [
+    {
+      "id": "arrive",
+      "title": "Llega a donde estás",
+      "invitation": "Unos minutos para tu cuerpo, antes que todo lo demás.",
+      "steps": [
+        "Nota dónde se apoya tu cuerpo: los pies, el asiento, la espalda.",
+        "Si te resulta cómodo, deja que la exhalación sea un poco más larga que la inhalación.",
+        "Pregúntate qué ayudaría ahora: agua, comida, descanso, calor o movimiento. Elige una cosa si puedes."
+      ]
+    },
+    {
+      "id": "belong",
+      "title": "Un pequeño ritual de pertenencia",
+      "invitation": "La pertenencia suele crecer de cosas pequeñas que se repiten.",
+      "steps": [
+        "Piensa en alguien o en un grupo con quien te sientas en casa.",
+        "Ofrece un gesto sencillo: un saludo, un té compartido, un mensaje diciendo que piensas en esa persona.",
+        "Si te apetece, elige un momento en que podrías repetirlo."
+      ]
+    },
+    {
+      "id": "voice",
+      "title": "Encuentra tu voz clara",
+      "invitation": "Tu «sí» significa más cuando tu «no» es posible.",
+      "steps": [
+        "Piensa en algo pequeño que preferirías no asumir.",
+        "Prueba a decirlo con amabilidad y brevedad: «Gracias por preguntar. Esta vez no».",
+        "Elige un momento de poco riesgo, con alguien con quien te sientas a salvo. Tú decides si usarlo."
+      ]
+    },
+    {
+      "id": "promise",
+      "title": "Una promesa contigo",
+      "invitation": "Un poco de constancia puede abrir espacio para lo demás.",
+      "steps": [
+        "Elige algo muy pequeño que te importe.",
+        "Decide cuándo y dónde podría ocurrir.",
+        "Si no ocurre, ajústalo con amabilidad. Puedes darle la forma que quieras."
+      ]
+    },
+    {
+      "id": "experiment",
+      "title": "Un pequeño experimento",
+      "invitation": "La curiosidad puede pesar menos que hacerlo perfecto.",
+      "steps": [
+        "Nombra algo que te gustaría que fuera diferente.",
+        "Prueba un cambio tan pequeño que se pueda deshacer.",
+        "Después, pregúntate qué aprendiste. Cualquier respuesta sirve."
+      ]
+    },
+    {
+      "id": "listen",
+      "title": "Escucha para comprender",
+      "invitation": "La escucha es un regalo que puedes dar y recibir.",
+      "steps": [
+        "Invita a alguien a contarte algo que le importe.",
+        "Escucha unos minutos sin aconsejar ni corregir.",
+        "Repite lo que has entendido y pregunta qué se te escapó."
+      ]
+    },
+    {
+      "id": "sides",
+      "title": "Mira desde tres lados",
+      "invitation": "Una situación suele tener más de una historia verdadera.",
+      "steps": [
+        "Elige un desacuerdo o enigma leve y cotidiano.",
+        "Descríbelo desde tu lado, desde el de la otra persona y desde el de alguien que aprecie a ambas partes.",
+        "Observa si aparece alguna opción nueva."
+      ]
+    },
+    {
+      "id": "web",
+      "title": "Percibe la red más amplia",
+      "invitation": "Muchas manos y seres vivos forman parte de un día corriente.",
+      "steps": [
+        "Elige algo cercano, como tu comida o la vista desde una ventana.",
+        "Pregúntate por las personas, lugares y seres vivos conectados con ello.",
+        "Si quieres, elige una forma pequeña de devolver algo."
+      ]
+    }
+  ]
+}

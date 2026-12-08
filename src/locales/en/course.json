@@ -1,0 +1,18 @@
+{
+  "title": "Courses",
+  "description": "Online courses for changemakers",
+  "noCourses": "No courses published yet.",
+  "heroBadge": "Self-paced online learning",
+  "viewCourse": "View course",
+  "statsLine": "{{modules}} modules · {{enrolled}} enrolled",
+  "enroll": "Enroll now",
+  "enrolled": "Enrolled",
+  "enrollFailed": "Enrollment failed. Please try again.",
+  "markComplete": "Mark as complete",
+  "completed": "Completed",
+  "progressFailed": "Could not save progress. Please try again.",
+  "requestCertificate": "Request certificate",
+  "certificateReady": "Certificate ready",
+  "downloadCertificate": "Download certificate",
+  "certificateFailed": "Certificate request failed. Please try again."
+}

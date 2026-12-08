@@ -1,0 +1,793 @@
+{
+  "components": {
+    "securitySchemes": {
+      "chaosAuth": {
+        "description": "Local/disposable chaos-run secret; the route is disabled unless CHAOS_ENABLED=true and the runtime safety gates pass.",
+        "in": "header",
+        "name": "x-chaos-secret",
+        "type": "apiKey"
+      },
+      "cookieAuth": {
+        "description": "HttpOnly JWT access-token cookie set by the login/registration flow (src/lib/set-auth-cookies.ts) and read via getCurrentUser() (src/lib/get-current-user.ts). Required for any endpoint documented with this scheme; a missing/invalid/expired cookie yields 401 Unauthorized.",
+        "in": "cookie",
+        "name": "accessToken",
+        "type": "apiKey"
+      },
+      "cronAuth": {
+        "description": "Server-to-server CRON_SECRET bearer authorization required by cron and scheduled maintenance handlers.",
+        "in": "header",
+        "name": "Authorization",
+        "type": "apiKey"
+      },
+      "e2eCleanupAuth": {
+        "description": "Local CI-only E2E cleanup secret; the route rejects non-local or non-E2E runtimes.",
+        "in": "header",
+        "name": "x-e2e-secret",
+        "type": "apiKey"
+      }
+    }
+  },
+  "info": {
+    "description": "Internal and public HTTP API for the Changemappers platform. This spec is generated from the route handlers under src/app/api — run `npm run openapi:generate` after adding or changing a route.",
+    "title": "Changemappers API",
+    "version": "1.0.0"
+  },
+  "openapi": "3.0.0",
+  "paths": {
+    "/api/auth/logout": {
+      "post": {
+        "description": "Idempotent browser logout boundary; it revokes any supplied cookies and clears them even when no authenticated session is present.",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "security": [],
+        "summary": "POST auth logout"
+      }
+    },
+    "/api/auth/magic": {
+      "get": {
+        "description": "Public magic-link continuation endpoint; the emailed token is supplied in the query string and the handler performs its own token validation.",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "security": [],
+        "summary": "GET auth magic"
+      }
+    },
+    "/api/auth/reset-password": {
+      "get": {
+        "description": "Public password-reset token endpoint; the emailed token is supplied in the query string and the handler performs its own token validation.",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "security": [],
+        "summary": "GET auth reset password"
+      }
+    },
+    "/api/certificates/{courseId}": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "summary": "GET certificates courseId"
+      }
+    },
+    "/api/chaos/inject": {
+      "post": {
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "security": [
+          {
+            "chaosAuth": []
+          }
+        ],
+        "summary": "POST chaos inject",
+        "tags": [
+          "internal"
+        ]
+      }
+    },
+    "/api/cron/audit-cleanup": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "security": [
+          {
+            "cronAuth": []
+          }
+        ],
+        "summary": "GET cron audit cleanup",
+        "tags": [
+          "internal"
+        ]
+      }
+    },
+    "/api/cron/check-unread": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "security": [
+          {
+            "cronAuth": []
+          }
+        ],
+        "summary": "GET cron check unread",
+        "tags": [
+          "internal"
+        ]
+      }
+    },
+    "/api/cron/community-health": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "security": [
+          {
+            "cronAuth": []
+          }
+        ],
+        "summary": "GET cron community health",
+        "tags": [
+          "internal"
+        ]
+      }
+    },
+    "/api/cron/inactivity-maintenance": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "security": [
+          {
+            "cronAuth": []
+          }
+        ],
+        "summary": "GET cron inactivity maintenance",
+        "tags": [
+          "internal"
+        ]
+      }
+    },
+    "/api/cron/invite-maintenance": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "security": [
+          {
+            "cronAuth": []
+          }
+        ],
+        "summary": "GET cron invite maintenance",
+        "tags": [
+          "internal"
+        ]
+      }
+    },
+    "/api/cron/location-precision-degradation": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "security": [
+          {
+            "cronAuth": []
+          }
+        ],
+        "summary": "GET cron location precision degradation",
+        "tags": [
+          "internal"
+        ]
+      }
+    },
+    "/api/cron/page-visits-cleanup": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "security": [
+          {
+            "cronAuth": []
+          }
+        ],
+        "summary": "GET cron page visits cleanup",
+        "tags": [
+          "internal"
+        ]
+      }
+    },
+    "/api/cron/pending-registration-maintenance": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "security": [
+          {
+            "cronAuth": []
+          }
+        ],
+        "summary": "GET cron pending registration maintenance",
+        "tags": [
+          "internal"
+        ]
+      }
+    },
+    "/api/cron/process-scheduled-deletions": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "security": [
+          {
+            "cronAuth": []
+          }
+        ],
+        "summary": "GET cron process scheduled deletions",
+        "tags": [
+          "internal"
+        ]
+      }
+    },
+    "/api/cron/reflection-reminders": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "security": [
+          {
+            "cronAuth": []
+          }
+        ],
+        "summary": "GET cron reflection reminders",
+        "tags": [
+          "internal"
+        ]
+      }
+    },
+    "/api/discovery": {
+      "get": {
+        "description": "Returns the current set of Changemappers instances discovered via mDNS on the local network. Hard-disabled in production (always 403 there, regardless of auth) and requires an authenticated session in non-production environments (src/app/api/discovery/route.ts).",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "enabled": {
+                      "description": "True when ENABLE_MDNS_DISCOVERY=true or NODE_ENV=development.",
+                      "type": "boolean"
+                    },
+                    "peers": {
+                      "items": {
+                        "properties": {
+                          "addresses": {
+                            "items": {
+                              "type": "string"
+                            },
+                            "maxItems": 16,
+                            "type": "array"
+                          },
+                          "discoveredAt": {
+                            "format": "date-time",
+                            "type": "string"
+                          },
+                          "expiresAt": {
+                            "format": "date-time",
+                            "type": "string"
+                          },
+                          "host": {
+                            "type": "string"
+                          },
+                          "id": {
+                            "type": "string"
+                          },
+                          "name": {
+                            "type": "string"
+                          },
+                          "port": {
+                            "type": "integer"
+                          }
+                        },
+                        "required": [
+                          "id",
+                          "name",
+                          "host",
+                          "port",
+                          "addresses",
+                          "discoveredAt",
+                          "expiresAt"
+                        ],
+                        "type": "object"
+                      },
+                      "maxItems": 128,
+                      "type": "array"
+                    },
+                    "timestamp": {
+                      "format": "date-time",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "peers",
+                    "enabled",
+                    "timestamp"
+                  ],
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Discovered peers"
+          },
+          "401": {
+            "description": "Unauthorized — no valid session (non-production only; production always returns 403 first)"
+          },
+          "403": {
+            "description": "Forbidden — this route is hard-blocked in production"
+          }
+        },
+        "security": [
+          {
+            "cookieAuth": []
+          }
+        ],
+        "summary": "List discovered mDNS peer instances"
+      }
+    },
+    "/api/entity-image/{type}/{id}": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "security": [
+          {
+            "cookieAuth": []
+          }
+        ],
+        "summary": "GET entity image type id"
+      }
+    },
+    "/api/gdpr/export": {
+      "get": {
+        "description": "Returns the full GDPR data export for the authenticated user as a JSON download (Content-Disposition: attachment). Rate-limited to at most twice per day (GDPR-H2, src/app/api/gdpr/export/route.ts).",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "account": {
+                      "additionalProperties": true,
+                      "description": "Profile fields plus functionalProfile/onboardingState/skills/values/interests.",
+                      "type": "object"
+                    },
+                    "announcementAcks": {
+                      "items": {
+                        "additionalProperties": true,
+                        "type": "object"
+                      },
+                      "maxItems": 1024,
+                      "type": "array"
+                    },
+                    "commons": {
+                      "additionalProperties": true,
+                      "description": "backlog, boardsAndCanvases, caseProvenance, issuesSignalsStories.",
+                      "type": "object"
+                    },
+                    "communications": {
+                      "additionalProperties": true,
+                      "description": "directMessages, notifications, invitations (sent/received/revoked).",
+                      "type": "object"
+                    },
+                    "community": {
+                      "additionalProperties": true,
+                      "description": "ideas (posts/votes/comments).",
+                      "type": "object"
+                    },
+                    "events": {
+                      "additionalProperties": true,
+                      "description": "rsvps, hosted events, organizerRoles.",
+                      "type": "object"
+                    },
+                    "feedback": {
+                      "additionalProperties": true,
+                      "description": "submissions.",
+                      "type": "object"
+                    },
+                    "generatedAt": {
+                      "format": "date-time",
+                      "type": "string"
+                    },
+                    "inventory": {
+                      "description": "Flat list of dotted data-domain identifiers this export covers, e.g. \"communities.memberships\".",
+                      "items": {
+                        "type": "string"
+                      },
+                      "maxItems": 128,
+                      "type": "array"
+                    },
+                    "inventoryVersion": {
+                      "example": "2026-05-06",
+                      "type": "string"
+                    },
+                    "learning": {
+                      "additionalProperties": true,
+                      "description": "learn-hub export domains (buildLearnHubExportDomains).",
+                      "type": "object"
+                    },
+                    "memberships": {
+                      "description": "Community memberships (role, status, joinedAt, community).",
+                      "items": {
+                        "additionalProperties": true,
+                        "type": "object"
+                      },
+                      "maxItems": 500,
+                      "type": "array"
+                    },
+                    "modalities": {
+                      "additionalProperties": true,
+                      "description": "coaching, contribution, mentoring, peerSupport, training, volunteering.",
+                      "type": "object"
+                    },
+                    "operations": {
+                      "additionalProperties": true,
+                      "description": "auditLogs, pageVisits, refreshTokenSessions.",
+                      "type": "object"
+                    },
+                    "projects": {
+                      "additionalProperties": true,
+                      "description": "pitches, pitchEndorsements, initiatives, interventions, reflections, diagnostics.",
+                      "type": "object"
+                    },
+                    "reciprocity": {
+                      "additionalProperties": true,
+                      "description": "forwardPrompts.",
+                      "type": "object"
+                    },
+                    "scheduling": {
+                      "additionalProperties": true,
+                      "description": "polls, responses.",
+                      "type": "object"
+                    },
+                    "social": {
+                      "additionalProperties": true,
+                      "description": "connections, feed (posts/comments/reactions/annotations/mentions).",
+                      "type": "object"
+                    },
+                    "support": {
+                      "additionalProperties": true,
+                      "description": "coachMeConsent, coachMeSessions.",
+                      "type": "object"
+                    },
+                    "trust": {
+                      "additionalProperties": true,
+                      "description": "reportsFiled, reportsTargetingUser.",
+                      "type": "object"
+                    }
+                  },
+                  "required": [
+                    "generatedAt",
+                    "inventoryVersion",
+                    "inventory",
+                    "account"
+                  ],
+                  "type": "object"
+                }
+              }
+            },
+            "description": "GDPR data export (JSON attachment). Top-level domains are documented; nested shape is intentionally left as additionalProperties — each domain is a multi-field object assembled from many database selects (src/lib/gdpr/user-data.ts buildGdprExportPayload) and asserting unverified inner fields would drift from the real query shape."
+          },
+          "401": {
+            "description": "Unauthorized — no valid session"
+          },
+          "404": {
+            "description": "Authenticated user not found"
+          },
+          "429": {
+            "description": "Rate limit exceeded (max twice per day)"
+          },
+          "500": {
+            "description": "Internal server error"
+          }
+        },
+        "security": [
+          {
+            "cookieAuth": []
+          }
+        ],
+        "summary": "Export user data (GDPR)"
+      }
+    },
+    "/api/health": {
+      "get": {
+        "description": "Returns the application's liveness/readiness, including a database connectivity probe.",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "status": {
+                      "example": "ok",
+                      "type": "string"
+                    }
+                  },
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Service is healthy"
+          },
+          "503": {
+            "description": "Service unhealthy (e.g. database disconnected) — body { status: \"error\" }"
+          }
+        },
+        "security": [],
+        "summary": "Health Check"
+      }
+    },
+    "/api/messages/unread-count": {
+      "get": {
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "count": {
+                      "minimum": 0,
+                      "type": "integer"
+                    }
+                  },
+                  "required": [
+                    "count"
+                  ],
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Unread message count (exact shape pinned by src/__tests__/contract/api-payload-shapes.test.ts)"
+          },
+          "401": {
+            "description": "Unauthorized — no valid access token"
+          }
+        },
+        "security": [
+          {
+            "cookieAuth": []
+          }
+        ],
+        "summary": "Count unread messages for the authenticated user"
+      }
+    },
+    "/api/register/continue": {
+      "get": {
+        "description": "Public continuation redirect that inspects the lean-registration continuation cookie and redirects to the registration flow.",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "security": [],
+        "summary": "GET register continue"
+      }
+    },
+    "/api/register/full/verify": {
+      "get": {
+        "description": "Public full-registration email verification confirmation endpoint; the emailed token is validated by the shared registration verification handler.",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "security": [],
+        "summary": "GET register full verify"
+      },
+      "post": {
+        "description": "Public full-registration email verification confirmation endpoint; the submitted token is validated by the shared registration verification handler.",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "security": [],
+        "summary": "POST register full verify"
+      }
+    },
+    "/api/register/verify": {
+      "get": {
+        "description": "Validates the emailed verification token and renders a scanner-safe HTML confirmation page the user must POST back to confirm intent (protects against email-scanner/prefetch auto-clicking the link). Shared implementation with GET /api/register/full/verify via createRegisterVerifyHandlers (src/lib/registration-verify-handler.ts); this route supplies the LEAN pending-registration mode.",
+        "parameters": [
+          {
+            "description": "Emailed verification token. Missing or invalid tokens redirect to /register?error=invalid-token rather than erroring.",
+            "in": "query",
+            "name": "token",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "UI language override; falls back to the cm_ui_language cookie.",
+            "in": "query",
+            "name": "lang",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "text/html": {}
+            },
+            "description": "HTML confirmation page (token valid, LEAN registration pending, email not yet password-set)"
+          },
+          "307": {
+            "description": "Redirect — to /register?error=invalid-token|token-expired|server, or to /dashboard if the account already has a password set"
+          }
+        },
+        "security": [],
+        "summary": "Show lean-registration email verification confirmation page"
+      },
+      "post": {
+        "description": "Confirms user intent from the confirmation page, marks the email verified (idempotent — safe to resubmit), sets the HttpOnly lean_reg_uid continuation cookie, and redirects to /api/register/continue. Rate-limited to 5 requests/minute per client IP (src/lib/registration-verify-handler.ts handleVerifyPost).",
+        "requestBody": {
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "properties": {
+                  "lang": {
+                    "description": "UI language override.",
+                    "type": "string"
+                  },
+                  "token": {
+                    "description": "Verification token; may alternatively be supplied as the ?token= query parameter.",
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "303": {
+            "description": "Redirect — to /api/register/continue (success, sets lean_reg_uid cookie) or to /register?error=invalid-token|rate-limited|server|token-expired, or to /dashboard if the account already has a password set"
+          }
+        },
+        "security": [],
+        "summary": "Confirm lean-registration email verification"
+      }
+    },
+    "/api/sentry-example-api": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "security": [
+          {
+            "cronAuth": []
+          }
+        ],
+        "summary": "GET sentry example api",
+        "tags": [
+          "internal"
+        ]
+      }
+    },
+    "/api/test/cleanup": {
+      "post": {
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "security": [
+          {
+            "e2eCleanupAuth": []
+          }
+        ],
+        "summary": "POST test cleanup",
+        "tags": [
+          "internal"
+        ]
+      }
+    },
+    "/api/track-visit": {
+      "post": {
+        "responses": {
+          "200": {
+            "description": "Page visit accepted"
+          },
+          "400": {
+            "description": "Invalid or unknown route path"
+          },
+          "401": {
+            "description": "Unauthorized — no valid access token"
+          },
+          "429": {
+            "description": "Rate limit exceeded"
+          }
+        },
+        "security": [
+          {
+            "cookieAuth": []
+          }
+        ],
+        "summary": "Track an authenticated page visit"
+      }
+    },
+    "/api/user/export": {
+      "get": {
+        "description": "Legacy/short alias that redirects to GET /api/gdpr/export. This hop performs no auth check itself — it always issues the redirect; authentication and rate-limiting happen at the destination (src/app/api/user/export/route.ts). The redirect target is anchored to the trusted canonical origin (getSiteOrigin()), not a client-controllable header (AUDIT-20260628-005).",
+        "responses": {
+          "307": {
+            "description": "Temporary redirect to /api/gdpr/export",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "example": "https://example.com/api/gdpr/export",
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "security": [],
+        "summary": "GDPR export alias (redirect)"
+      }
+    }
+  },
+  "security": [
+    {
+      "cookieAuth": []
+    }
+  ],
+  "servers": [
+    {
+      "description": "Production API",
+      "url": "https://app.changemappers.org"
+    }
+  ]
+}

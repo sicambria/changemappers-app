@@ -1,0 +1,117 @@
+{
+ "agreementRules": [
+  "Short, in the parties' own words, with examples to start from.",
+  "Each states what is agreed, who carries it and when it is reviewed.",
+  "An agreement counts only after every party confirms it. Silence is not consent.",
+  "A change needs fresh confirmation; earlier versions stay readable.",
+  "Anyone may leave. The agreement then shows as ended for them.",
+  "Visible only to its parties. A community chooses which of its agreements a prospective member may read. No public score or broken-promise mark.",
+  "Accountability means the parties can see and revisit what they agreed. It is not a legal contract.",
+  "No biography or shadow-work content. A person may record how they wish to be supported in a hard moment."
+ ],
+ "flow": [
+  "Choose the connection type and the tier.",
+  "Reflect privately. Each person considers the questions alone first, so that the quicker or louder voice does not set the frame.",
+  "Talk together.",
+  "Mark each topic, each for themselves: fits; different, and we can design for it; not workable for me; not sure yet.",
+  "Choose: go ahead, go ahead at another depth, pause, or part kindly.",
+  "Record key agreements where something needs to be remembered, or where clarity or accountability matters."
+ ],
+ "minimum": {
+  "deep": "The above, plus daily living, care limits, intimacy and safety, property and exit terms.",
+  "lightweight": "None required.",
+  "reflective": "The above, plus confidentiality and how feedback is given.",
+  "work": "Purpose, roles, time, money and credit, decisions, raising tension, leaving."
+ },
+ "privacy": {
+  "note": "Private reflections and topic marks are never stored. They stay in this browser view only. Only agreements every party confirms belong in the shared record you keep yourselves.",
+  "shared": "Key agreements that everyone bound by them has confirmed.",
+  "sharedStored": false
+ },
+ "requiredCopy": {
+  "independentAdvice": "For money, property or intellectual work that matters, write a proper arrangement and get independent advice.",
+  "leaveFreely": "You may skip any question, ask for time, pause or stop. You do not owe a reason. Anyone may leave at any time.",
+  "notLegal": "Agreements here are not a legal contract. They help the parties see and revisit what they agreed and hold each other accountable — they do not promise compatibility and they do not make anyone safe by themselves.",
+  "outsideHelp": "Pressure, threats, harassment, harm, coercion or abuse are not a disagreement to negotiate and are never sent to mediation by default. Name a route to outside help that does not pass through the group leaders, and seek help outside this cooperation. This guide is not therapy."
+ },
+ "safetyNote": "You never have to agree to something to be accepted. Pressure, threats, harassment or abuse are not a disagreement to negotiate. You may leave at once and seek help from someone you trust outside this cooperation. Agreements do not make anyone safe by themselves.",
+ "situation": {
+  "options": [
+   "It waits for everyone.",
+   "It applies to those who confirmed.",
+   "The group's decision method settles it.",
+   "Talk again first."
+  ],
+  "story": "Three people start a project. Two confirm the time agreement, one does not. Nothing takes effect automatically — the group talks again and records its own choice with a review date.",
+  "title": "Most confirm a new agreement, one does not"
+ },
+ "template": {
+  "columns": [
+   "What we agree",
+   "Who carries it",
+   "When we look again"
+  ],
+  "confirmLine": "Confirmed by ______ and ______ on ______",
+  "note": "Copy this table and keep it yourselves. It counts once each of you has confirmed it."
+ },
+ "tiers": [
+  {
+   "id": "lightweight",
+   "meantFor": "Casual contact",
+   "topics": "Topics 1, 3, 7 lightly; 8 if money changes hands."
+  },
+  {
+   "id": "work",
+   "meantFor": "Shared tasks and projects",
+   "topics": "Topics 1 to 8, focused on the work."
+  },
+  {
+   "id": "reflective",
+   "meantFor": "Learning and growing together",
+   "topics": "Topics 1 to 8, with reflection on patterns."
+  },
+  {
+   "id": "deep",
+   "meantFor": "Intentional living communities and purpose-driven bonds",
+   "topics": "Topics 1 to 8, with attention to safety. The full deep tier ships only with the complete safety set."
+  }
+ ],
+ "timeEstimate": "About two sittings of 60 to 90 minutes.",
+ "types": [
+  {
+   "id": "person",
+   "note": "Mentor, peer and coach relationships are variants of this type.",
+   "title": "Person with person"
+  },
+  {
+   "id": "newcomer-community",
+   "note": "The newcomer can read, before answering, the agreements the community chooses to show to prospective members.",
+   "title": "New person with an existing community"
+  },
+  {
+   "id": "community",
+   "note": "Each community speaks through its own decision process.",
+   "title": "Community with community"
+  },
+  {
+   "id": "circle",
+   "note": "Two or more users who start something together: team, working group, friends or founding group.",
+   "title": "People forming a circle"
+  },
+  {
+   "id": "newcomer-circle",
+   "note": "The newcomer reads, then confirms or discusses.",
+   "title": "New person with an existing circle"
+  }
+ ],
+ "topics": [
+  {"agreement": "Our shared purpose, in two or three sentences.", "id": "purpose", "questions": ["Why do you want to do this? What do you hope it gives you?", "What would make it worthwhile in six months?", "What would tell you it is time to stop?", "Picture this: the project goes well, but in a direction you did not expect. What would you still want, and what would you let go?"], "title": "Purpose and goals"},
+  {"agreement": "What we will not do.", "id": "values", "questions": ["What matters so much to you in how work is done that you would not trade it away?", "Which people, funders or methods would you not work with?", "Where is it fine for you two to differ?", "Picture this: a good opportunity requires a compromise that one of you dislikes. What happens?"], "title": "Values and beliefs"},
+  {"agreement": "Expected time, and how to say that it has changed.", "id": "commitment", "questions": ["How many hours can you honestly give in a normal week? In a hard month?", "What else comes first in your life?", "Picture this: one of you goes quiet for three weeks. What should the other do, and by when?", "Picture this: one of you is clearly doing much more. How will you notice and say it?"], "title": "Depth and commitment"},
+  {"agreement": "Channels, reply times, and time to think before deciding.", "id": "communication", "questions": ["Do you think by talking, by writing or by time alone?", "How do you prefer to receive difficult news?", "Which channel do you use, and how soon do you expect a reply?", "What do others often misread about you?", "Picture this: you disagree in a meeting and one of you becomes silent. What does silence mean for you?"], "title": "Thinking and communication styles"},
+  {"agreement": "Who owns what, how we decide, and what breaks a tie.", "id": "decisions", "questions": ["Who does what? Who can say that something is done?", "Which decisions can one person take alone, and which need both?", "Does one of you bring more experience, contacts, money or reputation? How might that shape whose view wins?", "Picture this: you cannot agree and a deadline is tomorrow. How is it decided?"], "title": "Decisions and power"},
+  {"agreement": "Raise concerns within a set time; talk directly first, then ask a named helper, then a mediator.", "id": "repair", "questions": ["What do you usually do when something bothers you?", "What helps you hear a concern, and what closes you off?", "Think of a past cooperation that went badly. What would you do differently? Share only what you are comfortable with.", "Picture this: a promise is broken. What is a fair first response?", "Whom would you both trust to help if you were stuck?"], "title": "Conflict and repair"},
+  {"agreement": "Notice, handover and a kind way to end.", "id": "leaving", "questions": ["What do you not want to be asked to do, or when do you not want to be contacted?", "How much notice is fair?", "What does each of you take, owe or hand over on leaving?", "Picture this: one of you needs to stop suddenly for health or family reasons."], "title": "Boundaries and leaving"},
+  {"agreement": "Split, ownership, credit and when to revisit. If there is no money, write that down too.", "id": "money", "questions": ["Is money involved now, or could it be later? Who pays costs and who receives income?", "Who owns what you make? Can either of you use it alone?", "How will each of you be named or credited?", "Picture this: the work you did together starts to earn money after one of you has left."], "title": "Money, ownership and credit"}
+ ]
+}

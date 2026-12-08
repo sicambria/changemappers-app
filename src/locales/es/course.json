@@ -1,0 +1,18 @@
+{
+  "title": "Cursos",
+  "description": "Cursos en línea para changemakers",
+  "noCourses": "Aún no hay cursos publicados.",
+  "heroBadge": "Aprendizaje en línea a tu ritmo",
+  "viewCourse": "Ver curso",
+  "statsLine": "{{modules}} módulos · {{enrolled}} inscritos",
+  "enroll": "Inscribirme",
+  "enrolled": "Inscrito",
+  "enrollFailed": "La inscripción falló. Inténtalo de nuevo.",
+  "markComplete": "Marcar como completada",
+  "completed": "Completada",
+  "progressFailed": "No se pudo guardar el progreso. Inténtalo de nuevo.",
+  "requestCertificate": "Solicitar certificado",
+  "certificateReady": "Certificado listo",
+  "downloadCertificate": "Descargar certificado",
+  "certificateFailed": "La solicitud falló. Inténtalo de nuevo."
+}

@@ -1,0 +1,343 @@
+{
+  "admin": {
+    "cannotSuspendSelf": "You cannot suspend yourself.",
+    "featureUnavailable": "This feature is not available right now.",
+    "invite": {
+      "acceptedCannotRevoke": "Accepted invites cannot be revoked.",
+      "cannotResend": "This invite cannot be resent.",
+      "directCreateFailed": "We could not create the invite. Please try again.",
+      "noLongerActive": "This invite is no longer active.",
+      "noRecipient": "This invite has no recipient email address.",
+      "resendFailed": "Failed to resend invite.",
+      "revokeFailed": "Failed to revoke invite.",
+      "validation": {
+        "commentMax": "The comment is too long.",
+        "emailMax": "The email address is too long.",
+        "emailRequired": "Please enter an email address.",
+        "reasonMin": "Please give a slightly longer reason.",
+        "subjectMax": "The subject is too long.",
+        "subjectMin": "The subject is too short.",
+        "subjectNoNewlines": "The subject cannot contain line breaks."
+      }
+    },
+    "seed": {
+      "batchCommunitiesCreated": "Demo communities created: {{created}}",
+      "batchCommunitiesCreatedWithSkipped": "Demo communities created: {{created}}, skipped: {{skipped}}",
+      "batchCommunitiesDeleted": "Demo communities deleted: {{deleted}}",
+      "batchEventsCreated": "Demo events created: {{created}}",
+      "batchEventsCreatedWithSkipped": "Demo events created: {{created}}, skipped: {{skipped}}",
+      "batchEventsDeleted": "Demo events deleted: {{deleted}}",
+      "batchSocialIssuesCreated": "Demo social issues created: {{created}}",
+      "batchSocialIssuesCreatedWithSkipped": "Demo social issues created: {{created}}, skipped: {{skipped}}",
+      "batchSocialIssuesDeleted": "Demo social issues deleted: {{deleted}}",
+      "batchUsersCreated": "Demo users created: {{created}}",
+      "batchUsersCreatedWithSkipped": "Demo users created: {{created}}, skipped: {{skipped}}",
+      "batchUsersDeleted": "Demo users deleted: {{deleted}}",
+      "batchWeakSignalsCreated": "Demo weak signals created: {{created}}",
+      "batchWeakSignalsCreatedWithSkipped": "Demo weak signals created: {{created}}, skipped: {{skipped}}",
+      "batchWeakSignalsDeleted": "Demo weak signals deleted: {{deleted}}",
+      "clearDemoSuccess": "Demo data has been cleared.",
+      "communityDeleted": "The community {{name}} has been deleted.",
+      "demoCommunityCreated": "Demo community {{name}} has been created.",
+      "demoEventCreated": "Demo event {{title}} has been created.",
+      "demoSocialIssueCreated": "The demo social issue {{title}} has been created.",
+      "demoUserCreated": "Demo user {{name}} ({{email}}) has been created.",
+      "demoUserDeleted": "Demo user {{name}} has been deleted.",
+      "demoWeakSignalCreated": "The demo weak signal {{title}} has been created.",
+      "eventDeleted": "The event {{title}} has been deleted.",
+      "networkUpdated": "Network updated: {{communities}} communities and {{events}} events.",
+      "onlyDemoCommunitiesDelete": "Only demo communities can be deleted here.",
+      "onlyDemoEventsDelete": "Only demo events can be deleted here.",
+      "onlyDemoSocialIssuesDelete": "Only demo social issues can be deleted here.",
+      "onlyDemoUsersDelete": "Only demo users can be deleted here.",
+      "onlyDemoWeakSignalsDelete": "Only demo weak signals can be deleted here.",
+      "socialIssueDeleted": "The social issue {{title}} has been deleted.",
+      "socialIssueNotFound": "We could not find that social issue.",
+      "uploadFailed": "The upload did not work. Please try again.",
+      "weakSignalDeleted": "The weak signal {{title}} has been deleted.",
+      "weakSignalNotFound": "We could not find that weak signal.",
+      "pastEventsDeleted": "Deleted {{count}} past events."
+    },
+    "settings": {
+      "cannotDeleteAdmin": "An administrator account cannot be deleted here.",
+      "cannotDeleteSelf": "You cannot delete your own account here.",
+      "deleteUserFailed": "We could not delete the user. Please try again.",
+      "fetchFailed": "We could not load the settings. Please try again.",
+      "registrationsFetchFailed": "We could not load the registrations. Please try again.",
+      "saveFailed": "We could not save the settings. Please try again."
+    },
+    "profileTypeChanged": "Profile type updated.",
+    "userRestored": "Suspension revoked.",
+    "userSuspended": "The user has been suspended.",
+    "manage": {
+      "usersDeleted": "{{count}} user(s) deleted.",
+      "usersDeletedWithAnonymized": "{{total}} user(s) processed: {{deleted}} fully deleted, {{anonymized}} anonymized (authored content retained).",
+      "deleteBlockedByLinkedRecords": "Delete blocked by linked records ({{constraint}}).",
+      "deleteFailed": "We could not delete it. Please try again."
+    },
+    "campaigns": {
+      "createFailed": "Failed to create campaign.",
+      "listFailed": "Failed to load campaigns.",
+      "statsFailed": "Failed to load campaign stats.",
+      "attachFailed": "Failed to attach invites to campaign.",
+      "generateFailed": "Failed to generate invites for campaign.",
+      "notFound": "Campaign not found.",
+      "validation": {
+        "nameMin": "Campaign name is too short.",
+        "nameMax": "Campaign name is too long.",
+        "descriptionMax": "Campaign description is too long.",
+        "inviteRequired": "Select at least one invite.",
+        "countMin": "Generate at least one invite.",
+        "countMax": "Cannot generate more than 100 invites at once."
+      }
+    }
+  },
+  "common": {
+    "adminRequired": "admin authorization required.",
+    "deleteFailed": "We could not delete it. Please try again.",
+    "failed": "Something went wrong. Please try again.",
+    "forbidden": "You do not have permission.",
+    "invalidData": "Some of the details are not valid. Please check them and try again.",
+    "invalidEmail": "Invalid email address.",
+    "loadFailed": "Failed to load data.",
+    "loginRequired": "Please sign in to continue.",
+    "operationFailed": "The operation failed.",
+    "saveFailed": "We could not save your changes. Please try again.",
+    "searchFailed": "The search did not work. Please try again.",
+    "settingSaveFailed": "Failed to save setting.",
+    "unauthorized": "Unauthorized action.",
+    "updateFailed": "We could not update it. Please try again."
+  },
+  "community": {
+    "createFailed": "We could not create the community. Please try again.",
+    "created": "The community has been created.",
+    "deleted": "The community has been deleted.",
+    "idRequired": "Please choose a community.",
+    "join": {
+      "accepted": "The request has been accepted.",
+      "alreadyMember": "You are already a member of this community.",
+      "alreadyRequested": "You have already asked to join this community.",
+      "banned": "You cannot join this community.",
+      "rejected": "The request has been declined.",
+      "requestFailed": "We could not send your request. Please try again.",
+      "requestNotFoundOrProcessed": "This request was not found, or it has already been handled.",
+      "requestSent": "Your request to join has been sent.",
+      "requestsFetchFailed": "We could not load the join requests. Please try again."
+    },
+    "leave": {
+      "failed": "We could not remove you from the community. Please try again.",
+      "notMember": "You are not a member of this community.",
+      "ownerCannotLeave": "Owners cannot leave their community. Please hand over ownership first.",
+      "success": "You have left the community."
+    },
+    "loadFailed": "We could not load the community. Please try again.",
+    "notFound": "We could not find that community.",
+    "updated": "The community has been updated.",
+    "validation": {
+      "nameMin": "Name must be at least 3 characters"
+    }
+  },
+  "connection": {
+    "accepted": "Connection accepted.",
+    "alreadyConnected": "You are already connected.",
+    "alreadyRequested": "You already sent a connection request.",
+    "cannotConnectSelf": "You cannot connect with yourself.",
+    "cannotRequest": "You cannot send a connection request to this user.",
+    "cannotRequestUser": "You cannot send a connection request to this user.",
+    "createdFromReverse": "Connection created because they had already selected you.",
+    "fetchFailed": "We could not load your connections. Please try again.",
+    "notFound": "This connection was not found.",
+    "notReceiver": "This request was not sent to you.",
+    "notification": {
+      "acceptedMessage": "{{name}} accepted your connection request.",
+      "acceptedTitle": "Connection accepted"
+    },
+    "rateLimited": "You have sent many requests in a short time. Please try again later.",
+    "recommendationsFetchFailed": "We could not load recommendations. Please try again.",
+    "rejected": "Connection request declined.",
+    "removed": "Connection deleted.",
+    "requestFailed": "We could not send the connection request. Please try again.",
+    "requestNotFound": "This connection request was not found.",
+    "requestResent": "Your connection request was sent again.",
+    "requestSent": "Your connection request was sent.",
+    "requestsFetchFailed": "We could not load connection requests. Please try again.",
+    "statusFetchFailed": "We could not check the connection status. Please try again."
+  },
+  "event": {
+    "created": "Event created.",
+    "deleted": "Event deleted.",
+    "notFound": "Event not found.",
+    "notRegistered": "You are not registered for this event.",
+    "registrationCancelled": "Your registration was cancelled.",
+    "rsvpFailed": "We could not save your RSVP for this event.",
+    "rsvpSuccess": "Your RSVP was saved.",
+    "upcomingFetchFailed": "We could not load upcoming events. Please try again.",
+    "updated": "Event updated.",
+    "validation": {
+      "titleMin": "The title needs at least 3 characters."
+    }
+  },
+  "feedback": {
+    "email": {
+      "expectationLabel": "Expected outcome:",
+      "expectationText": "Expected outcome",
+      "guest": "Guest",
+      "improvementLabel": "Suggested improvement:",
+      "otherLabel": "Other comments:",
+      "realityLabel": "Actual result:",
+      "realityText": "Actual result",
+      "subject": "New Feedback: {{type}}",
+      "title": "New feedback received",
+      "typeLabel": "Type:",
+      "userIdLabel": "User ID:"
+    },
+    "fetchFailed": "Failed to fetch feedback.",
+    "settingsUpdateFailed": "We could not update the feedback settings. Please try again.",
+    "statusUpdateFailed": "We could not update the feedback status. Please try again.",
+    "submitFailed": "We could not send your feedback. Please try again.",
+    "tooManySubmissions": "We have received a lot of feedback from your network. Please try again later.",
+    "validation": {
+      "expectationRequired": "Please describe what you expected.",
+      "realityRequired": "Please describe what actually happened."
+    }
+  },
+  "ideas": {
+    "fetchFailed": "Failed to load ideas.",
+    "submitFailed": "Failed to submit your idea.",
+    "tooManySubmissions": "Too many submissions. Please try again later.",
+    "voteFailed": "Failed to register your vote.",
+    "commentFailed": "Failed to post your comment.",
+    "commentNotFound": "Comment not found.",
+    "commentDeleteFailed": "Failed to delete the comment.",
+    "statusUpdateFailed": "Failed to update the idea status."
+  },
+  "graph": {
+    "loadFailed": "We could not load the graph. Please try again."
+  },
+  "invite": {
+    "acceptFailed": "We could not accept the invite. Please try again.",
+    "cannotSend": "This invite can no longer be sent.",
+    "createFailed": "We could not create the invite. Please try again.",
+    "expired": "This invite has expired.",
+    "fetchFailed": "We could not load your invites. Please try again.",
+    "noLongerUsable": "This invite can no longer be used.",
+    "noSlots": "You have no invites left to send.",
+    "notFound": "Invite not found.",
+    "openFailed": "We could not open the invite. Please try again.",
+    "rateLimited": "You are sending invites very quickly. Please wait a moment and try again.",
+    "resendLimit": "Invite can be resent at most 3 times.",
+    "sendFailed": "We could not send the invite. Please try again.",
+    "statsFetchFailed": "We could not load your invite statistics. Please try again.",
+    "validationFailed": "The invite details are not valid. Please check them and try again."
+  },
+  "engagement": {
+    "invalidState": "This engagement is no longer in a state that allows this action. Reload the page and try again."
+  },
+  "network": {
+    "retro": {
+      "saveFailed": "Failed to save the retrospective.",
+      "notFound": "Retrospective not found.",
+      "validation": {
+        "titleMin": "Title must be at least 2 characters.",
+        "titleMax": "Title must be at most 160 characters.",
+        "narrativeMin": "Please write a narrative.",
+        "narrativeMax": "Narrative must be at most 10000 characters."
+      }
+    },
+    "health": {
+      "captureFailed": "Failed to capture the health snapshot."
+    },
+    "createFailed": "Failed to create the network.",
+    "cycleDetected": "This nesting would create a network cycle.",
+    "membershipAlreadyOpen": "This membership is already pending or active.",
+    "membershipFailed": "Failed to process the membership request.",
+    "membershipNotFound": "Membership not found.",
+    "membershipNotOpen": "This membership is no longer pending or active.",
+    "membershipNotPending": "This membership request is no longer pending.",
+    "notFound": "Network not found.",
+    "partners": {
+      "loadFailed": "Failed to load partner networks.",
+      "tooManyRequests": "Too many partner requests. Please try again later."
+    },
+    "rateLimited": "You're creating networks too quickly. Please try again later.",
+    "updateFailed": "Failed to update the network.",
+    "validation": {
+      "descriptionMax": "Description must be at most 2000 characters.",
+      "memberXor": "Provide either a member community or a member network, not both.",
+      "nameMax": "Name must be at most 120 characters.",
+      "nameMin": "Name must be at least 2 characters.",
+      "websiteUrl": "Please enter a valid website URL."
+    }
+  },
+  "onboarding": {
+    "errors": {
+      "countryRequired": "Please choose your country."
+    },
+    "validation": {
+      "baseArchetypesRequired": "Please choose at least one archetype.",
+      "bioMin": "Please write a little more about yourself.",
+      "taglineMin": "Please make your tagline a little longer."
+    }
+  },
+  "profile": {
+    "levelUpdateFailed": "We could not update your sphere of influence. Please try again.",
+    "levelUpdated": "Your sphere of influence was updated.",
+    "loadFailed": "We could not load this profile. Please try again.",
+    "notAllowedForAction": "You are not allowed to perform this action.",
+    "notAvailable": "This profile is not available.",
+    "notLoggedInForAction": "Please sign in to do this."
+  },
+  "proximity": {
+    "communityMessage": "{{name}} is about {{distance}} km from you.",
+    "communityTitle": "A community near you: {{name}}",
+    "userMessage": "{{name}} is about {{distance}} km from you.",
+    "userTitle": "A member near you: {{name}}"
+  },
+  "report": {
+    "alreadyReported": "You have already reported this.",
+    "blockCheckFailed": "We could not check the block status. Please try again.",
+    "cannotReportSelf": "You cannot report yourself.",
+    "fetchFailed": "We could not load the reports. Please try again.",
+    "notFound": "This report was not found.",
+    "statusUpdateFailed": "We could not update the report status. Please try again.",
+    "statusUpdated": "Report status updated.",
+    "submitFailed": "We could not send your report. Please try again.",
+    "submitted": "Thank you. Your report was sent.",
+    "unblockFailed": "We could not remove the block. Please try again.",
+    "userNotBlocked": "This person is not blocked.",
+    "userUnblocked": "The block was removed."
+  },
+  "research": {
+    "memberNotInvitable": "This person already has an active membership or an open invitation."
+  },
+  "user": {
+    "accountDeleted": "Your account has been deleted.",
+    "algorithmicMatchingDisabled": "Algorithmic matching is switched off.",
+    "algorithmicMatchingEnabled": "Algorithmic matching is switched on.",
+    "blockFailed": "We could not block this member. Please try again.",
+    "blocked": "The member has been blocked.",
+    "cancelFailed": "We could not cancel the scheduled deletion. Please try again.",
+    "defaultName": "A Changemappers member",
+    "deleteFailed": "We could not delete your account. Please try again.",
+    "deletionCancelled": "The scheduled deletion has been cancelled.",
+    "deletionScheduleFailed": "We could not schedule the deletion. Please try again.",
+    "deletionScheduled": "Your account deletion will start in {{days}} days. You can cancel deletion with the link below.",
+    "exportFailed": "We could not prepare your data export. Please try again.",
+    "exportReady": "Your data export is ready.",
+    "idRequired": "User ID is required.",
+    "invalidConfirmation": "The confirmation did not match. Please try again.",
+    "notFound": "We could not find that member.",
+    "processingRestricted": "The processing of your data is now restricted.",
+    "processingRestrictionLifted": "The restriction on processing your data has been lifted.",
+    "recentFetchFailed": "We could not load recent members. Please try again.",
+    "sensitiveMatchingDisabled": "Matching on sensitive information is switched off.",
+    "stepUpRequired": "For your security, please re-authenticate before deleting your account."
+  },
+  "socialIssue": {
+    "dispute": {
+      "issueClosed": "This issue is closed and no longer accepts improvement proposals.",
+      "tooManyProposals": "Too many improvement proposals. Please try again later.",
+      "tooManyResolutions": "Too many proposal resolutions. Please try again later."
+    }
+  }
+}

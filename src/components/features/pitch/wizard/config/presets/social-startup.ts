@@ -1,0 +1,45 @@
+import type { WizardDefinition } from '../wizard-types';
+import {
+  callToActionStep,
+  expectedOutcomesStep,
+  localContextStep,
+  locationStep,
+  mainObstaclesStep,
+  nameStep,
+  needsStep,
+  rdgTagsStep,
+  stageStep,
+  summaryStep,
+  systemicChallengeStep,
+  teamDescriptionStep,
+  topicTagsStep,
+  visionStep,
+} from './shared-steps';
+
+export const socialStartupPreset: WizardDefinition = {
+  id: 'social-startup',
+  titleKey: 'presets.socialStartup.title',
+  descriptionKey: 'presets.socialStartup.description',
+  iconName: 'Rocket',
+  defaultValues: {
+    temporalClass: 'PROJECT',
+    stage: 'IDEA',
+    usePlatformMessaging: true,
+  },
+  steps: [
+    nameStep(),
+    summaryStep('steps.summary.mentor'),
+    locationStep('steps.location.mentor', 'credibility'),
+    localContextStep('steps.localContext.mentor', 'resonance'),
+    systemicChallengeStep('steps.systemicChallenge.mentor'),
+    visionStep('steps.vision.mentor'),
+    rdgTagsStep(),
+    topicTagsStep(),
+    stageStep('steps.stage.mentorStartup'),
+    expectedOutcomesStep('steps.expectedOutcomes.mentor'),
+    teamDescriptionStep('steps.teamDescription.mentor'),
+    mainObstaclesStep('steps.mainObstacles.mentor'),
+    needsStep(),
+    callToActionStep('steps.callToAction.mentor'),
+  ],
+};

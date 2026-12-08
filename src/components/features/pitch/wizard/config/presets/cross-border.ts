@@ -1,0 +1,45 @@
+import type { WizardDefinition } from '../wizard-types';
+import {
+  callToActionStep,
+  expectedOutcomesStep,
+  localContextStep,
+  locationStep,
+  mainObstaclesStep,
+  nameStep,
+  needsStep,
+  rdgTagsStep,
+  stageStep,
+  summaryStep,
+  systemicChallengeStep,
+  teamDescriptionStep,
+  topicTagsStep,
+  visionStep,
+} from './shared-steps';
+
+export const crossBorderPreset: WizardDefinition = {
+  id: 'cross-border',
+  titleKey: 'presets.crossBorder.title',
+  descriptionKey: 'presets.crossBorder.description',
+  iconName: 'Globe',
+  defaultValues: {
+    temporalClass: 'GENERATIONAL',
+    stage: 'RESEARCH',
+    usePlatformMessaging: true,
+  },
+  steps: [
+    nameStep(),
+    summaryStep('steps.summary.mentor'),
+    locationStep('steps.location.mentorCrossBorder', 'credibility'),
+    localContextStep('steps.localContext.mentorCrossBorder', 'resonance'),
+    systemicChallengeStep('steps.systemicChallenge.mentor'),
+    visionStep('steps.vision.mentor'),
+    rdgTagsStep(),
+    topicTagsStep(),
+    stageStep('steps.stage.mentor'),
+    expectedOutcomesStep('steps.expectedOutcomes.mentor'),
+    teamDescriptionStep('steps.teamDescription.mentor'),
+    mainObstaclesStep('steps.mainObstacles.mentor'),
+    needsStep(),
+    callToActionStep('steps.callToAction.mentor'),
+  ],
+};

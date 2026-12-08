@@ -1,0 +1,197 @@
+{
+  "picker": {
+    "title": "How are you changing the world?",
+    "subtitle": "Choose the approach that best describes your initiative. This shapes the questions we ask and the framework we use.",
+    "start": "Start"
+  },
+  "presets": {
+    "socialStartup": {
+      "title": "Social Startup",
+      "description": "A venture combining lean startup thinking with regenerative and socio-ecological frameworks. Building something new to solve a systemic problem."
+    },
+    "localCommunity": {
+      "title": "Community Initiative",
+      "description": "Grassroots changemaking for a community that has faced social injustice. Rooted in lived experience and long-term transformation."
+    },
+    "crossBorder": {
+      "title": "Cross-Border Initiative",
+      "description": "A major initiative that spans regions or countries, requiring multi-stakeholder coordination and systemic change at scale."
+    },
+    "policyFeedback": {
+      "title": "Policy & Legislation",
+      "description": "Complex feedback or proposals to government bodies — legislation changes, regulatory reform, or public policy initiatives."
+    }
+  },
+  "fields": {
+    "name": "Initiative name",
+    "summary": "One-sentence summary",
+    "location": "Primary location",
+    "localContext": "Local context",
+    "systemicChallenge": "Systemic challenge",
+    "vision": "Vision",
+    "rdgTags": "Regenerative goals",
+    "topicTags": "Topic tags",
+    "stage": "Current stage",
+    "expectedOutcomes": "Expected outcomes",
+    "teamDescription": "Team",
+    "experience": "Relevant experience",
+    "evidenceLinks": "Evidence links",
+    "mainObstacles": "Main obstacles",
+    "needsFunding": "Needs funding",
+    "needsPartners": "Needs partners",
+    "needsVolunteers": "Needs volunteers",
+    "callToAction": "Call to action",
+    "protocolLabels": "Protocol labels",
+    "selectPlaceholder": "Select…",
+    "tagsPlaceholder": "Type and press Enter",
+    "removeTag": "Remove {{tag}}"
+  },
+  "steps": {
+    "name": {
+      "mentor": "Your initiative's name is often the first thing a potential collaborator sees. Make it specific and action-oriented — tell them what you're doing, not just what you care about."
+    },
+    "summary": {
+      "mentor": "A single clear sentence that captures the essence. If you can't explain it in one sentence, the idea may need more clarity. This is the hook that makes people want to learn more.",
+      "mentorPolicy": "Frame your proposal in one sentence that a policymaker can immediately understand. Clarity here determines whether your work gets read."
+    },
+    "location": {
+      "mentor": "Where is this initiative rooted? Specificity builds credibility — funders and partners want to know the geographic context.",
+      "mentorCommunity": "Where is your community located? Being specific about place signals that you understand the local realities and aren't speaking abstractly.",
+      "mentorCrossBorder": "List the primary region or country, then note the others in context. Cross-border work needs a clear home base."
+    },
+    "localContext": {
+      "mentor": "What does someone need to understand about this place and community to understand why this initiative matters here? Context creates resonance.",
+      "mentorCommunity": "Describe the history of injustice or exclusion that makes this initiative necessary. This is where your lived experience speaks louder than any credential.",
+      "mentorCrossBorder": "Describe the regional context that spans borders — the shared challenge that makes collaboration across boundaries necessary.",
+      "mentorPolicy": "What is the policy or regulatory landscape that your proposal is responding to? Anchor your proposal in the existing context."
+    },
+    "systemicChallenge": {
+      "mentor": "Describe the root cause — not just the symptom — of the problem you are addressing. This is where emotional resonance lives: the gap between what is and what should be.",
+      "mentorCommunity": "What structural conditions — political, economic, historical — have created the situation your community is facing? Name the system, not just the pain.",
+      "mentorPolicy": "What systemic failure in existing policy or law is this proposal addressing? Be precise about where the system breaks down."
+    },
+    "vision": {
+      "mentor": "What does success look like in 10 years? A vivid vision helps people understand what they are building toward — and whether they want to join you.",
+      "mentorCommunity": "What does your community look like when it has healed and thrived? Describe the world you are working toward, not just the absence of the problem.",
+      "mentorPolicy": "What changes when your proposal is implemented? Describe the concrete difference in people's lives, not the policy language itself."
+    },
+    "rdgTags": {
+      "mentor": "Linking your work to Regenerative Development Goals shows you understand the broader landscape. Funders and aligned initiatives use these to find each other — choose up to 5 that genuinely fit."
+    },
+    "topicTags": {
+      "mentor": "Add tags to help people discover your initiative. Use existing taxonomy terms or create specific descriptors. Up to 5 tags. This step is optional."
+    },
+    "stage": {
+      "mentor": "Where are you in the journey? Honesty about your stage helps collaborators calibrate what kind of support is most useful right now.",
+      "mentorStartup": "Lean thinking values knowing where you are in the build-measure-learn cycle. Being at the idea stage is not a weakness — it is clarity.",
+      "mentorPolicy": "Is this a research phase, a draft proposal, or an active campaign? Stage helps stakeholders know how to engage."
+    },
+    "expectedOutcomes": {
+      "mentor": "What specific, observable changes will result from your work? Concrete outcomes build credibility with funders and partners.",
+      "mentorCommunity": "What will be measurably different in your community? Focus on outcomes that matter to the people directly affected, not just indicators that look good in a report.",
+      "mentorPolicy": "What policy or regulatory change will result? Be specific about the text, scope, and timeline."
+    },
+    "teamDescription": {
+      "mentor": "Who you are matters as much as what you propose. Sharing your team's lived experience with this challenge builds trust before anyone has seen your results.",
+      "mentorCommunity": "Describe the community members behind this initiative. Credibility here comes from proximity to the issue, not from credentials."
+    },
+    "mainObstacles": {
+      "mentor": "What stands between you and success? Naming obstacles honestly demonstrates strategic thinking — it shows you understand the landscape, not just the ideal scenario.",
+      "mentorPolicy": "What political, institutional, or resource barriers make this proposal difficult? Acknowledging them demonstrates that you have thought through the implementation."
+    },
+    "needs": {
+      "mentor": "Being clear about what you need makes it easy for the right collaborators to step forward. Select all that apply.",
+      "funding": "Needs funding",
+      "partners": "Needs implementation partners",
+      "volunteers": "Needs volunteers"
+    },
+    "callToAction": {
+      "mentor": "What do you want someone to do after reading your pitch? A specific, concrete ask gets action. A vague ask gets goodwill and nothing more.",
+      "mentorPolicy": "What do you want decision-makers, advocates, or citizens to do? A specific ask drives action."
+    },
+    "protocolLabels": {
+      "mentor": "If this initiative involves Indigenous knowledge or community data, add the appropriate Traditional Knowledge or Biocultural protocol labels. This step is optional but important if it applies."
+    }
+  },
+  "highlight": {
+    "trust": "Building trust",
+    "clarity": "Creating clarity",
+    "credibility": "Establishing credibility",
+    "resonance": "Emotional resonance"
+  },
+  "step": {
+    "optional": "Optional — you can skip this"
+  },
+  "nav": {
+    "back": "← Back",
+    "next": "Next →",
+    "stepOf": "Step {{current}} of {{total}}"
+  },
+  "errors": {
+    "required": "This field is required",
+    "selectOne": "Please select at least one option"
+  },
+  "preview": {
+    "title": "Review your pitch",
+    "edit": "Edit",
+    "saveDraft": "Save as Draft",
+    "savePublish": "Save & Publish",
+    "saving": "Saving…"
+  },
+  "research": {
+    "title": "Deepen your research",
+    "note": "Copy this prompt into any deep research tool (Perplexity, ChatGPT, Claude) to find evidence, precedents, and expert communities relevant to your initiative.",
+    "badge": "Optional — highly recommended",
+    "copy": "Copy prompt",
+    "copied": "Copied!"
+  },
+  "adversarial": {
+    "title": "Stress-test your pitch",
+    "note": "The strongest pitches have been tested by a critical voice before going public. Use this prompt to find blind spots, weak assumptions, and counter-arguments — then strengthen your pitch in response."
+  },
+  "shell": {
+    "done": "Your pitch has been saved."
+  },
+  "options": {
+    "stage": [
+      { "value": "IDEA", "label": "Idea" },
+      { "value": "RESEARCH", "label": "Research" },
+      { "value": "PROTOTYPE", "label": "Prototype" },
+      { "value": "PILOT", "label": "Pilot" },
+      { "value": "OPERATING", "label": "Operating" },
+      { "value": "SCALING", "label": "Scaling" }
+    ],
+    "protocolLabels": [
+      { "value": "TK_NOTICE", "label": "TK Notice" },
+      { "value": "TK_ATTRIBUTION", "label": "TK Attribution" },
+      { "value": "BC_NOTICE", "label": "BC Notice" },
+      { "value": "BC_PROVENANCE", "label": "BC Provenance" }
+    ]
+  },
+  "patterns": {
+    "title": "Change patterns that may fit your pitch",
+    "note": "Suggested from the words in your pitch. A starting point for research, not a verdict.",
+    "learnMore": "Explore all change patterns"
+  },
+  "related": {
+    "title": "Related pitches",
+    "note": "Published pitches that share a goal or topic with yours. Worth a look before you save.",
+    "filterNeed": "Needs",
+    "filterStage": "Stage",
+    "all": "All",
+    "needFunding": "Funding",
+    "needPartners": "Partners",
+    "needVolunteers": "Volunteers",
+    "view": "View full pitch",
+    "message": "Send message",
+    "empty": "No related pitches match these filters.",
+    "stage": {
+      "IDEA": "Idea",
+      "RESEARCH": "Research",
+      "PROTOTYPE": "Prototype",
+      "PILOT": "Pilot",
+      "OPERATING": "Operating",
+      "SCALING": "Scaling"
+    }
+  }
+}

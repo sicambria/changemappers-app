@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "profiles": ["dev", "ci", "production"],
+  "phases": ["bootstrap-started", "schema", "app-role-grants", "foundation-seed", "shadow-ready"],
+  "identity": "database-scoped UUID; bootstrap fingerprint hashes this manifest, ordered active migration SQL, schema, seed, Prisma config, package scripts, and bootstrap implementation",
+  "fixtures": "CI_E2E fixtures are restricted to disposable CI/E2E targets",
+  "shadow": "dedicated database; UUID-stamped and distinct from the migration target before Prisma shadow replay"
+}

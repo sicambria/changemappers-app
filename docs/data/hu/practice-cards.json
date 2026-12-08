@@ -1,0 +1,84 @@
+{
+  "cards": [
+    {
+      "id": "arrive",
+      "title": "Érkezz meg oda, ahol vagy",
+      "invitation": "Néhány perc a testednek, minden más előtt.",
+      "steps": [
+        "Vedd észre, hol van megtámasztva a tested: a talpadnál, az ülésnél, a hátadnál.",
+        "Ha kényelmes, legyen a kilégzésed kicsit hosszabb a belégzésednél.",
+        "Kérdezd meg magadtól, mi segítene most: víz, étel, pihenés, melegség vagy mozgás. Ha tudsz, válassz egyet."
+      ]
+    },
+    {
+      "id": "belong",
+      "title": "Egy kis rituálé az összetartozásért",
+      "invitation": "Az összetartozás gyakran apró, újra meg újra megtett dolgokból nő ki.",
+      "steps": [
+        "Gondolj valakire vagy egy közösségre, akivel otthon érzed magad.",
+        "Tégy egy egyszerű gesztust: egy köszöntés, egy közös tea, egy üzenet, hogy gondolsz rá.",
+        "Ha van kedved, válassz egy pillanatot, amikor újra megteheted."
+      ]
+    },
+    {
+      "id": "voice",
+      "title": "Találd meg a tiszta hangodat",
+      "invitation": "Az igen többet jelent, ha a nem is lehetséges.",
+      "steps": [
+        "Gondolj egy apróságra, amit inkább nem vállalnál.",
+        "Próbáld kimondani kedvesen és röviden: „Köszönöm, hogy megkérdeztél. Ezúttal nem.”",
+        "Válassz egy kis kockázatú pillanatot valakivel, akivel biztonságban érzed magad. Te döntöd el, használod-e."
+      ]
+    },
+    {
+      "id": "promise",
+      "title": "Egy ígéret magadnak",
+      "invitation": "Egy kis állandóság helyet adhat a többinek.",
+      "steps": [
+        "Válassz valami egészen kicsit, ami fontos neked.",
+        "Döntsd el, mikor és hol történhetne meg.",
+        "Ha nem történik meg, igazítsd át kedvesen. Úgy alakítod, ahogy neked jó."
+      ]
+    },
+    {
+      "id": "experiment",
+      "title": "Egy kis kísérlet",
+      "invitation": "A kíváncsiság könnyebb lehet, mint a hibátlanság.",
+      "steps": [
+        "Nevezz meg valamit, amin szeretnél változtatni.",
+        "Próbálj ki egy akkora változtatást, amelyet vissza lehet csinálni.",
+        "Utána kérdezd meg, mit tanultál. Bármilyen válasz hasznos."
+      ]
+    },
+    {
+      "id": "listen",
+      "title": "Figyelj, hogy megérts",
+      "invitation": "A meghallgatás ajándék, amelyet adhatsz és kaphatsz.",
+      "steps": [
+        "Hívj meg valakit, hogy meséljen valamiről, ami fontos neki.",
+        "Hallgasd néhány percig tanácsadás és javítgatás nélkül.",
+        "Mondd vissza, amit hallottál, és kérdezd meg, mi maradt ki."
+      ]
+    },
+    {
+      "id": "sides",
+      "title": "Nézd három oldalról",
+      "invitation": "Egy helyzetnek gyakran több igaz története van.",
+      "steps": [
+        "Válassz egy enyhe, hétköznapi nézeteltérést vagy fejtörőt.",
+        "Írd le gondolatban a saját oldaladról, a másikéról, és egy olyan emberéről, aki mindkettőtökkel törődik.",
+        "Figyeld meg, felbukkan-e új lehetőség."
+      ]
+    },
+    {
+      "id": "web",
+      "title": "Vedd észre a tágabb szövevényt",
+      "invitation": "Egy átlagos napnak sok kéz és élőlény a része.",
+      "steps": [
+        "Válassz valamit a közeledben, például az ételedet vagy az ablakból nyíló látványt.",
+        "Gondolkodj el azokon az embereken, helyeken és élőlényeken, amelyek kapcsolódnak hozzá.",
+        "Ha szeretnéd, válassz egy apró módot, ahogyan visszaadhatsz valamit."
+      ]
+    }
+  ]
+}

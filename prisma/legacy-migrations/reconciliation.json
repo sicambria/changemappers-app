@@ -1,0 +1,21 @@
+{
+  "formatVersion": 1,
+  "reason": "Prod applied two legacy migrations with pre-rename bytes (commit fcbc6092c edited already-applied SQL in place on 2026-05-18); the frozen archive holds post-rename bytes. This file records the exact applied checksums as reconciled sources so the deploy preflight accepts the proven prod ledger without editing the frozen archive.",
+  "incident": "docs/errors/2026-10/20261022-prod-deploy-legacy-checksum-block.md",
+  "entries": [
+    {
+      "name": "20260204140556_init",
+      "appliedChecksum": "61e4d8a1fc62adf62f216dab2456d31f4a802189c33eaa85f189b9b86f884d93",
+      "archivedChecksum": "0385ff46af50fb6275a3cc56e15d56423a632d3bf353aec7ffba177228aad6d5",
+      "provenance": "git show fcbc6092c^:prisma/migrations/20260204140556_init/migration.sql | sha256sum",
+      "explanation": "2026-05-18 Komalom->Appreciate rename edited this already-applied migration SQL in place; prod holds the pre-edit bytes."
+    },
+    {
+      "name": "20260321101826_sync_schema",
+      "appliedChecksum": "bda21538720b3ba5cccae55c7497cef72525f0df008094ccbf72c1580ac67c04",
+      "archivedChecksum": "79a094426e65113805604b9b25d630422f31a011f69e5c6e98480ab5c5d75953",
+      "provenance": "git show fcbc6092c^:prisma/migrations/20260321101826_sync_schema/migration.sql | sha256sum",
+      "explanation": "2026-05-18 Komalom->Appreciate rename edited this already-applied migration SQL in place; prod holds the pre-edit bytes."
+    }
+  ]
+}

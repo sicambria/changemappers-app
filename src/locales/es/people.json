@@ -1,0 +1,39 @@
+{
+  "title": "Buscar personas",
+  "subtitle": "Busca miembros por valores, habilidades, RDG y más.",
+  "empty": "Ningún miembro coincide con estos filtros. Prueba a ampliar la búsqueda.",
+  "error": "La búsqueda falló. Inténtalo de nuevo.",
+  "browseMap": "Explorar el mapa",
+  "filters": {
+    "query": "Nombre",
+    "city": "Ciudad",
+    "archetypes": "Arquetipos",
+    "values": "Valores",
+    "interests": "Intereses (separados por comas)",
+    "interestsPlaceholder": "p. ej. permacultura, facilitación",
+    "rdgs": "Objetivos regenerativos (RDG)",
+    "skillsOffered": "Habilidades ofrecidas (separadas por comas)",
+    "skillsOfferedPlaceholder": "p. ej. mentoría, programación",
+    "supportNeeded": "Apoyo necesario (separado por comas)",
+    "supportNeededPlaceholder": "p. ej. financiación, espacio",
+    "causes": "Slugs de causas (separados por comas)",
+    "causesPlaceholder": "p. ej. topic-permaculture",
+    "languages": "Idiomas (separados por comas)",
+    "languagesPlaceholder": "p. ej. es, en",
+    "changemakerLevel": "Esfera de influencia",
+    "verificationLevel": "Verificación",
+    "availableOnly": "Solo disponibles",
+    "any": "Cualquiera",
+    "search": "Buscar",
+    "clear": "Limpiar"
+  },
+  "card": {
+    "canHelpWith": "En qué puedo ayudar",
+    "needsHelpWith": "Qué ayuda necesito",
+    "focusNow": "Foco actual"
+  },
+  "pager": {
+    "prev": "Anterior",
+    "next": "Siguiente"
+  }
+}

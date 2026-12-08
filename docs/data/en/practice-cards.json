@@ -1,0 +1,84 @@
+{
+  "cards": [
+    {
+      "id": "arrive",
+      "title": "Arrive where you are",
+      "invitation": "A few minutes for your body, before anything else.",
+      "steps": [
+        "Notice where your body is supported: feet, seat, back.",
+        "Let your out-breath be a little longer than your in-breath, if that feels comfortable.",
+        "Ask yourself what would help right now: water, food, rest, warmth or movement. Choose one if you can."
+      ]
+    },
+    {
+      "id": "belong",
+      "title": "A small ritual of belonging",
+      "invitation": "Belonging often grows from small things done again and again.",
+      "steps": [
+        "Think of someone or some group you feel at home with.",
+        "Offer a simple gesture: a greeting, a shared cup of tea, a message that says you are thinking of them.",
+        "If you like, choose a moment when you could do it again."
+      ]
+    },
+    {
+      "id": "voice",
+      "title": "Find your clear voice",
+      "invitation": "Your yes means more when your no is possible.",
+      "steps": [
+        "Think of one small thing you would rather not take on.",
+        "Try saying it kindly and briefly: “Thank you for asking. I will not this time.”",
+        "Choose a low-risk moment with someone you feel safe with. You decide whether to use it."
+      ]
+    },
+    {
+      "id": "promise",
+      "title": "One promise to yourself",
+      "invitation": "A little steadiness can make room for the rest.",
+      "steps": [
+        "Pick something very small that matters to you.",
+        "Decide when and where it could happen.",
+        "If it does not happen, adjust it with kindness. It is yours to shape."
+      ]
+    },
+    {
+      "id": "experiment",
+      "title": "A small experiment",
+      "invitation": "Curiosity can be lighter than getting it right.",
+      "steps": [
+        "Name something you would like to be different.",
+        "Try one change small enough to undo.",
+        "Afterwards, ask what you learned. Any answer is useful."
+      ]
+    },
+    {
+      "id": "listen",
+      "title": "Listen to understand",
+      "invitation": "Being heard is a gift you can offer and receive.",
+      "steps": [
+        "Invite someone to tell you about something that matters to them.",
+        "Listen without advising or correcting for a few minutes.",
+        "Say back what you heard, and ask what you missed."
+      ]
+    },
+    {
+      "id": "sides",
+      "title": "Look from three sides",
+      "invitation": "A situation often has more than one true story.",
+      "steps": [
+        "Choose a mild, everyday disagreement or puzzle.",
+        "Describe it from your side, from another person's side, and from someone who cares about you both.",
+        "Notice whether any new option appears."
+      ]
+    },
+    {
+      "id": "web",
+      "title": "Notice the wider web",
+      "invitation": "Many hands and living things are part of an ordinary day.",
+      "steps": [
+        "Pick one thing near you, such as your meal or a window view.",
+        "Wonder about the people, places and living beings connected to it.",
+        "If you wish, choose one small way to give something back."
+      ]
+    }
+  ]
+}

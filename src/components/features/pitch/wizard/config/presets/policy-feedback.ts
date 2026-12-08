@@ -1,0 +1,45 @@
+import type { WizardDefinition } from '../wizard-types';
+import {
+  callToActionStep,
+  expectedOutcomesStep,
+  localContextStep,
+  locationStep,
+  mainObstaclesStep,
+  nameStep,
+  needsStep,
+  rdgTagsStep,
+  stageStep,
+  summaryStep,
+  systemicChallengeStep,
+  teamDescriptionStep,
+  topicTagsStep,
+  visionStep,
+} from './shared-steps';
+
+export const policyFeedbackPreset: WizardDefinition = {
+  id: 'policy-feedback',
+  titleKey: 'presets.policyFeedback.title',
+  descriptionKey: 'presets.policyFeedback.description',
+  iconName: 'FileText',
+  defaultValues: {
+    temporalClass: 'PROJECT',
+    stage: 'RESEARCH',
+    usePlatformMessaging: true,
+  },
+  steps: [
+    nameStep(),
+    summaryStep('steps.summary.mentorPolicy'),
+    locationStep('steps.location.mentor', 'credibility'),
+    localContextStep('steps.localContext.mentorPolicy', 'credibility'),
+    systemicChallengeStep('steps.systemicChallenge.mentorPolicy'),
+    visionStep('steps.vision.mentorPolicy'),
+    rdgTagsStep(),
+    topicTagsStep(),
+    stageStep('steps.stage.mentorPolicy'),
+    expectedOutcomesStep('steps.expectedOutcomes.mentorPolicy'),
+    teamDescriptionStep('steps.teamDescription.mentor'),
+    mainObstaclesStep('steps.mainObstacles.mentorPolicy'),
+    needsStep(),
+    callToActionStep('steps.callToAction.mentorPolicy'),
+  ],
+};

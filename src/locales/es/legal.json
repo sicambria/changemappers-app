@@ -1,0 +1,401 @@
+{
+  "privacy": {
+    "metadata": {
+      "title": "Política de privacidad | Changemappers",
+      "description": "Cómo Changemappers recopila, usa, protege y elimina datos personales."
+    },
+    "title": "Política de privacidad",
+    "effective": "Fecha de entrada en vigor: 2026-12-03 | Versión: 1.0",
+    "backHome": "Volver al inicio",
+    "sections": [
+      {
+        "heading": "1. Quién controla tus datos",
+        "paragraphs": [
+          "El responsable del tratamiento de los datos de Changemappers es Incze Gáspár, una persona física residente en Hungría. Changemappers no es actualmente una empresa, fundación, asociación ni otra organización constituida. Para preguntas, solicitudes o inquietudes de privacidad, escribe a changemappers@pm.me. Si la entrega del correo electrónico no funciona, usa el botón Feedback dentro de la app y empieza el mensaje con \"solicitud de privacidad\" o \"incidente sospechado\" para que el operador lo tramite como una solicitud de derechos de privacidad."
+        ]
+      },
+      {
+        "heading": "2. Nuestro enfoque de privacidad",
+        "paragraphs": [
+          "Changemappers está diseñado como una plataforma comunitaria centrada en la privacidad. Recopilamos solo los datos necesarios para cuentas, funciones comunitarias, controles de seguridad y fiabilidad del servicio. No vendemos datos personales, no creamos perfiles publicitarios y no usamos rastreadores de marketing de terceros."
+        ]
+      },
+      {
+        "heading": "3. Datos que recopilamos",
+        "bullets": [
+          "Datos de cuenta: correo electrónico, nombre visible, datos de autenticación, datos de inscripción en la autenticación de dos factores (secreto de autenticador cifrado y códigos de recuperación con hash) e información básica del perfil.",
+          "Datos de perfil y comunidad: ubicación, nivel de precisión de la ubicación, visibilidad en el mapa, pronombres, biografía, habilidades, valores, intereses, intenciones, disponibilidad, causas, foco RDG y participación comunitaria que decidas aportar. Tú eliges la precisión de la ubicación de tu perfil y si apareces en el mapa; las coordenadas exactas son opcionales y la visualización en el mapa está desactivada por defecto.",
+          "Datos de activación de matching: roles, ofertas, necesidades o áreas de aprendizaje, modo de disponibilidad e indicadores de intención o límites, usados solo cuando se activan el matching o las recomendaciones.",
+          "Datos potencialmente sensibles autodeclarados: los campos opcionales o el contenido pueden revelar datos de categoría especial según el RGPD. No exigimos estos datos y nos basamos en el consentimiento explícito cuando se aplica el tratamiento de categorías especiales.",
+          "Contenido de usuario: publicaciones, comentarios, mensajes, eventos, mapas, elementos de canvas, ideas comunitarias y votos, preguntas, membresías, hallazgos y enlaces de misiones de investigación, membresías y retrospectivas de redes, registros de invitaciones de campañas, vistas guardadas, permisos para compartir y actividad de importación de Fenómenos, feedback, contenido de coaching o sesiones, informes y otros contenidos que creas o envías.",
+          "Datos de aprendizaje: cuando usas el centro de aprendizaje, tus inscripciones en cursos, el progreso en las lecciones, las entregas de tareas (incluidas las respuestas de texto libre), los comentarios y puntuaciones de quien revisa, la asignación a una cohorte y los certificados de finalización, además del contenido de curso que redactes si eres creador o creadora de cursos.",
+          "Datos de preferencias: ajustes de privacidad, decisiones de consentimiento, preferencias de comunicación y controles específicos de cada función.",
+          "Datos técnicos: direcciones IP, tipo de navegador, información del dispositivo, registros de seguridad, telemetría de errores y eventos de uso necesarios para mantener el servicio estable y seguro."
+        ]
+      },
+      {
+        "heading": "4. Cookies y almacenamiento local",
+        "paragraphs": [
+          "Usamos cookies esenciales, almacenamiento local y almacenamiento de sesión para sesiones de acceso, continuación del registro, preferencias de idioma y tema, consentimiento de cookies, recuperación de borradores, historial de deshacer y deduplicación de analítica una vez por sesión. Las cookies temporales de continuación del registro son HttpOnly, no contienen tu contraseña ni respuestas del perfil y se eliminan al completar o vencer el registro. La analítica opcional solo se ejecuta tras el consentimiento y su clave de deduplicación del navegador se borra cuando se retira el consentimiento de analítica. No usamos cookies de marketing ni cookies de seguimiento entre sitios."
+        ]
+      },
+      {
+        "heading": "5. Por qué usamos tus datos",
+        "paragraphs": [
+          "Usamos datos personales para crear y administrar cuentas, ofrecer funciones comunitarias y de colaboración, impartir cursos, generar recomendaciones explicables, aplicar ajustes de privacidad y seguridad, prevenir abusos, responder a solicitudes de soporte y mejorar la fiabilidad. Las bases jurídicas pueden incluir el consentimiento, la ejecución del contrato, los intereses legítimos en seguridad y operación de la plataforma y las obligaciones legales. La sección 15 asigna una base a cada actividad."
+        ]
+      },
+      {
+        "heading": "6. Alojamiento y encargados del tratamiento",
+        "paragraphs": [
+          "Usamos Hetzner para el alojamiento, Upstash Redis para el almacenamiento de límites de uso, Sentry para informes de errores y monitoreo (activado por el operador; los informes de error del navegador se depuran de datos personales como direcciones de correo, tokens y cookies; los informes de error del servidor se envían sin los datos personales que se incluyen por defecto, como direcciones IP o cookies), Brevo para el envío de correo transaccional, Cloudflare para DNS, caché, seguridad y protección de red, y Mailgun solo si se adopta más adelante para correo transaccional. Para transferencias fuera del EEE nos basamos en los acuerdos de encargado del tratamiento (DPA) de los proveedores y en las Cláusulas Contractuales Tipo cuando sean necesarias."
+        ]
+      },
+      {
+        "heading": "7. Mapas y búsqueda de ubicaciones (OpenStreetMap)",
+        "paragraphs": [
+          "Los mapas y la búsqueda de ciudades usan servicios de la Fundación OpenStreetMap (OSMF), con sede en el Reino Unido. La OSMF es una destinataria independiente de los datos técnicos limitados que se describen aquí, no es nuestra encargada del tratamiento, y los trata conforme a su propia política de privacidad (https://osmfoundation.org/wiki/Privacy_Policy)."
+        ],
+        "bullets": [
+          "Teselas del mapa: cuando se muestra un mapa (el mapa de descubrimiento y el mapa de las páginas de señales y de problemas sociales), tu navegador solicita las imágenes del mapa directamente a los servidores de teselas de la OSMF en tile.openstreetmap.org. Por ello, la OSMF recibe tu dirección IP, la información del navegador y del dispositivo (user agent), la dirección de nuestro sitio como referente (reducida a nuestro origen) y las coordenadas de las teselas, que reflejan la zona del mapa que estás viendo. Estas solicitudes no incluyen los datos de tu cuenta y no pasan por nuestros servidores.",
+          "Búsqueda de ciudades y lugares: cuando escribes en un campo de ciudad o lugar (por ejemplo durante el registro o al editar un perfil, evento, comunidad, propuesta, oportunidad de voluntariado, señal o problema social), tu navegador envía el texto que escribes directamente al servicio de búsqueda Nominatim de la OSMF en nominatim.openstreetmap.org, junto con tu dirección IP y la información del navegador, y recibe los lugares coincidentes. No añadimos identificadores de cuenta a estas solicitudes. El lugar que finalmente seleccionas lo almacenamos nosotros según se describe en el resto de esta política.",
+          "Atribución y licencia: los datos del mapa son © colaboradores de OpenStreetMap (© OpenStreetMap contributors) y están disponibles bajo la Open Database License (ODbL) (https://www.openstreetmap.org/copyright). El crédito se muestra en cada mapa.",
+          "Uso y base jurídica: usamos estos servicios únicamente para mostrar mapas interactivos y buscar los lugares que indicas, a través de tu navegador. Las políticas de uso de la OSMF limitan el uso intensivo y fijan condiciones para cada servicio, por lo que en el futuro podríamos cambiar de proveedor de mapas o de búsqueda y, en ese caso, actualizaremos esta política. Nos basamos en nuestro interés legítimo en mostrar mapas y ofrecer búsqueda de lugares (art. 6(1)(f) RGPD)."
+        ]
+      },
+      {
+        "heading": "8. Servicios de terceros integrados",
+        "paragraphs": [
+          "Algunas funciones cargan o integran servicios de otras organizaciones. Cuando las usas, tu navegador se conecta directamente con esos servicios, que reciben tu dirección IP y la información del navegador y los tratan según sus propias políticas de privacidad. Son destinatarios independientes, no nuestros encargados del tratamiento. No los cargamos salvo que se use la función, excepto donde se indica abajo."
+        ],
+        "bullets": [
+          "Videorreuniones (Jitsi): al abrir una sala de vídeo se carga en la página el servicio Jitsi Meet de meet.jit.si (operado por 8x8, Inc., Estados Unidos; el operador de Changemappers puede configurar otro servidor Jitsi). Enviamos al servidor Jitsi tu nombre visible y el nombre de la sala; no enviamos la dirección de correo de tu cuenta. El audio y el vídeo que decidas enviar van a ese servidor.",
+          "YouTube (Google): los vídeos de YouTube, incluido el vídeo de introducción de la página de registro, se cargan solo después de que pulses reproducir, en todas las páginas donde aparecen. Hasta entonces no se solicita nada a YouTube ni a Google y se muestra un marcador de posición local en lugar de una miniatura. Tras pulsar, Google recibe tu dirección IP y la información del navegador, y el vídeo se reproduce desde el dominio de privacidad mejorada youtube-nocookie.com. Los vídeos que las personas enlazan en sus publicaciones pueden proceder de otras plataformas como Vimeo, Dailymotion, Odysee, Wistia, Internet Archive o Wikimedia Commons; estos no requieren pulsar para cargarse, por lo que el reproductor de esa plataforma se carga cuando se muestra la publicación.",
+          "Pizarra de dibujo (diagrams.net): la pizarra de dibujo integra al abrirla el editor de embed.diagrams.net, operado por JGraph Ltd (Reino Unido). Tu dibujo se intercambia con el editor integrado en tu navegador.",
+          "World Monitor: la página World Monitor integra worldmonitor.app, que recibe tu dirección IP y la información del navegador al abrir esa página.",
+          "Radio y audio: las emisoras se transmiten desde direcciones configuradas por el operador y algunas usan el reproductor de SoundCloud (w.soundcloud.com), que solo se carga después de pulsar reproducir.",
+          "Medios y enlaces externos: las publicaciones y los perfiles pueden contener imágenes, medios o enlaces alojados en otros sitios web. Tu navegador obtiene esas imágenes y medios directamente de esos servidores, que ven tu dirección IP. Los enlaces que sigas salen de Changemappers y se rigen por las políticas de los sitios que visites.",
+          "Fediverso (ActivityPub): la federación está desactivada por defecto. Si la activas, el contenido público que elijas se entrega a otros servidores del fediverso, cuyos operadores son responsables independientes y pueden copiarlo o conservarlo según sus propias reglas; no podemos retirarlo de sus sistemas."
+        ]
+      },
+      {
+        "heading": "9. Compartición y divulgación",
+        "paragraphs": [
+          "No vendemos datos personales. Compartimos datos solo cuando es necesario para prestar el servicio, cumplir la ley, proteger a los usuarios o la plataforma, o respetar tus decisiones de visibilidad. El contenido público y los campos públicos del perfil pueden ser visibles según los ajustes que elijas. Aparte de nuestros encargados del tratamiento (sección 6), de los servicios de OpenStreetMap (sección 7) y de los servicios de terceros integrados (sección 8), no enviamos tus datos personales a terceros para sus propios fines."
+        ]
+      },
+      {
+        "heading": "10. Contribuciones públicas y datos abiertos",
+        "paragraphs": [
+          "Algunas áreas de Changemappers apoyan el aprendizaje y el mapeo de interés público. Los hallazgos de las misiones de investigación y los conjuntos de datos o vistas guardadas de Fenómenos solo se muestran o comparten con la audiencia correspondiente según las opciones de publicación y uso compartido que elijas y los ajustes de sensibilidad del conjunto de datos. Las contribuciones públicas pueden incluirse en conjuntos de datos agregados o abiertos con fines de impacto social cuando la opción de uso compartido correspondiente lo permita."
+        ]
+      },
+      {
+        "heading": "11. Centro de aprendizaje",
+        "paragraphs": [
+          "Cuando te inscribes en un curso, tratamos tu inscripción, el progreso en las lecciones, las entregas de tareas (incluidas las respuestas de texto libre), los comentarios y puntuaciones de quien revisa, la asignación a una cohorte y los certificados de finalización para impartir el curso, seguir tu progreso y acreditar la finalización. Las entregas pueden ser revisadas por el creador o la creadora del curso. Un certificado que descargues muestra tu nombre visible, el curso y un código QR.",
+          "El contenido del catálogo de cursos que redactes como creador o creadora se te atribuye hasta que lo elimines o borres tu cuenta. Cuando se borra tu cuenta, se eliminan tus inscripciones, el progreso en las lecciones, las entregas y los certificados, y los cursos que creaste se desvinculan de ti y el texto que escribiste en ellos se depura."
+        ]
+      },
+      {
+        "heading": "12. Retención",
+        "paragraphs": [
+          "Conservamos los datos personales mientras tu cuenta esté activa o mientras sean necesarios para los fines de esta política. El uso autenticado del sitio actualiza la actividad de la cuenta. Tras 180 días sin actividad marcamos el perfil como inactivo y mantenemos la cuenta durante un periodo de gracia de 30 días para exportar los datos. Si no hay actividad durante ese periodo, la cuenta y los datos personales se eliminan 210 días después de la última actividad. Los registros de seguridad y técnicos se eliminan o anonimizan tras 90 días, salvo que se necesite un plazo mayor por motivos de abuso, seguridad o legales."
+        ]
+      },
+      {
+        "heading": "13. Eliminación de la cuenta",
+        "paragraphs": [
+          "Puedes solicitar la eliminación de la cuenta en cualquier momento. La eliminación borra o anonimiza los datos personales de los sistemas activos, salvo una retención limitada por motivos de seguridad, cumplimiento legal, copias de seguridad o registros que deban conservarse de forma no identificable para mantener la integridad de la comunidad.",
+          "En la práctica, al borrar una cuenta se eliminan las membresías, los votos de ideas, los registros de aprendizaje, los datos de dos factores, las vistas guardadas de Fenómenos y los permisos para compartir, y se anonimiza el contenido que creaste en espacios compartidos, como ideas, comentarios, textos de investigación, retrospectivas de redes y contenido de cursos."
+        ]
+      },
+      {
+        "heading": "14. Tus derechos conforme al RGPD",
+        "paragraphs": [
+          "Puedes acceder a tus datos, corregir datos inexactos, solicitar su supresión, restringir u oponerte al tratamiento, retirar el consentimiento y recibir una copia portable de tus datos.",
+          "Usa primero los controles dentro de la app para editar el perfil, los ajustes de privacidad y visibilidad, la exclusión del matching, la exportación de datos y la eliminación de la cuenta. Escribe a changemappers@pm.me solo para solicitudes de derechos de privacidad que no sean de autoservicio. Si la entrega del correo electrónico no funciona, usa el botón Feedback dentro de la app y empieza el mensaje con \"solicitud de privacidad\". Confirmamos la recepción de las solicitudes en 3 días laborables y respondemos en un plazo de 30 días, salvo que el art. 12(3) del RGPD permita una ampliación, en cuyo caso te lo comunicaremos.",
+          "Si tienes una inquietud sobre cómo tratamos tus datos personales, escribe primero a changemappers@pm.me. Respondemos en un plazo de 14 días e intentamos resolverla directamente contigo. Si no se resuelve así, ofrecemos una mediación con un mediador elegido de común acuerdo entre tú y nosotros y, cuando haya un daño a una persona o a la comunidad, una práctica restaurativa, un círculo o conferencia con una persona facilitadora independiente. También puedes presentar una reclamación ante la Autoridad Nacional Húngara para la Protección de Datos y la Libertad de Información (NAIH, naih.hu) o ante la autoridad de control del lugar donde vives, trabajas o donde se haya producido la presunta infracción (artículo 77 del RGPD), y conservas tu derecho a la tutela judicial efectiva (artículos 78 y 79 del RGPD)."
+        ]
+      },
+      {
+        "heading": "15. Bases jurídicas y mapa de tratamientos",
+        "table": {
+          "headers": [
+            "Actividad de tratamiento",
+            "Finalidad",
+            "Base RGPD"
+          ],
+          "rows": [
+            [
+              "Gestión de cuenta e identidad",
+              "Creación, autenticación y administración de tu cuenta",
+              "Ejecución de contrato (6(1)(b))"
+            ],
+            [
+              "Autenticación de dos factores",
+              "Proteger las cuentas mediante la inscripción de un autenticador y códigos de recuperación de un solo uso; la autenticación de dos factores es obligatoria para administradores y moderadores.",
+              "Intereses legítimos en la seguridad de las cuentas (6(1)(f)); obligación legal de proteger el acceso (6(1)(c))"
+            ],
+            [
+              "Ideas comunitarias y votación",
+              "Permitir que los miembros propongan, debatan y prioricen ideas comunitarias.",
+              "Ejecución de contrato para el contenido enviado (6(1)(b)); intereses legítimos en la priorización comunitaria (6(1)(f))"
+            ],
+            [
+              "Misiones de investigación",
+              "Realizar misiones de investigación acotadas con membresías, hallazgos, enlaces y publicación opcional.",
+              "Consentimiento para la participación y la publicación (6(1)(a)); intereses legítimos en la administración de las misiones (6(1)(f))"
+            ],
+            [
+              "Redes paraguas",
+              "Permitir que las organizaciones formen redes con membresías, retrospectivas y vistas agregadas de salud.",
+              "Intereses legítimos en la coordinación de redes (6(1)(f)); ejecución de contrato para el contenido enviado (6(1)(b))"
+            ],
+            [
+              "Campañas de invitación",
+              "Administrar cohortes de invitación y medir la incorporación.",
+              "Intereses legítimos (6(1)(f))"
+            ],
+            [
+              "Vistas guardadas y uso compartido de Fenómenos",
+              "Guardar, consultar y compartir conjuntos de datos y vistas de Fenómenos con la audiencia que elijas.",
+              "Intereses legítimos (6(1)(f)); consentimiento para el uso compartido explícito (6(1)(a))"
+            ],
+            [
+              "Centro de aprendizaje",
+              "Impartir cursos, seguir el progreso, revisar entregas y acreditar la finalización mediante certificados.",
+              "Ejecución de contrato para el aprendizaje inscrito y las tareas entregadas (6(1)(b)); intereses legítimos en la administración de cursos y la evidencia de finalización (6(1)(f))"
+            ],
+            [
+              "Mapas y búsqueda de lugares (OpenStreetMap)",
+              "Mostrar teselas de mapa y buscar los lugares que indicas mediante servicios de la OSMF.",
+              "Intereses legítimos (6(1)(f))"
+            ],
+            [
+              "Servicios de terceros integrados",
+              "Mostrar videorreuniones, vídeos, la pizarra de dibujo, World Monitor, la radio y los medios externos que decidas abrir; federación voluntaria.",
+              "Intereses legítimos (6(1)(f)); consentimiento para la federación voluntaria (6(1)(a))"
+            ],
+            [
+              "Perfil y visibilidad",
+              "Mostrar los campos del perfil según tus decisiones de visibilidad",
+              "Ejecución de contrato; consentimiento para la visibilidad pública opcional"
+            ],
+            [
+              "Campos opcionales y preferencias",
+              "Guardar campos opcionales como pronombres, biografía, habilidades, valores, intereses, causas, intenciones, disponibilidad y preferencias",
+              "Consentimiento (6(1)(a))"
+            ],
+            [
+              "Matching y recomendaciones",
+              "Generar recomendaciones opcionales a partir del perfil y de los datos de activación de matching",
+              "Consentimiento; consentimiento explícito si hay datos de categoría especial"
+            ],
+            [
+              "Supervisión de seguridad, fraude y abuso",
+              "Gestión de riesgos y protección de la plataforma",
+              "Intereses legítimos; obligación legal"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "16. Retención por categoría de datos",
+        "table": {
+          "headers": [
+            "Categoría",
+            "Retención",
+            "Razón"
+          ],
+          "rows": [
+            [
+              "Perfil de cuenta y ajustes",
+              "Hasta la eliminación o anonimización de la cuenta",
+              "Continuidad del servicio y registros del usuario"
+            ],
+            [
+              "Datos de autenticación de dos factores",
+              "Hasta que los desactives o se borre tu cuenta",
+              "Seguridad de la cuenta"
+            ],
+            [
+              "Registros de aprendizaje",
+              "Hasta la baja de la inscripción, la eliminación o el borrado de la cuenta",
+              "Impartición del curso y evidencia de finalización"
+            ],
+            [
+              "Registros de auditoría con datos personales",
+              "90 días, y luego depuración o acción de retención",
+              "Trazabilidad de seguridad y prevención de fraude"
+            ],
+            [
+              "Registros de visitas a páginas",
+              "30 días",
+              "Seguridad de uso y detección de abusos"
+            ],
+            [
+              "Sesiones de token de actualización",
+              "Hasta 7 días o hasta el vencimiento del token",
+              "Seguridad de la sesión"
+            ],
+            [
+              "Mensajes y comunicaciones directas",
+              "Hasta la solicitud de eliminación o la anonimización",
+              "Continuidad de la comunicación del usuario"
+            ],
+            [
+              "Solicitudes de teselas de mapa y de búsqueda de lugares",
+              "No las almacenamos nosotros; las trata la OSMF conforme a su propia política",
+              "Mostrar mapas y buscar lugares"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "17. Seguridad",
+        "paragraphs": [
+          "Usamos cifrado TLS, controles de acceso, prácticas seguras de autenticación, monitoreo y otras medidas técnicas y organizativas para proteger los datos personales. Ningún servicio en línea puede garantizar una seguridad perfecta, pero trabajamos para reducir riesgos y responder con rapidez cuando se detectan problemas."
+        ]
+      },
+      {
+        "heading": "18. Violaciones de la seguridad de los datos personales",
+        "paragraphs": [
+          "Una vez que tengamos constancia de una violación de la seguridad de los datos personales, notificamos a la autoridad de control competente sin dilación indebida y, de ser posible, en un plazo de 72 horas, indicando los motivos de cualquier retraso, salvo que sea improbable que la violación suponga un riesgo para tus derechos y libertades; si es probable que suponga un alto riesgo, también comunicamos la violación a las personas afectadas sin dilación indebida, con sujeción a las excepciones legales. Los incidentes sospechados deben enviarse por correo a changemappers@pm.me o por el botón Feedback dentro de la app si la entrega del correo electrónico no funciona."
+        ]
+      },
+      {
+        "heading": "19. Menores",
+        "paragraphs": [
+          "Changemappers no está dirigido a menores de 16 años. El registro exige confirmar que la persona tiene al menos 16 años antes de crear la cuenta. Si crees que un menor nos ha proporcionado datos personales, escribe a changemappers@pm.me o usa el botón Feedback dentro de la app si la entrega del correo electrónico no funciona."
+        ]
+      },
+      {
+        "heading": "20. Descubrimiento de red local (mDNS)",
+        "paragraphs": [
+          "El descubrimiento de red local (mDNS) permite que los dispositivos cercanos encuentren tu instancia autoalojada en la misma red local sin pasar por internet. Está desactivado por defecto: no se emite nada a menos que actives explícitamente el descubrimiento LAN en los ajustes de administración.",
+          "Cuando está activado, tu instancia anuncia en la red local su nombre de host local (por ejemplo changemappers-abc123.local), sus registros de dirección IP de LAN y el anuncio de servicio _changemappers._tcp.local. Este tráfico nunca sale de tu red local y es visible para cualquier otra persona en la misma red.",
+          "Puedes desactivar el descubrimiento en cualquier momento en los ajustes de administración; la instancia funciona con normalidad sin él. En las instancias alojadas en la nube, el descubrimiento está desactivado de forma permanente."
+        ]
+      },
+      {
+        "heading": "21. Versión de esta política",
+        "paragraphs": [
+          "Esta es la versión 1.0 de la Política de privacidad, en vigor desde 2026-12-03. Cuando la actualicemos, publicaremos aquí la nueva versión con un nuevo número de versión y fecha de entrada en vigor y, si los cambios son materiales, avisaremos a los usuarios por correo, mediante un aviso dentro del producto o con un aviso claro en el sitio web."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "metadata": {
+      "title": "Términos de uso | Changemappers",
+      "description": "Las reglas y responsabilidades que se aplican al usar Changemappers."
+    },
+    "title": "Términos de uso",
+    "effective": "Fecha de entrada en vigor: 2026-12-03 | Versión: 1.0",
+    "backHome": "Volver al inicio",
+    "sections": [
+      {
+        "heading": "1. Operador",
+        "paragraphs": [
+          "Changemappers es actualmente una plataforma comunitaria independiente y en fase temprana, operada por Incze Gáspár, una persona física residente en Hungría. Changemappers no es actualmente una empresa, fundación, asociación ni otra organización constituida. El operador gestiona el servicio de buena fe, pero los usuarios deben entender que el proyecto no cuenta con los recursos legales, financieros, de seguridad, de soporte ni operativos de una organización mayor. El servicio se aloja en infraestructura proporcionada por Hetzner; la Política de privacidad enumera todos los encargados del tratamiento. Para preguntas, escribe a changemappers@pm.me."
+        ]
+      },
+      {
+        "heading": "2. Alcance",
+        "paragraphs": [
+          "Estos términos rigen el uso de https://changemappers.org/, las aplicaciones relacionadas, las funciones comunitarias, las herramientas de colaboración y cualquier otro servicio que forme parte de Changemappers."
+        ]
+      },
+      {
+        "heading": "3. El servicio",
+        "paragraphs": [
+          "Changemappers es una plataforma comunitaria digital para mapear iniciativas, compartir conocimiento, coordinar la colaboración y apoyar el cambio sistémico. Es experimental y tiene recursos limitados. El servicio se ofrece tal como está y puede evolucionar, pausarse, degradarse, perder funciones o cambiar a medida que se desarrolla la plataforma."
+        ]
+      },
+      {
+        "heading": "4. Cuentas y responsabilidad",
+        "paragraphs": [
+          "Eres responsable de la información que proporcionas, de la actividad de tu cuenta y de mantener seguras tus credenciales de acceso. El registro incluye un perfil de activación de matching porque las recomendaciones útiles dependen de ofertas, necesidades, causas, roles, disponibilidad y límites precisos. Mantén esa información razonablemente actualizada y avísanos de inmediato si sospechas un acceso no autorizado o un uso indebido."
+        ]
+      },
+      {
+        "heading": "5. Envío de contenido y licencia de bienes comunes (procomún)",
+        "paragraphs": [
+          "Conservas la propiedad del contenido que envías. Al enviarlo confirmas que tienes los derechos y permisos necesarios para compartirlo y que no vulnera la privacidad, la confidencialidad, los derechos de autor, las marcas, los derechos de imagen, los derechos morales ni otros derechos de otra persona.",
+          "Las contribuciones públicas de conocimiento se envían bajo la licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0). Otras personas pueden copiar, redistribuir, mezclar, transformar y construir sobre el contenido público, incluso con fines comerciales, si cumplen los términos de la licencia.",
+          "Envía contenido público del procomún solo si aceptas esos amplios derechos de reutilización. Publica solo información que no consideres sensible y que estés dispuesto o dispuesta a que otros copien, almacenen, indexen, citen o reutilicen.",
+          "Para los envíos no públicos, los mensajes privados, los borradores, la información de la cuenta y los datos operativos, concedes a Changemappers una licencia no exclusiva, mundial y libre de regalías para alojar, mostrar, reproducir, moderar, respaldar y procesar ese contenido solo en la medida necesaria para operar, proteger, moderar, apoyar y mejorar el servicio, sujeta a los ajustes de visibilidad y a la Política de privacidad."
+        ]
+      },
+      {
+        "heading": "6. Funciones de aprendizaje, investigación y comunidad",
+        "paragraphs": [
+          "Los cursos, las misiones de investigación, las ideas comunitarias y los votos, las redes, las campañas de invitación y las vistas de Fenómenos forman parte del servicio. El contenido que añadas a ellos se rige por las reglas de la sección 5, y lo que otras personas pueden ver depende de las opciones de publicación y uso compartido que elijas.",
+          "Las entregas de tareas y los comentarios de quien revisa en el centro de aprendizaje se usan para impartir el curso y no son contenido público del procomún. Un certificado de finalización acredita que completaste un curso en Changemappers; no es una acreditación académica ni profesional, salvo que el curso indique otra cosa."
+        ]
+      },
+      {
+        "heading": "7. Uso aceptable",
+        "paragraphs": [
+          "No uses Changemappers para actividades ilegales, acoso, odio, amenazas, spam, conductas engañosas, recopilación no autorizada de datos, malware, pruebas de seguridad sin permiso ni intentos de interrumpir el servicio. Respeta la privacidad, la seguridad y el consentimiento de otras personas. Se espera que los usuarios defiendan los bienes comunes, la conexión, la cocreación, el desarrollo interior, la regeneración, el pensamiento sistémico, el escalado responsable, la apertura, la transparencia, la ética y el impacto práctico."
+        ]
+      },
+      {
+        "heading": "8. Moderación",
+        "paragraphs": [
+          "Podemos revisar, restringir, etiquetar, retirar o preservar contenido cuando sea necesario para hacer cumplir estos términos, cumplir la ley, proteger a los usuarios o mantener la integridad de la plataforma. Podemos limitar o suspender cuentas que generen riesgo o incumplan repetidamente las expectativas de la comunidad."
+        ]
+      },
+      {
+        "heading": "9. Cómo terminar tu cuenta",
+        "paragraphs": [
+          "Puedes dejar de usar Changemappers o solicitar la eliminación de tu cuenta en cualquier momento. Podemos suspender o terminar el acceso si incumples materialmente estos términos, creas un riesgo de seguridad o protección, o usas el servicio de una forma que perjudique a otros usuarios o a la plataforma.",
+          "Al mantener una cuenta, aceptas que Changemappers pueda considerar inactivas las cuentas tras 180 días sin actividad autenticada. Enviamos correos de aviso de inactividad 30, 15 y 3 días antes de ese umbral. A los 180 días, el perfil se marca como inactivo y enviamos un aviso final que explica que puedes exportar tus datos durante otros 30 días. Si no hay actividad durante ese periodo de gracia, la cuenta y los datos personales se eliminan 210 días después de la última actividad."
+        ]
+      },
+      {
+        "heading": "10. Seguridad, disponibilidad y responsabilidad",
+        "paragraphs": [
+          "Hacemos esfuerzos razonables para mantener Changemappers útil, seguro y fiable, pero ningún servicio de internet puede garantizar una disponibilidad ininterrumpida, un funcionamiento sin errores, la conservación permanente de los datos ni una seguridad completa. Usa buen criterio y publica solo información que no consideres sensible.",
+          "Al usar Changemappers, das tu consentimiento consciente e informado a estas limitaciones. En la máxima medida permitida por la ley húngara y por el derecho de la Unión Europea directamente aplicable, Changemappers y su operador no son responsables de daños indirectos, incidentales, consecuentes, especiales, punitivos, lucro cesante, pérdida de datos, incidentes de seguridad, interrupciones del servicio ni daños relacionados con contenido generado por usuarios."
+        ]
+      },
+      {
+        "heading": "11. Servicios de terceros y datos de mapas",
+        "paragraphs": [
+          "Los mapas y la búsqueda de lugares se prestan mediante servicios de OpenStreetMap. Los datos del mapa son © colaboradores de OpenStreetMap (© OpenStreetMap contributors) y están disponibles bajo la Open Database License (ODbL). Cuando usas mapas o la búsqueda de lugares, tu navegador contacta directamente con esos servicios, como se describe en la Política de privacidad. Los demás servicios integrados (videorreuniones, vídeos, pizarra de dibujo, World Monitor, radio, federación en el fediverso) figuran en la sección 8 de la Política de privacidad."
+        ]
+      },
+      {
+        "heading": "12. Privacidad",
+        "paragraphs": [
+          "Tu uso del servicio también está cubierto por la Política de privacidad, que explica qué datos recopilamos, cómo los usamos y qué opciones tienes."
+        ]
+      },
+      {
+        "heading": "13. Avisos de privacidad y derechos",
+        "paragraphs": [
+          "Para ejercer derechos sobre tus datos, recibir ayuda con la eliminación o usar los controles de privacidad de la cuenta, consulta la Política de privacidad y los ajustes de privacidad de la cuenta, escribe a changemappers@pm.me para solicitudes de acceso, rectificación, supresión, restricción, oposición, portabilidad y reclamaciones, o usa el botón Feedback dentro de la app si la entrega del correo electrónico no funciona."
+        ]
+      },
+      {
+        "heading": "14. Ley aplicable y resolución de conflictos",
+        "paragraphs": [
+          "Estos términos se rigen por las leyes de Hungría y por las leyes de la Unión Europea directamente aplicables.",
+          "Si surge un desacuerdo entre tú y el operador, lo resolvemos juntos en tres pasos: primero el diálogo, después la mediación y, por último, la práctica restaurativa.",
+          "Paso 1, diálogo: escribe a changemappers@pm.me y describe lo ocurrido y lo que te gustaría que cambiara. Respondemos en un plazo de 14 días e intentamos resolver el asunto directamente contigo.",
+          "Paso 2, mediación: si el diálogo no lo resuelve, cualquiera de las partes puede solicitar una mediación. El mediador se elige de común acuerdo entre tú y el operador, y debe ser independiente de ambas partes.",
+          "Paso 3, práctica restaurativa: si la mediación no lo resuelve, o si el asunto trata de un daño causado a una persona o a la comunidad, cualquiera de las partes puede solicitar una práctica restaurativa, un círculo o conferencia dirigido por una persona facilitadora independiente en el que todas las personas afectadas pueden contar qué ocurrió, cómo les afectó y qué ayudaría a repararlo.",
+          "Nada de lo dispuesto en estos Términos limita los derechos que te corresponden por ley como consumidor, incluido tu derecho a acudir a la junta de conciliación (békéltető testület) competente en tu lugar de residencia."
+        ]
+      },
+      {
+        "heading": "15. Versión de estos términos",
+        "paragraphs": [
+          "Esta es la versión 1.0 de los Términos de uso, en vigor desde 2026-12-03. Cuando actualicemos estos términos, publicaremos aquí la nueva versión con un nuevo número de versión y fecha de entrada en vigor. Si los cambios son materiales, avisaremos a los usuarios por correo, mediante un aviso dentro del producto o con un aviso claro en el sitio web. Seguir usando el servicio después de una actualización significa que aceptas los términos actualizados."
+        ]
+      }
+    ]
+  }
+}

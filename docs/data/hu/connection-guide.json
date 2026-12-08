@@ -1,0 +1,117 @@
+{
+ "agreementRules": [
+  "Röviden, a felek saját szavaival, kiinduló példákkal.",
+  "Mindegyik rögzíti: miben állapodtunk meg, ki viszi, mikor nézzük újra.",
+  "Megállapodás csak akkor számít, ha minden fél megerősíti. A hallgatás nem beleegyezés.",
+  "Változtatáshoz új megerősítés kell; a korábbi változatok olvashatók maradnak.",
+  "Bárki kiléphet. A megállapodás ekkor rá nézve lezárulként jelenik meg.",
+  "Csak a felek látják. A közösség dönti el, mely megállapodásait olvashatja a jelentkező. Nincs nyilvános pontszám.",
+  "Az elszámoltathatóság azt jelenti: a felek látják és újra elővehetik, amiben megállapodtak. Ez nem jogi szerződés.",
+  "Nincs életrajzi vagy árnyékmunka-tartalom. Azt lehet rögzíteni, hogyan kér valaki támogatást nehéz helyzetben."
+ ],
+ "flow": [
+  "Válassz kapcsolattípust és szintet.",
+  "Előbb egyénileg gondolkodjatok: ki-ki nézze át a kérdéseket, hogy ne a gyorsabb vagy hangosabb hang keretezzen.",
+  "Beszéljétek meg együtt.",
+  "Jelöljétek témánként, ki-ki magának: stimmel; más, de tervezhető; számomra nem járható; még nem tudom.",
+  "Döntsetek: belevágunk, könnyebb szinten vágunk bele, szünet és új időpont, vagy kedves lezárás.",
+  "Írjátok le a kulcsmegállapodásokat, ahol emlékezni kell rá, vagy ahol a tisztázás és számonkérhetőség számít."
+ ],
+ "minimum": {
+  "deep": "A fentiek, plusz mindennapi élet, gondozási határok, intimitás és biztonság, tulajdon és kilépési feltételek.",
+  "lightweight": "Nincs kötelező minimum.",
+  "reflective": "A fentiek, plusz titoktartás és a visszajelzés módja.",
+  "work": "Cél, szerepek, idő, pénz és elismerés, döntések, feszültségjelzés, kilépés."
+ },
+ "privacy": {
+  "note": "A személyes átgondolás és a témajelölések sehol sincsenek tárolva. Csak ebben a nézetben maradnak. A közös jegyzetbe csak az kerül, amit minden érintett megerősített, és azt ti magatok őrzitek.",
+  "shared": "Kulcsmegállapodások, amelyeket minden kötelezett fél megerősített.",
+  "sharedStored": false
+ },
+ "requiredCopy": {
+  "independentAdvice": "Ha pénz, tulajdon vagy szellemi alkotás is szóba jön, írjatok rendes megállapodást, és kérjetek független tanácsot.",
+  "leaveFreely": "Bármelyik kérdést kihagyhatod, kérhetsz időt, szünetet vagy leállást. Indokot nem tartozol adni. Bárki bármikor kiléphet.",
+  "notLegal": "Az itteni megállapodások nem jogi szerződések. Azt segítik, hogy a felek lássák és újra elővehessék, amiben megállapodtak — nem ígérnek összeillést, és önmagukban senkit sem tesznek biztonságossá.",
+  "outsideHelp": "A nyomás, fenyegetés, zaklatás, bántalmazás, kényszerítés nem megvitatandó nézeteltérés, és alapesetben nem kerül mediációra. Nevezzetek meg a csoportvezetőket megkerülő, külső segítő utat, és kérjetek külső segítséget. Ez az útmutató nem terápia."
+ },
+ "safetyNote": "Sohasem kell valamibe beleegyezned ahhoz, hogy elfogadjanak. A nyomás, fenyegetés, zaklatás vagy bántalmazás nem megvitatandó nézeteltérés. Azonnal kiléphetsz, és kérj segítséget olyan valakitől, akiben a csoporton kívül megbízol. A megállapodások önmagukban senkit sem tesznek biztonságossá.",
+ "situation": {
+  "options": [
+   "Megvár mindenkit.",
+   "Azokra vonatkozik, akik megerősítették.",
+   "A csoport döntési módja dönti el.",
+   "Beszéljétek át újra előbb."
+  ],
+  "story": "Hárman indítanak egy projektet. Ketten megerősítik az időmegállapodást, egyvalaki nem. Semmi sem lép automatikusan hatályba — a csoport újra átbeszéli, és saját választását felülvizsgálati dátummal rögzíti.",
+  "title": "Többség megerősít egy megállapodást, egyvalaki nem"
+ },
+ "template": {
+  "columns": [
+   "Miben állapodunk meg",
+   "Ki viszi",
+   "Mikor nézzük újra"
+  ],
+  "confirmLine": "Megerősítették: ______ és ______; dátum: ______",
+  "note": "Másoljátok ki ezt a táblázatot, és őrizzétek meg magatok. Akkor számít, ha mindannyian megerősítettétek."
+ },
+ "tiers": [
+  {
+   "id": "lightweight",
+   "meantFor": "Laza kapcsolat",
+   "topics": "1., 3., 7. téma könnyedén; 8. ha pénz is mozog."
+  },
+  {
+   "id": "work",
+   "meantFor": "Közös feladatok és projektek",
+   "topics": "1–8. téma, a munkára fókuszálva."
+  },
+  {
+   "id": "reflective",
+   "meantFor": "Együtt tanulás és fejlődés",
+   "topics": "1–8. téma, a mintázatok átgondolásával."
+  },
+  {
+   "id": "deep",
+   "meantFor": "Szándékos együttélő közösségek és sorsdöntő kötelékek",
+   "topics": "1–8. téma, biztonsági figyelemmel. A teljes mély szint csak a teljes biztonsági készlettel érkezik."
+  }
+ ],
+ "timeEstimate": "Körülbelül két alkalom, 60–90 perc.",
+ "types": [
+  {
+   "id": "person",
+   "note": "A mentor-, társ- és coachkapcsolatok ennek változatai.",
+   "title": "Ember emberrel"
+  },
+  {
+   "id": "newcomer-community",
+   "note": "Az újonc válaszadás előtt olvashatja azokat a megállapodásokat, amelyeket a közösség a jelentkezőknek megmutat.",
+   "title": "Új ember meglévő közösséggel"
+  },
+  {
+   "id": "community",
+   "note": "Mindegyik közösség a saját döntési folyamata szerint szól.",
+   "title": "Közösség közösséggel"
+  },
+  {
+   "id": "circle",
+   "note": "Két vagy több ember, akik együtt indítanak valamit: csapat, munkacsoport, barátok vagy alapító kör.",
+   "title": "Kört alakító emberek"
+  },
+  {
+   "id": "newcomer-circle",
+   "note": "Az újonc olvas, majd megerősít vagy egyeztet.",
+   "title": "Új ember meglévő körrel"
+  }
+ ],
+ "topics": [
+  {"agreement": "Közös célunk, két-három mondatban.", "id": "purpose", "questions": ["Miért szeretnéd ezt? Mit remélsz tőle?", "Mi tenne hat hónap múlva értékessé?", "Mi jelezné, hogy ideje abbahagyni?", "Képzeld el: a projekt jól megy, de más irányba, mint vártad. Mit tartanál meg, mit engednél el?"], "title": "Cél és irány"},
+  {"agreement": "Amit nem vállalunk be.", "id": "values", "questions": ["Mi az a munkavégzésben, amiből nem engedsz?", "Kikkel, milyen támogatókkal vagy módszerekkel nem dolgoznál?", "Hol fér bele, hogy különböztök?", "Képzeld el: jó lehetőség kompromisszumot kér, ami egyikőtöknek nem tetszik. Mi történik?"], "title": "Értékek és hitek"},
+  {"agreement": "Várt idő, és hogyan jelezzük, ha változik.", "id": "commitment", "questions": ["Hány órát tudsz őszintén adni egy átlagos héten? Egy nehéz hónapban?", "Mi az, ami előbbre való az életedben?", "Képzeld el: egyikőtök három hétre elhallgat. Mit tegyen a másik, és mikorra?", "Képzeld el: egyikőtök láthatóan sokkal többet tesz. Hogyan veszitek észre és mondjátok ki?"], "title": "Mélység és elköteleződés"},
+  {"agreement": "Csatornák, válaszidők, gondolkodási idő döntés előtt.", "id": "communication", "questions": ["Beszélve, írva vagy egyedül gondolkodsz?", "Hogyan kapod szívesen a nehéz híreket?", "Melyik csatornát használod, milyen gyors választ vársz?", "Mit szoktak mások félreérteni benned?", "Képzeld el: vitatkoztok, egyikőtök elhallgat. Mit jelent nálad a csend?"], "title": "Gondolkodás és kommunikáció"},
+  {"agreement": "Ki miért felel, hogyan döntünk, mi oldja a holtpontot.", "id": "decisions", "questions": ["Ki mit csinál? Ki mondhatja ki, hogy valami kész?", "Mely döntéseket hozhat meg egyvalaki, melyikhez kell mindkettő?", "Hoz-e valamelyikőtök több tapasztalatot, kapcsolatot, pénzt vagy hírnevet? Hogyan alakíthatja ez, kinek a szava nyom többet?", "Képzeld el: nem tudtok megegyezni, holnap a határidő. Hogyan dől el?"], "title": "Döntések és hatalom"},
+  {"agreement": "Jelezzétek adott időn belül; előbb közvetlenül, aztán a közös segítővel, végül mediátorral.", "id": "repair", "questions": ["Mit szoktál tenni, ha valami zavar?", "Mi segít meghallani egy aggodalmat, és mi zár be?", "Gondolj egy rosszul sikerült együttműködésre. Mit tennél másképp? Csak annyit ossz meg, amennyi kényelmes.", "Képzeld el: egy ígéret megszegik. Mi a tisztességes első válasz?", "Kiben bíznátok meg közösen, ha elakadtok?"], "title": "Konfliktus és helyreállítás"},
+  {"agreement": "Felmondási idő, átadás és kedves lezárás.", "id": "leaving", "questions": ["Mit ne kérjenek tőled, vagy mikor ne keressenek?", "Mi a tisztességes felmondási idő?", "Kilépéskor ki mit visz, mivel tartozik, mit ad át?", "Képzeld el: egyikőtöknek hirtelen, egészségügyi vagy családi okból kell abbahagynia."], "title": "Határok és kilépés"},
+  {"agreement": "Megosztás, tulajdon, elismerés és felülvizsgálat. Ha nincs pénz, azt is írjátok le.", "id": "money", "questions": ["Van-e most pénz a dologban, vagy lehet-e később? Ki fizeti a költségeket, ki kapja a bevételt?", "Kié, amit létrehoztok? Használhatja-e bármelyikőtök egyedül?", "Hogyan neveznek meg, tüntetnek fel benneteket?", "Képzeld el: a közös munka azután kezd pénzt hozni, hogy egyikőtök kilépett."], "title": "Pénz, tulajdon és elismerés"}
+ ]
+}

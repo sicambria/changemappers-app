@@ -1,0 +1,47 @@
+import type { WizardDefinition } from '../wizard-types';
+import {
+  callToActionStep,
+  expectedOutcomesStep,
+  localContextStep,
+  locationStep,
+  mainObstaclesStep,
+  nameStep,
+  needsStep,
+  protocolLabelsStep,
+  rdgTagsStep,
+  stageStep,
+  summaryStep,
+  systemicChallengeStep,
+  teamDescriptionStep,
+  topicTagsStep,
+  visionStep,
+} from './shared-steps';
+
+export const localCommunityPreset: WizardDefinition = {
+  id: 'local-community',
+  titleKey: 'presets.localCommunity.title',
+  descriptionKey: 'presets.localCommunity.description',
+  iconName: 'Users',
+  defaultValues: {
+    temporalClass: 'GENERATIONAL',
+    stage: 'IDEA',
+    usePlatformMessaging: true,
+  },
+  steps: [
+    nameStep(),
+    summaryStep('steps.summary.mentor'),
+    locationStep('steps.location.mentorCommunity', 'trust'),
+    localContextStep('steps.localContext.mentorCommunity', 'resonance'),
+    systemicChallengeStep('steps.systemicChallenge.mentorCommunity'),
+    visionStep('steps.vision.mentorCommunity'),
+    rdgTagsStep(),
+    topicTagsStep(),
+    protocolLabelsStep(),
+    stageStep('steps.stage.mentor'),
+    expectedOutcomesStep('steps.expectedOutcomes.mentorCommunity'),
+    teamDescriptionStep('steps.teamDescription.mentorCommunity'),
+    mainObstaclesStep('steps.mainObstacles.mentor'),
+    needsStep(),
+    callToActionStep('steps.callToAction.mentor'),
+  ],
+};

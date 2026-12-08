@@ -1,0 +1,39 @@
+{
+  "title": "Tagkereső",
+  "subtitle": "Keress tagokat értékek, készségek, RDG-k és egyebek alapján.",
+  "empty": "Ezekre a szűrőkre még nincs találat. Próbáld bővíteni a keresést.",
+  "error": "A keresés sikertelen. Próbáld újra.",
+  "browseMap": "Térkép böngészése",
+  "filters": {
+    "query": "Név",
+    "city": "Város",
+    "archetypes": "Archetípusok",
+    "values": "Értékek",
+    "interests": "Érdeklődés (vesszővel elválasztva)",
+    "interestsPlaceholder": "pl. permakultúra, facilitálás",
+    "rdgs": "Regeneratív célok (RDG)",
+    "skillsOffered": "Felajánlott készségek (vesszővel elválasztva)",
+    "skillsOfferedPlaceholder": "pl. mentorálás, programozás",
+    "supportNeeded": "Igényelt támogatás (vesszővel elválasztva)",
+    "supportNeededPlaceholder": "pl. finanszírozás, tér",
+    "causes": "Ügy-slugok (vesszővel elválasztva)",
+    "causesPlaceholder": "pl. topic-permaculture",
+    "languages": "Nyelvek (vesszővel elválasztva)",
+    "languagesPlaceholder": "pl. hu, en",
+    "changemakerLevel": "Hatásszféra",
+    "verificationLevel": "Verifikáció",
+    "availableOnly": "Csak elérhetők",
+    "any": "Mindegy",
+    "search": "Keresés",
+    "clear": "Törlés"
+  },
+  "card": {
+    "canHelpWith": "Amiben segíteni tudok",
+    "needsHelpWith": "Amiben segítséget kérek",
+    "focusNow": "Aktuális fókusz"
+  },
+  "pager": {
+    "prev": "Előző",
+    "next": "Következő"
+  }
+}

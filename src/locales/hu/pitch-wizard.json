@@ -1,0 +1,197 @@
+{
+  "picker": {
+    "title": "Hogyan változtatod meg a világot?",
+    "subtitle": "Válaszd ki a legjobban illő megközelítést. Ez határozza meg, milyen kérdéseket teszünk fel és milyen keretet alkalmazunk.",
+    "start": "Kezdés"
+  },
+  "presets": {
+    "socialStartup": {
+      "title": "Szociális startup",
+      "description": "Vállalkozás, amely ötvözi a lean startup szemléletet a regeneratív és szocio-ökológiai keretrendszerekkel. Valami új létrehozása rendszerszintű probléma megoldására."
+    },
+    "localCommunity": {
+      "title": "Közösségi kezdeményezés",
+      "description": "Alulról jövő változásalkotás olyan közösségért, amely társadalmi igazságtalanságot szenvedett el. Gyökerei a megélt tapasztalatokban és a hosszú távú átalakulásban vannak."
+    },
+    "crossBorder": {
+      "title": "Határokon átnyúló kezdeményezés",
+      "description": "Olyan nagyszabású kezdeményezés, amely régiókra vagy országokra terjed ki, és több érdekelt összehangolását, valamint rendszerszintű változást igényel."
+    },
+    "policyFeedback": {
+      "title": "Szakpolitika és jogalkotás",
+      "description": "Összetett visszajelzések vagy javaslatok kormányzati szerveknek — jogszabály-módosítások, szabályozási reformok vagy közpolitikai kezdeményezések."
+    }
+  },
+  "fields": {
+    "name": "Kezdeményezés neve",
+    "summary": "Egymondata összefoglaló",
+    "location": "Elsődleges helyszín",
+    "localContext": "Helyi kontextus",
+    "systemicChallenge": "Rendszerszintű kihívás",
+    "vision": "Vízió",
+    "rdgTags": "Regeneratív célok",
+    "topicTags": "Téma-tagek",
+    "stage": "Jelenlegi szakasz",
+    "expectedOutcomes": "Várható eredmények",
+    "teamDescription": "Csapat",
+    "experience": "Releváns tapasztalat",
+    "evidenceLinks": "Bizonyítékok",
+    "mainObstacles": "Fő akadályok",
+    "needsFunding": "Finanszírozásra szorul",
+    "needsPartners": "Partnereket keres",
+    "needsVolunteers": "Önkénteseket keres",
+    "callToAction": "Felhívás cselekvésre",
+    "protocolLabels": "Protokollcímkék",
+    "selectPlaceholder": "Válassz…",
+    "tagsPlaceholder": "Gépeld be és nyomj Entert",
+    "removeTag": "{{tag}} eltávolítása"
+  },
+  "steps": {
+    "name": {
+      "mentor": "A kezdeményezésed neve sokszor az első dolog, amit egy potenciális együttműködő lát. Legyen konkrét és cselekvésorientált — mondja el, mit csinálsz, ne csak azt, ami fontos neked."
+    },
+    "summary": {
+      "mentor": "Egyetlen, világos mondat, amely megragadja a lényeget. Ha nem tudod egy mondatban elmagyarázni, az ötletnek talán több tisztaságra van szüksége. Ez az a horog, ami arra készteti az embereket, hogy többet akarjanak megtudni.",
+      "mentorPolicy": "Foglald össze a javaslatodat egy mondatban, amelyet egy döntéshozó azonnal megért. Az egyértelműség határozza meg, hogy a munkádat egyáltalán elolvassák-e."
+    },
+    "location": {
+      "mentor": "Hol gyökerezik ez a kezdeményezés? A pontosság hitelességet épít — finanszírozók és partnerek a földrajzi kontextust is figyelembe veszik.",
+      "mentorCommunity": "Hol él a közösséged? A konkrét helyszín megjelölése azt jelzi, hogy ismered a helyi valóságot, nem csupán elvont fogalmakban gondolkodsz.",
+      "mentorCrossBorder": "Jelöld meg az elsődleges régiót vagy országot, majd utald a többire a kontextusban. A határokon átnyúló munkának egyértelmű bázisra van szüksége."
+    },
+    "localContext": {
+      "mentor": "Mit kell tudni erről a helyről és közösségről, hogy valaki megértse, miért éppen itt fontos ez a kezdeményezés? A kontextus teremti meg a rezonanciát.",
+      "mentorCommunity": "Írd le az igazságtalanság vagy kirekesztés történetét, amely szükségessé teszi ezt a kezdeményezést. A megélt tapasztalatod itt erősebben szól, mint bármilyen oklevél.",
+      "mentorCrossBorder": "Írd le a regionális kontextust, amely határokon átívelő együttműködést tesz szükségessé — a közös kihívást, amelyet csak közösen lehet kezelni.",
+      "mentorPolicy": "Milyen szakpolitikai vagy szabályozási környezetre reagál a javaslatod? Helyezd a javaslatot a meglévő kontextusba."
+    },
+    "systemicChallenge": {
+      "mentor": "Írd le a gyökérproblémát — ne csak a tünetet —, amelyet kezelni szeretnél. Itt él az érzelmi rezonancia: a szakadék a jelenlegi és a kívánt állapot között.",
+      "mentorCommunity": "Milyen strukturális feltételek — politikai, gazdasági, történelmi — hozták létre azt a helyzetet, amellyel a közösséged szembesül? Nevezd meg a rendszert, ne csak a fájdalmat.",
+      "mentorPolicy": "Milyen rendszerhiba a meglévő szakpolitikában vagy jogszabályban indokolja ezt a javaslatot? Legyél pontos abban, hogy a rendszer hol omlik össze."
+    },
+    "vision": {
+      "mentor": "Hogyan néz ki a siker 10 év múlva? Egy élénk vízió segít az embereknek megérteni, mi felé haladnak — és hogy csatlakozni akarnak-e hozzád.",
+      "mentorCommunity": "Hogyan néz ki a közösséged, ha meggyógyult és felvirágzott? Írd le a világot, amelyért dolgozol, ne csupán a probléma hiányát.",
+      "mentorPolicy": "Mi változik meg, ha a javaslatodat megvalósítják? Írd le a konkrét különbséget az emberek életében, ne a szakpolitikai megfogalmazást."
+    },
+    "rdgTags": {
+      "mentor": "Ha a munkádat Regeneratív Fejlesztési Célokhoz kapcsolod, megmutatod, hogy érted a tágabb összefüggéseket. Finanszírozók és partnerek ezek alapján találnak rád — válaszd ki az 5-öt, amelyek valóban illenek."
+    },
+    "topicTags": {
+      "mentor": "Adj hozzá tageket, amelyek segítik az embereket megtalálni a kezdeményezésedet. Használj meglévő taxonómiai fogalmakat vagy hozz létre specifikus leírókat. Legfeljebb 5 tag. Ez a lépés nem kötelező."
+    },
+    "stage": {
+      "mentor": "Hol tartasz az úton? Az őszinteség a szakaszodról segít az együttműködőknek kalibrálni, milyen fajta támogatás a leghasznosabb most.",
+      "mentorStartup": "A lean szemlélet értékeli, ha tudod, hol tartasz az építés-mérés-tanulás ciklusban. Az ötlet szakaszban lenni nem gyengeség — ez tisztánlátás.",
+      "mentorPolicy": "Kutatási fázisban, tervezet-javaslaton vagy aktív kampányon dolgozol? A szakasz segít az érdekelt feleknek tudni, hogyan kapcsolódjanak be."
+    },
+    "expectedOutcomes": {
+      "mentor": "Milyen konkrét, megfigyelhető változásokat hoz a munkád? A kézzel fogható eredmények hitelességet teremtenek finanszírozók és partnerek körében.",
+      "mentorCommunity": "Mi változik meg mérhetően a közösségedben? Fókuszálj azokra az eredményekre, amelyek az érintetteknek számítanak, nem csupán a jól kinéző mutatószámokra.",
+      "mentorPolicy": "Milyen szakpolitikai vagy szabályozási változás lesz az eredmény? Legyél konkrét a szövegről, a hatókörről és az ütemtervről."
+    },
+    "teamDescription": {
+      "mentor": "Az is számít, kik vagytok, nemcsak az, amit javasolsz. A csapat megélt tapasztalatának megosztása bizalmat épít, még mielőtt bárki látná az eredményeket.",
+      "mentorCommunity": "Mutasd be a kezdeményezés mögött álló közösségi tagokat. A hitelesség itt az ügyhöz való közelségből fakad, nem a végzettségből."
+    },
+    "mainObstacles": {
+      "mentor": "Mi áll a siker és közötted? Az akadályok őszinte megnevezése stratégiai gondolkodást jelez — megmutatja, hogy érted a valóságot, nem csak az ideális forgatókönyvet.",
+      "mentorPolicy": "Milyen politikai, intézményi vagy erőforrás-korlátok nehezítik ezt a javaslatot? Az elismerésük jelzi, hogy átgondoltad a megvalósítást."
+    },
+    "needs": {
+      "mentor": "Ha egyértelműen megmutatod, mire van szükséged, a megfelelő együttműködők könnyen előléphetnek. Jelöld be az összeset, ami vonatkozik.",
+      "funding": "Finanszírozásra szorul",
+      "partners": "Megvalósítási partnereket keres",
+      "volunteers": "Önkénteseket keres"
+    },
+    "callToAction": {
+      "mentor": "Mit szeretnél, hogy valaki tegyen a pitch elolvasása után? Egy konkrét, kézzel fogható kérés cselekvést vált ki. Egy homályos kérés jóindulatot és semmit mást.",
+      "mentorPolicy": "Mit szeretnél, hogy döntéshozók, szószólók vagy polgárok tegyenek? Egy konkrét kérés eredményre vezet."
+    },
+    "protocolLabels": {
+      "mentor": "Ha a kezdeményezés őshonos tudást vagy közösségi adatokat érint, add hozzá a megfelelő Hagyományos Tudás vagy Biokulturális protokollcímkéket. Ez a lépés nem kötelező, de fontos, ha vonatkozik rád."
+    }
+  },
+  "highlight": {
+    "trust": "Bizalomépítés",
+    "clarity": "Egyértelműség",
+    "credibility": "Hitelesség",
+    "resonance": "Érzelmi rezonancia"
+  },
+  "step": {
+    "optional": "Opcionális — kihagyhatod"
+  },
+  "nav": {
+    "back": "← Vissza",
+    "next": "Következő →",
+    "stepOf": "{{current}}. lépés / {{total}}"
+  },
+  "errors": {
+    "required": "Ez a mező kötelező",
+    "selectOne": "Kérjük, válassz legalább egy lehetőséget"
+  },
+  "preview": {
+    "title": "Ellenőrizd a pitchedet",
+    "edit": "Szerkesztés",
+    "saveDraft": "Mentés piszkozatként",
+    "savePublish": "Mentés és közzététel",
+    "saving": "Mentés…"
+  },
+  "research": {
+    "title": "Mélyítsd el a kutatásodat",
+    "note": "Másold ezt a promptot bármely mélyítőkutatási eszközbe (Perplexity, ChatGPT, Claude), hogy bizonyítékokat, precedenseket és szakértői közösségeket találj a kezdeményezésedhez.",
+    "badge": "Opcionális — erősen ajánlott",
+    "copy": "Prompt másolása",
+    "copied": "Másolva!"
+  },
+  "adversarial": {
+    "title": "Teszteld a pitchedet",
+    "note": "A legerősebb pitchek még a nyilvánosságra hozatal előtt kritikus hangon lesznek tesztelve. Használd ezt a promptot a vakfoltok, gyenge feltevések és ellenérvek megtalálásához — majd erősítsd meg a pitchedet ennek megfelelően."
+  },
+  "shell": {
+    "done": "A pitched el lett mentve."
+  },
+  "options": {
+    "stage": [
+      { "value": "IDEA", "label": "Ötlet" },
+      { "value": "RESEARCH", "label": "Kutatás" },
+      { "value": "PROTOTYPE", "label": "Prototípus" },
+      { "value": "PILOT", "label": "Pilot" },
+      { "value": "OPERATING", "label": "Működő" },
+      { "value": "SCALING", "label": "Skálázódik" }
+    ],
+    "protocolLabels": [
+      { "value": "TK_NOTICE", "label": "TK Értesítés" },
+      { "value": "TK_ATTRIBUTION", "label": "TK Attribúció" },
+      { "value": "BC_NOTICE", "label": "BC Értesítés" },
+      { "value": "BC_PROVENANCE", "label": "BC Eredet" }
+    ]
+  },
+  "patterns": {
+    "title": "Változásminták, amelyek illhetnek a pitchedhez",
+    "note": "A pitchedben használt szavak alapján javasolva. Kutatási kiindulópont, nem ítélet.",
+    "learnMore": "Az összes változásminta megtekintése"
+  },
+  "related": {
+    "title": "Kapcsolódó pitchek",
+    "note": "Közzétett pitchek, amelyek közös célt vagy témát osztanak a tiéddel. Mentés előtt érdemes megnézni.",
+    "filterNeed": "Szükségletek",
+    "filterStage": "Fázis",
+    "all": "Mind",
+    "needFunding": "Finanszírozás",
+    "needPartners": "Partnerek",
+    "needVolunteers": "Önkéntesek",
+    "view": "Teljes pitch megtekintése",
+    "message": "Üzenet küldése",
+    "empty": "Nincs a szűrőknek megfelelő kapcsolódó pitch.",
+    "stage": {
+      "IDEA": "Ötlet",
+      "RESEARCH": "Kutatás",
+      "PROTOTYPE": "Prototípus",
+      "PILOT": "Kísérleti",
+      "OPERATING": "Működő",
+      "SCALING": "Skálázás"
+    }
+  }
+}

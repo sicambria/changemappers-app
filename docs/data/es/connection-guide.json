@@ -1,0 +1,117 @@
+{
+ "agreementRules": [
+  "Cortas, en vuestras propias palabras, con ejemplos para empezar.",
+  "Cada uno dice qué se acuerda, quién lo sostiene y cuándo se revisa.",
+  "Un acuerdo solo cuenta cuando todas las partes lo confirman. El silencio no es consentimiento.",
+  "Un cambio necesita nueva confirmación; las versiones anteriores siguen visibles.",
+  "Cualquiera puede irse. El acuerdo queda entonces como terminado para esa persona.",
+  "Visible solo para sus partes. Una comunidad elige qué acuerdos puede leer una persona candidata. Sin puntuación pública.",
+  "Responsabilidad significa que las partes pueden ver y retomar lo acordado. No es un contrato legal.",
+  "Sin biografía ni trabajo de sombra. Se puede anotar cómo se desea ser apoyado en un momento difícil."
+ ],
+ "flow": [
+  "Elige el tipo de conexión y el nivel.",
+  "Reflexiona en privado. Cada persona repasa primero las preguntas a solas, para que la voz más rápida o fuerte no marque el marco.",
+  "Hablad juntos.",
+  "Marcad cada tema, cada cual para sí: encaja; distinto, y podemos diseñarlo; no viable para mí; aún no lo sé.",
+  "Elegid: seguir, seguir en otro nivel, pausar, o cerrar con amabilidad.",
+  "Anotad los acuerdos clave donde haya que recordarlos, o donde importen la claridad o la responsabilidad."
+ ],
+ "minimum": {
+  "deep": "Lo anterior, más vida diaria, límites de cuidado, intimidad y seguridad, propiedad y condiciones de salida.",
+  "lightweight": "Nada obligatorio.",
+  "reflective": "Lo anterior, más confidencialidad y cómo se da feedback.",
+  "work": "Propósito, roles, tiempo, dinero y crédito, decisiones, cómo plantear tensión, salida."
+ },
+ "privacy": {
+  "note": "Las reflexiones privadas y las marcas de temas nunca se guardan. Quedan solo en esta vista. Al registro compartido que guardáis vosotros solo pasa lo que todas las partes confirman.",
+  "shared": "Acuerdos clave que todas las partes obligadas han confirmado.",
+  "sharedStored": false
+ },
+ "requiredCopy": {
+  "independentAdvice": "Para dinero, propiedad o trabajo intelectual que importe, escribid un acuerdo en forma y pedid asesoramiento independiente.",
+  "leaveFreely": "Puedes saltar cualquier pregunta, pedir tiempo, pausar o parar. No debes ninguna explicación. Cualquiera puede irse en cualquier momento.",
+  "notLegal": "Los acuerdos aquí no son un contrato legal. Ayudan a las partes a ver y retomar lo acordado y a responder unas a otras — no prometen compatibilidad ni hacen seguro a nadie por sí solos.",
+  "outsideHelp": "La presión, las amenazas, el acoso, el daño, la coacción o el abuso no son un desacuerdo a negociar y por defecto nunca van a mediación. Nombrad una ruta de ayuda externa que no pase por los líderes del grupo y buscad ayuda fuera de esta cooperación. Esta guía no es terapia."
+ },
+ "safetyNote": "Nunca tienes que aceptar algo para ser aceptado. La presión, las amenazas, el acoso o el daño no son un desacuerdo a negociar. Puedes irte de inmediato y pedir ayuda a alguien de tu confianza fuera de esta cooperación. Los acuerdos por sí solos no hacen seguro a nadie.",
+ "situation": {
+  "options": [
+   "Espera a todas las personas.",
+   "Aplica a quienes confirmaron.",
+   "Lo decide el método de decisión del grupo.",
+   "Hablad de nuevo primero."
+  ],
+  "story": "Tres personas inician un proyecto. Dos confirman el acuerdo de tiempo, una no. Nada entra en vigor automáticamente — el grupo vuelve a hablar y anota su propia elección con fecha de revisión.",
+  "title": "La mayoría confirma un acuerdo nuevo, una persona no"
+ },
+ "template": {
+  "columns": [
+   "Qué acordamos",
+   "Quién lo sostiene",
+   "Cuándo lo revisamos"
+  ],
+  "confirmLine": "Confirmado por ______ y ______ el ______",
+  "note": "Copiad esta tabla y guardadla vosotros. Cuenta una vez que cada cual la ha confirmado."
+ },
+ "tiers": [
+  {
+   "id": "lightweight",
+   "meantFor": "Contacto ligero",
+   "topics": "Temas 1, 3, 7 por encima; 8 si hay dinero."
+  },
+  {
+   "id": "work",
+   "meantFor": "Tareas y proyectos compartidos",
+   "topics": "Temas 1 a 8, centrados en el trabajo."
+  },
+  {
+   "id": "reflective",
+   "meantFor": "Aprender y crecer juntos",
+   "topics": "Temas 1 a 8, con reflexión sobre patrones."
+  },
+  {
+   "id": "deep",
+   "meantFor": "Comunidades intencionales y vínculos de propósito",
+   "topics": "Temas 1 a 8, con atención a la seguridad. El nivel profundo completo solo llega con el conjunto de seguridad completo."
+  }
+ ],
+ "timeEstimate": "Unas dos sesiones de 60 a 90 minutos.",
+ "types": [
+  {
+   "id": "person",
+   "note": "Mentorías, pares y coaching son variantes de este tipo.",
+   "title": "Persona con persona"
+  },
+  {
+   "id": "newcomer-community",
+   "note": "La persona nueva puede leer, antes de responder, los acuerdos que la comunidad muestra a candidatas.",
+   "title": "Persona nueva con una comunidad existente"
+  },
+  {
+   "id": "community",
+   "note": "Cada comunidad habla con su propio proceso de decisión.",
+   "title": "Comunidad con comunidad"
+  },
+  {
+   "id": "circle",
+   "note": "Dos o más personas que inician algo juntas: equipo, grupo de trabajo, amistades o grupo fundador.",
+   "title": "Personas que forman un círculo"
+  },
+  {
+   "id": "newcomer-circle",
+   "note": "La persona nueva lee, luego confirma o conversa.",
+   "title": "Persona nueva con un círculo existente"
+  }
+ ],
+ "topics": [
+  {"agreement": "Nuestro propósito compartido, en dos o tres frases.", "id": "purpose", "questions": ["¿Por qué quieres hacer esto? ¿Qué esperas que te aporte?", "¿Qué lo haría valioso en seis meses?", "¿Qué te diría que es hora de parar?", "Imagina: el proyecto va bien, pero en una dirección inesperada. ¿Qué conservarías y qué soltarías?"], "title": "Propósito y metas"},
+  {"agreement": "Lo que no haremos.", "id": "values", "questions": ["¿Qué es tan importante para ti en cómo se trabaja que no lo negociarías?", "¿Con qué personas, financiadores o métodos no trabajarías?", "¿Dónde está bien que seáis distintos?", "Imagina: una buena oportunidad exige un compromiso que a una parte no le gusta. ¿Qué pasa?"], "title": "Valores y creencias"},
+  {"agreement": "Tiempo esperado y cómo decir que ha cambiado.", "id": "commitment", "questions": ["¿Cuántas horas puedes dar con honestidad en una semana normal? ¿En un mes duro?", "¿Qué más va primero en tu vida?", "Imagina: una parte calla tres semanas. ¿Qué debería hacer la otra, y para cuándo?", "Imagina: una parte hace claramente mucho más. ¿Cómo lo notaréis y lo diréis?"], "title": "Profundidad y compromiso"},
+  {"agreement": "Canales, tiempos de respuesta y tiempo para pensar antes de decidir.", "id": "communication", "questions": ["¿Piensas hablando, escribiendo o a solas?", "¿Cómo prefieres recibir noticias difíciles?", "¿Qué canal usas y qué rapidez de respuesta esperas?", "¿Qué suelen malinterpretar de ti?", "Imagina: discutís y una parte calla. ¿Qué significa para ti el silencio?"], "title": "Formas de pensar y comunicarse"},
+  {"agreement": "Quién lleva qué, cómo decidimos y qué rompe el empate.", "id": "decisions", "questions": ["¿Quién hace qué? ¿Quién puede decir que algo está hecho?", "¿Qué decisiones puede tomar una persona sola y cuáles necesitan a ambas?", "¿Aporta una parte más experiencia, contactos, dinero o reputación? ¿Cómo puede inclinar eso cuya voz pesa más?", "Imagina: no os ponéis de acuerdo y el plazo es mañana. ¿Cómo se decide?"], "title": "Decisiones y poder"},
+  {"agreement": "Planteadlo en un plazo; hablad directo primero, luego con ayuda de confianza, luego mediación.", "id": "repair", "questions": ["¿Qué sueles hacer cuando algo te molesta?", "¿Qué te ayuda a escuchar una preocupación y qué te cierra?", "Piensa en una cooperación pasada que salió mal. ¿Qué harías distinto? Comparte solo lo que te resulte cómodo.", "Imagina: se rompe una promesa. ¿Cuál es una primera respuesta justa?", "¿En quién confiaríais ambos si os atascáis?"], "title": "Conflicto y reparación"},
+  {"agreement": "Aviso, traspaso y una salida amable.", "id": "leaving", "questions": ["¿Qué no quieres que te pidan, o cuándo no quieres que te contacten?", "¿Qué aviso es justo?", "Al salir, ¿qué se lleva, se debe o se entrega cada cual?", "Imagina: una parte debe parar de golpe por salud o familia."], "title": "Límites y salida"},
+  {"agreement": "Reparto, propiedad, crédito y revisión. Si no hay dinero, anotadlo también.", "id": "money", "questions": ["¿Hay dinero ahora o podría haberlo? ¿Quién paga costes y quién recibe ingresos?", "¿De quién es lo que creáis? ¿Puede usarlo cada cual por su cuenta?", "¿Cómo se nombrará o acreditará a cada cual?", "Imagina: el trabajo común empieza a dar dinero después de que una parte se fue."], "title": "Dinero, propiedad y crédito"}
+ ]
+}

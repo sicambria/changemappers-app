@@ -1,0 +1,343 @@
+{
+  "admin": {
+    "cannotSuspendSelf": "Saját magad nem függesztheted fel.",
+    "featureUnavailable": "Ez a funkció jelenleg nem érhető el.",
+    "invite": {
+      "acceptedCannotRevoke": "Elfogadott meghívót nem lehet visszavonni.",
+      "cannotResend": "Ezt a meghívót nem lehet újraküldeni.",
+      "directCreateFailed": "Nem sikerült létrehozni a meghívót. Kérjük, próbáld újra.",
+      "noLongerActive": "Ez a meghívó már nem aktív.",
+      "noRecipient": "A meghívóhoz nincs címzett email cím.",
+      "resendFailed": "Nem sikerült újraküldeni a meghívót.",
+      "revokeFailed": "Nem sikerült visszavonni a meghívót.",
+      "validation": {
+        "commentMax": "A megjegyzés túl hosszú.",
+        "emailMax": "Az e-mail-cím túl hosszú.",
+        "emailRequired": "Kérjük, adj meg egy e-mail-címet.",
+        "reasonMin": "Kérjük, adj meg egy kicsit hosszabb indoklást.",
+        "subjectMax": "A tárgy túl hosszú.",
+        "subjectMin": "A tárgy túl rövid.",
+        "subjectNoNewlines": "A tárgy nem tartalmazhat sortörést."
+      }
+    },
+    "seed": {
+      "batchCommunitiesCreated": "Létrehozott demo közösségek: {{created}}",
+      "batchCommunitiesCreatedWithSkipped": "Létrehozott demo közösségek: {{created}}, kihagyva: {{skipped}}",
+      "batchCommunitiesDeleted": "Törölt demo közösségek: {{deleted}}",
+      "batchEventsCreated": "Létrehozott demo események: {{created}}",
+      "batchEventsCreatedWithSkipped": "Létrehozott demo események: {{created}}, kihagyva: {{skipped}}",
+      "batchEventsDeleted": "Törölt demo események: {{deleted}}",
+      "batchSocialIssuesCreated": "Létrehozott demo társadalmi problémák: {{created}}",
+      "batchSocialIssuesCreatedWithSkipped": "Létrehozott demo társadalmi problémák: {{created}}, kihagyva: {{skipped}}",
+      "batchSocialIssuesDeleted": "Törölt demo társadalmi problémák: {{deleted}}",
+      "batchUsersCreated": "Létrehozott demo felhasználók: {{created}}",
+      "batchUsersCreatedWithSkipped": "Létrehozott demo felhasználók: {{created}}, kihagyva: {{skipped}}",
+      "batchUsersDeleted": "Törölt demo felhasználók: {{deleted}}",
+      "batchWeakSignalsCreated": "Létrehozott demo gyenge jelek: {{created}}",
+      "batchWeakSignalsCreatedWithSkipped": "Létrehozott demo gyenge jelek: {{created}}, kihagyva: {{skipped}}",
+      "batchWeakSignalsDeleted": "Törölt demo gyenge jelek: {{deleted}}",
+      "clearDemoSuccess": "A demo adatok törölve.",
+      "communityDeleted": "A(z) {{name}} közösség törölve lett.",
+      "demoCommunityCreated": "Demo közösség létrehozva: {{name}}.",
+      "demoEventCreated": "Demo esemény létrehozva: {{title}}.",
+      "demoSocialIssueCreated": "A(z) {{title}} demo társadalmi probléma létrejött.",
+      "demoUserCreated": "Demo felhasználó létrehozva: {{name}} ({{email}}).",
+      "demoUserDeleted": "Demo felhasználó törölve: {{name}}.",
+      "demoWeakSignalCreated": "A(z) {{title}} demo gyenge jel létrejött.",
+      "eventDeleted": "A(z) {{title}} esemény törölve lett.",
+      "networkUpdated": "Hálózat frissítve: {{communities}} közösség és {{events}} esemény.",
+      "onlyDemoCommunitiesDelete": "Itt csak demo közösségeket lehet törölni.",
+      "onlyDemoEventsDelete": "Itt csak demo eseményeket lehet törölni.",
+      "onlyDemoSocialIssuesDelete": "Itt csak demo társadalmi problémákat lehet törölni.",
+      "onlyDemoUsersDelete": "Csak demo felhasználók törölhetők itt.",
+      "onlyDemoWeakSignalsDelete": "Itt csak demo gyenge jeleket lehet törölni.",
+      "socialIssueDeleted": "A(z) {{title}} társadalmi probléma törölve lett.",
+      "socialIssueNotFound": "Nem találjuk ezt a társadalmi problémát.",
+      "uploadFailed": "A feltöltés nem sikerült. Kérjük, próbáld újra.",
+      "weakSignalDeleted": "A(z) {{title}} gyenge jel törölve lett.",
+      "weakSignalNotFound": "Nem találjuk ezt a gyenge jelet.",
+      "pastEventsDeleted": "{{count}} korábbi esemény törölve."
+    },
+    "settings": {
+      "cannotDeleteAdmin": "Rendszergazdai fiókot itt nem lehet törölni.",
+      "cannotDeleteSelf": "A saját fiókodat itt nem törölheted.",
+      "deleteUserFailed": "Nem sikerült törölni a felhasználót. Kérjük, próbáld újra.",
+      "fetchFailed": "Nem sikerült betölteni a beállításokat. Kérjük, próbáld újra.",
+      "registrationsFetchFailed": "Nem sikerült betölteni a regisztrációkat. Kérjük, próbáld újra.",
+      "saveFailed": "Nem sikerült menteni a beállításokat. Kérjük, próbáld újra."
+    },
+    "profileTypeChanged": "Profil típus frissítve.",
+    "userRestored": "Felfüggesztés visszavonva.",
+    "userSuspended": "A felhasználó felfüggesztve.",
+    "manage": {
+      "usersDeleted": "{{count}} felhasználó törölve.",
+      "usersDeletedWithAnonymized": "{{total}} felhasználó feldolgozva: {{deleted}} véglegesen törölve, {{anonymized}} anonimizálva (a létrehozott tartalom megőrizve).",
+      "deleteBlockedByLinkedRecords": "A törlést kapcsolódó rekordok blokkolják ({{constraint}}).",
+      "deleteFailed": "Nem sikerült törölni. Kérjük, próbáld újra."
+    },
+    "campaigns": {
+      "createFailed": "Nem sikerült létrehozni a kampányt.",
+      "listFailed": "Nem sikerült betölteni a kampányokat.",
+      "statsFailed": "Nem sikerült betölteni a kampány statisztikáit.",
+      "attachFailed": "Nem sikerült meghívókat a kampányhoz rendelni.",
+      "generateFailed": "Nem sikerült meghívókat generálni a kampányhoz.",
+      "notFound": "A kampány nem található.",
+      "validation": {
+        "nameMin": "A kampány neve túl rövid.",
+        "nameMax": "A kampány neve túl hosszú.",
+        "descriptionMax": "A kampány leírása túl hosszú.",
+        "inviteRequired": "Válassz legalább egy meghívót.",
+        "countMin": "Generálj legalább egy meghívót.",
+        "countMax": "Egyszerre legfeljebb 100 meghívó generálható."
+      }
+    }
+  },
+  "common": {
+    "adminRequired": "admin jogosultság szükséges.",
+    "deleteFailed": "Nem sikerült törölni. Kérjük, próbáld újra.",
+    "failed": "Valami hiba történt. Kérjük, próbáld újra.",
+    "forbidden": "Nincs jogosultságod",
+    "invalidData": "Néhány adat nem érvényes. Kérjük, ellenőrizd, és próbáld újra.",
+    "invalidEmail": "Érvénytelen email cím.",
+    "loadFailed": "Nem sikerült betölteni az adatokat.",
+    "loginRequired": "Bejelentkezés szükséges.",
+    "operationFailed": "Hiba történt a művelet során.",
+    "saveFailed": "Nem sikerült elmenteni a módosításokat. Kérjük, próbáld újra.",
+    "searchFailed": "A keresés nem sikerült. Kérjük, próbáld újra.",
+    "settingSaveFailed": "Nem sikerült menteni a beállítást.",
+    "unauthorized": "Jogosulatlan művelet",
+    "updateFailed": "Nem sikerült frissíteni. Kérjük, próbáld újra."
+  },
+  "community": {
+    "createFailed": "Nem sikerült létrehozni a közösséget. Kérjük, próbáld újra.",
+    "created": "A közösség létrejött.",
+    "deleted": "A közösség törölve lett.",
+    "idRequired": "Kérjük, válassz egy közösséget.",
+    "join": {
+      "accepted": "A kérelem el lett fogadva.",
+      "alreadyMember": "Már tagja vagy ennek a közösségnek.",
+      "alreadyRequested": "Már elküldted a csatlakozási kérelmedet ehhez a közösséghez.",
+      "banned": "Ehhez a közösséghez nem csatlakozhatsz.",
+      "rejected": "A kérelem el lett utasítva.",
+      "requestFailed": "Nem sikerült elküldeni a kérelmedet. Kérjük, próbáld újra.",
+      "requestNotFoundOrProcessed": "Ez a kérelem nem található, vagy már feldolgozták.",
+      "requestSent": "A csatlakozási kérelmed elküldve.",
+      "requestsFetchFailed": "Nem sikerült betölteni a csatlakozási kérelmeket. Kérjük, próbáld újra."
+    },
+    "leave": {
+      "failed": "Nem sikerült kilépned a közösségből. Kérjük, próbáld újra.",
+      "notMember": "Nem vagy tagja ennek a közösségnek.",
+      "ownerCannotLeave": "Tulajdonosként nem léphetsz ki a közösségből. Előbb add át a tulajdonjogot.",
+      "success": "Kiléptél a közösségből."
+    },
+    "loadFailed": "Nem sikerült betölteni a közösséget. Kérjük, próbáld újra.",
+    "notFound": "Nem találjuk ezt a közösséget.",
+    "updated": "A közösség frissítve lett.",
+    "validation": {
+      "nameMin": "Név minimum."
+    }
+  },
+  "connection": {
+    "accepted": "A kapcsolatfelkérést elfogadtad.",
+    "alreadyConnected": "Már kapcsolatban vagytok.",
+    "alreadyRequested": "Már küldtél kapcsolatfelkérést.",
+    "cannotConnectSelf": "Saját magaddal nem kapcsolódhatsz.",
+    "cannotRequest": "Nem küldhetsz kapcsolatfelkérést ennek a felhasználónak.",
+    "cannotRequestUser": "Nem küldhetsz kapcsolatfelkérést ennek a felhasználónak.",
+    "createdFromReverse": "Kapcsolat létrehozva, mert már ő is jelölt téged.",
+    "fetchFailed": "Nem sikerült betölteni a kapcsolataidat. Kérjük, próbáld újra.",
+    "notFound": "Ez a kapcsolat nem található.",
+    "notReceiver": "Ezt a kérést nem te kaptad.",
+    "notification": {
+      "acceptedMessage": "{{name}} elfogadta a kapcsolatfelkérésedet.",
+      "acceptedTitle": "Kapcsolatfelkérés elfogadva"
+    },
+    "rateLimited": "Rövid idő alatt sok felkérést küldtél. Kérjük, próbáld meg később.",
+    "recommendationsFetchFailed": "Nem sikerült betölteni az ajánlásokat. Kérjük, próbáld újra.",
+    "rejected": "A kapcsolatfelkérést elutasítottad.",
+    "removed": "Kapcsolat törölve.",
+    "requestFailed": "Nem sikerült elküldeni a kapcsolatfelkérést. Kérjük, próbáld újra.",
+    "requestNotFound": "Ez a kapcsolatfelkérés nem található.",
+    "requestResent": "A kapcsolatfelkérésedet újra elküldtük.",
+    "requestSent": "A kapcsolatfelkérésedet elküldtük.",
+    "requestsFetchFailed": "Nem sikerült betölteni a kapcsolatfelkéréseket. Kérjük, próbáld újra.",
+    "statusFetchFailed": "Nem sikerült lekérdezni a kapcsolat állapotát. Kérjük, próbáld újra."
+  },
+  "event": {
+    "created": "Az esemény létrejött.",
+    "deleted": "Az eseményt töröltük.",
+    "notFound": "Esemény nem található.",
+    "notRegistered": "Nem vagy regisztrálva erre az eseményre.",
+    "registrationCancelled": "Visszavontad a jelentkezésedet.",
+    "rsvpFailed": "Nem sikerült menteni a jelentkezésedet ehhez az eseményhez.",
+    "rsvpSuccess": "A jelentkezésedet elmentettük.",
+    "upcomingFetchFailed": "Nem sikerült betölteni a közelgő eseményeket. Kérjük, próbáld újra.",
+    "updated": "Az eseményt frissítettük.",
+    "validation": {
+      "titleMin": "A cím legalább 3 karakter legyen."
+    }
+  },
+  "feedback": {
+    "email": {
+      "expectationLabel": "Várt eredmény:",
+      "expectationText": "Várt eredmény",
+      "guest": "Vendég",
+      "improvementLabel": "Javítási javaslat:",
+      "otherLabel": "Egyéb megjegyzések:",
+      "realityLabel": "Tényleges eredmény:",
+      "realityText": "Tényleges eredmény",
+      "subject": "Új visszajelzés: {{type}}",
+      "title": "Új visszajelzés érkezett",
+      "typeLabel": "Típus:",
+      "userIdLabel": "Felhasználóazonosító:"
+    },
+    "fetchFailed": "Nem sikerült betölteni a visszajelzéseket.",
+    "settingsUpdateFailed": "Nem sikerült frissíteni a visszajelzési beállításokat. Kérjük, próbáld újra.",
+    "statusUpdateFailed": "Nem sikerült frissíteni a visszajelzés állapotát. Kérjük, próbáld újra.",
+    "submitFailed": "Nem sikerült elküldeni a visszajelzésedet. Kérjük, próbáld újra.",
+    "tooManySubmissions": "Sok visszajelzés érkezett a hálózatodról. Kérjük, próbáld meg később.",
+    "validation": {
+      "expectationRequired": "Kérjük, írd le, mire számítottál.",
+      "realityRequired": "Kérjük, írd le, mi történt valójában."
+    }
+  },
+  "ideas": {
+    "fetchFailed": "Az ötletek betöltése nem sikerült.",
+    "submitFailed": "Az ötlet beküldése nem sikerült.",
+    "tooManySubmissions": "Túl sok beküldés. Kérjük, próbáld újra később.",
+    "voteFailed": "A szavazat rögzítése nem sikerült.",
+    "commentFailed": "A hozzászólás közzététele nem sikerült.",
+    "commentNotFound": "A hozzászólás nem található.",
+    "commentDeleteFailed": "A hozzászólás törlése nem sikerült.",
+    "statusUpdateFailed": "Az ötlet állapotának frissítése nem sikerült."
+  },
+  "graph": {
+    "loadFailed": "Nem sikerült betölteni a gráfot. Kérjük, próbáld újra."
+  },
+  "invite": {
+    "acceptFailed": "Nem sikerült elfogadni a meghívót. Kérjük, próbáld újra.",
+    "cannotSend": "Ez a meghívó már nem küldhető el.",
+    "createFailed": "Nem sikerült létrehozni a meghívót. Kérjük, próbáld újra.",
+    "expired": "Ez a meghívó lejárt.",
+    "fetchFailed": "Nem sikerült betölteni a meghívóidat. Kérjük, próbáld újra.",
+    "noLongerUsable": "Ez a meghívó már nem használható.",
+    "noSlots": "Nincs több elküldhető meghívód.",
+    "notFound": "Meghívó nem található.",
+    "openFailed": "Nem sikerült megnyitni a meghívót. Kérjük, próbáld újra.",
+    "rateLimited": "Nagyon gyorsan küldöd a meghívókat. Kérjük, várj egy kicsit, és próbáld újra.",
+    "resendLimit": "A meghívó legfeljebb 3 alkalommal küldhető újra.",
+    "sendFailed": "Nem sikerült elküldeni a meghívót. Kérjük, próbáld újra.",
+    "statsFetchFailed": "Nem sikerült betölteni a meghívási statisztikákat. Kérjük, próbáld újra.",
+    "validationFailed": "A meghívó adatai nem érvényesek. Kérjük, ellenőrizd őket, és próbáld újra."
+  },
+  "engagement": {
+    "invalidState": "Ez az együttműködés már nincs olyan állapotban, amely engedi ezt a műveletet. Töltsd újra az oldalt, és próbáld újra."
+  },
+  "network": {
+    "retro": {
+      "saveFailed": "A visszatekintés mentése nem sikerült.",
+      "notFound": "A visszatekintés nem található.",
+      "validation": {
+        "titleMin": "A címnek legalább 2 karakternek kell lennie.",
+        "titleMax": "A cím legfeljebb 160 karakter lehet.",
+        "narrativeMin": "Kérjük, írjon elbeszélést.",
+        "narrativeMax": "Az elbeszélés legfeljebb 10000 karakter lehet."
+      }
+    },
+    "health": {
+      "captureFailed": "Az egészség-pillanatkép rögzítése nem sikerült."
+    },
+    "createFailed": "A hálózat létrehozása nem sikerült.",
+    "cycleDetected": "Ez a beágyazás körkörös hálózati kapcsolatot hozna létre.",
+    "membershipAlreadyOpen": "Ez a tagság már függőben van vagy aktív.",
+    "membershipFailed": "A tagsági kérelem feldolgozása nem sikerült.",
+    "membershipNotFound": "Tagság nem található.",
+    "membershipNotOpen": "Ez a tagság már sem függőben lévő, sem aktív.",
+    "membershipNotPending": "Ez a tagsági kérelem már nem függőben lévő.",
+    "notFound": "Hálózat nem található.",
+    "partners": {
+      "loadFailed": "A partnerhálózatok betöltése nem sikerült.",
+      "tooManyRequests": "Túl sok partnerlekérdezés. Próbáld újra később."
+    },
+    "rateLimited": "Túl gyakran hozol létre hálózatokat. Próbáld újra később.",
+    "updateFailed": "A hálózat frissítése nem sikerült.",
+    "validation": {
+      "descriptionMax": "A leírás legfeljebb 2000 karakter lehet.",
+      "memberXor": "Adj meg vagy egy tag közösséget, vagy egy tag hálózatot, de ne mindkettőt.",
+      "nameMax": "A név legfeljebb 120 karakter lehet.",
+      "nameMin": "A névnek legalább 2 karakter hosszúnak kell lennie.",
+      "websiteUrl": "Adj meg egy érvényes weboldal URL-t."
+    }
+  },
+  "onboarding": {
+    "errors": {
+      "countryRequired": "Kérjük, válaszd ki az országodat."
+    },
+    "validation": {
+      "baseArchetypesRequired": "Kérjük, válassz legalább egy archetípust.",
+      "bioMin": "Kérjük, írj egy kicsit többet magadról.",
+      "taglineMin": "Kérjük, írj egy kicsit hosszabb rövid leírást."
+    }
+  },
+  "profile": {
+    "levelUpdateFailed": "Nem sikerült frissíteni a hatásszférádat. Kérjük, próbáld újra.",
+    "levelUpdated": "A hatásszférádat frissítettük.",
+    "loadFailed": "Nem sikerült betölteni ezt a profilt. Kérjük, próbáld újra.",
+    "notAllowedForAction": "Nincs jogosultságod ehhez a művelethez.",
+    "notAvailable": "Ez a profil nem elérhető.",
+    "notLoggedInForAction": "Kérjük, ehhez a művelethez jelentkezz be."
+  },
+  "proximity": {
+    "communityMessage": "{{name}} körülbelül {{distance}} km-re van tőled.",
+    "communityTitle": "Közösség a közeledben: {{name}}",
+    "userMessage": "{{name}} körülbelül {{distance}} km-re van tőled.",
+    "userTitle": "Egy tag a közeledben: {{name}}"
+  },
+  "report": {
+    "alreadyReported": "Ezt már jelentetted.",
+    "blockCheckFailed": "Nem sikerült ellenőrizni a blokkolás állapotát. Kérjük, próbáld újra.",
+    "cannotReportSelf": "Nem jelentheted saját magadat.",
+    "fetchFailed": "Nem sikerült betölteni a bejelentéseket. Kérjük, próbáld újra.",
+    "notFound": "Ez a bejelentés nem található.",
+    "statusUpdateFailed": "Nem sikerült frissíteni a bejelentés állapotát. Kérjük, próbáld újra.",
+    "statusUpdated": "A bejelentés állapotát frissítettük.",
+    "submitFailed": "Nem sikerült elküldeni a jelentésedet. Kérjük, próbáld újra.",
+    "submitted": "Köszönjük. A jelentésedet elküldtük.",
+    "unblockFailed": "Nem sikerült feloldani a blokkolást. Kérjük, próbáld újra.",
+    "userNotBlocked": "Ez a személy nincs blokkolva.",
+    "userUnblocked": "A blokkolást feloldottad."
+  },
+  "research": {
+    "memberNotInvitable": "Ennek a személynek már van aktív tagsága vagy nyitott meghívása."
+  },
+  "user": {
+    "accountDeleted": "A fiókod törölve lett.",
+    "algorithmicMatchingDisabled": "Az algoritmikus összekapcsolás ki van kapcsolva.",
+    "algorithmicMatchingEnabled": "Az algoritmikus összekapcsolás be van kapcsolva.",
+    "blockFailed": "Nem sikerült letiltani ezt a tagot. Kérjük, próbáld újra.",
+    "blocked": "A tag le lett tiltva.",
+    "cancelFailed": "Nem sikerült visszavonni az ütemezett törlést. Kérjük, próbáld újra.",
+    "defaultName": "Egy Changemappers-tag",
+    "deleteFailed": "Nem sikerült törölni a fiókodat. Kérjük, próbáld újra.",
+    "deletionCancelled": "Az ütemezett törlés vissza lett vonva.",
+    "deletionScheduleFailed": "Nem sikerült ütemezni a törlést. Kérjük, próbáld újra.",
+    "deletionScheduled": "A fiókod törlése {{days}} nap múlva indul. Az alábbi hivatkozással visszavonhatod a törlést.",
+    "exportFailed": "Nem sikerült elkészíteni az adatexportot. Kérjük, próbáld újra.",
+    "exportReady": "Az adatexportod elkészült.",
+    "idRequired": "Felhasználóazonosító szükséges.",
+    "invalidConfirmation": "A megerősítés nem egyezett. Kérjük, próbáld újra.",
+    "notFound": "Nem találjuk ezt a tagot.",
+    "processingRestricted": "Az adataid kezelése korlátozva lett.",
+    "processingRestrictionLifted": "Az adataid kezelésére vonatkozó korlátozás fel lett oldva.",
+    "recentFetchFailed": "Nem sikerült betölteni a legújabb tagokat. Kérjük, próbáld újra.",
+    "sensitiveMatchingDisabled": "Az érzékeny adatokon alapuló összekapcsolás ki van kapcsolva.",
+    "stepUpRequired": "A biztonságod érdekében kérjük, erősítsd meg a személyazonosságodat a fiók törlése előtt."
+  },
+  "socialIssue": {
+    "dispute": {
+      "issueClosed": "Ez a probléma lezárult, ezért már nem fogad javítási javaslatokat.",
+      "tooManyProposals": "Túl sok javítási javaslat. Próbáld újra később.",
+      "tooManyResolutions": "Túl sok javaslat-elbírálás. Próbáld újra később."
+    }
+  }
+}

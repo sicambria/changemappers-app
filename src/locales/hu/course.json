@@ -1,0 +1,18 @@
+{
+  "title": "Kurzusok",
+  "description": "Online kurzusok changemakereknek",
+  "noCourses": "Még nincs publikált kurzus.",
+  "heroBadge": "Önálló tempójú online tanulás",
+  "viewCourse": "Kurzus megtekintése",
+  "statsLine": "{{modules}} modul · {{enrolled}} résztvevő",
+  "enroll": "Jelentkezem",
+  "enrolled": "Jelentkezve",
+  "enrollFailed": "A jelentkezés nem sikerült. Próbáld újra.",
+  "markComplete": "Késznek jelölöm",
+  "completed": "Kész",
+  "progressFailed": "A haladás mentése nem sikerült. Próbáld újra.",
+  "requestCertificate": "Tanúsítvány kérése",
+  "certificateReady": "Tanúsítvány kész",
+  "downloadCertificate": "Tanúsítvány letöltése",
+  "certificateFailed": "A kérés nem sikerült. Próbáld újra."
+}

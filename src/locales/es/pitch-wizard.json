@@ -1,0 +1,197 @@
+{
+  "picker": {
+    "title": "¿Cómo estás cambiando el mundo?",
+    "subtitle": "Elige el enfoque que mejor describe tu iniciativa. Esto determina las preguntas que hacemos y el marco que utilizamos.",
+    "start": "Empezar"
+  },
+  "presets": {
+    "socialStartup": {
+      "title": "Startup social",
+      "description": "Una empresa que combina el pensamiento lean startup con marcos regenerativos y socio-ecológicos. Construyendo algo nuevo para resolver un problema sistémico."
+    },
+    "localCommunity": {
+      "title": "Iniciativa comunitaria",
+      "description": "Cambio desde la base para una comunidad que ha enfrentado injusticia social. Arraigada en la experiencia vivida y en la transformación a largo plazo."
+    },
+    "crossBorder": {
+      "title": "Iniciativa transfronteriza",
+      "description": "Una iniciativa de gran alcance que abarca regiones o países, requiriendo coordinación multipartidaria y cambio sistémico a escala."
+    },
+    "policyFeedback": {
+      "title": "Política y legislación",
+      "description": "Retroalimentación compleja o propuestas a organismos gubernamentales — cambios legislativos, reforma regulatoria o iniciativas de política pública."
+    }
+  },
+  "fields": {
+    "name": "Nombre de la iniciativa",
+    "summary": "Resumen en una oración",
+    "location": "Ubicación principal",
+    "localContext": "Contexto local",
+    "systemicChallenge": "Desafío sistémico",
+    "vision": "Visión",
+    "rdgTags": "Objetivos regenerativos",
+    "topicTags": "Etiquetas temáticas",
+    "stage": "Etapa actual",
+    "expectedOutcomes": "Resultados esperados",
+    "teamDescription": "Equipo",
+    "experience": "Experiencia relevante",
+    "evidenceLinks": "Evidencias",
+    "mainObstacles": "Obstáculos principales",
+    "needsFunding": "Necesita financiamiento",
+    "needsPartners": "Busca socios",
+    "needsVolunteers": "Busca voluntarios",
+    "callToAction": "Llamada a la acción",
+    "protocolLabels": "Etiquetas de protocolo",
+    "selectPlaceholder": "Seleccionar…",
+    "tagsPlaceholder": "Escribe y pulsa Enter",
+    "removeTag": "Quitar {{tag}}"
+  },
+  "steps": {
+    "name": {
+      "mentor": "El nombre de tu iniciativa suele ser lo primero que ve un posible colaborador. Hazlo específico y orientado a la acción — diles qué estás haciendo, no solo qué te importa."
+    },
+    "summary": {
+      "mentor": "Una sola oración clara que capture la esencia. Si no puedes explicarlo en una oración, la idea puede necesitar más claridad. Este es el gancho que hace que la gente quiera saber más.",
+      "mentorPolicy": "Enmarca tu propuesta en una oración que un responsable de políticas pueda entender de inmediato. La claridad aquí determina si tu trabajo será leído."
+    },
+    "location": {
+      "mentor": "¿Dónde está arraigada esta iniciativa? La especificidad genera credibilidad — los financiadores y socios quieren conocer el contexto geográfico.",
+      "mentorCommunity": "¿Dónde vive tu comunidad? Ser específico sobre el lugar indica que comprendes las realidades locales y no hablas en abstracto.",
+      "mentorCrossBorder": "Indica la región o país principal, luego menciona los demás en contexto. El trabajo transfronterizo necesita una base de operaciones clara."
+    },
+    "localContext": {
+      "mentor": "¿Qué necesita entender alguien sobre este lugar y comunidad para comprender por qué esta iniciativa importa aquí? El contexto crea resonancia.",
+      "mentorCommunity": "Describe la historia de injusticia o exclusión que hace necesaria esta iniciativa. Aquí tu experiencia vivida habla más fuerte que cualquier credencial.",
+      "mentorCrossBorder": "Describe el contexto regional que abarca fronteras — el desafío compartido que hace necesaria la colaboración entre territorios.",
+      "mentorPolicy": "¿A qué panorama político o regulatorio responde tu propuesta? Ancla tu propuesta en el contexto existente."
+    },
+    "systemicChallenge": {
+      "mentor": "Describe la causa raíz — no solo el síntoma — del problema que estás abordando. Aquí vive la resonancia emocional: la brecha entre lo que es y lo que debería ser.",
+      "mentorCommunity": "¿Qué condiciones estructurales — políticas, económicas, históricas — crearon la situación que enfrenta tu comunidad? Nombra el sistema, no solo el dolor.",
+      "mentorPolicy": "¿Qué falla sistémica en la política o la ley existente aborda esta propuesta? Sé preciso sobre dónde falla el sistema."
+    },
+    "vision": {
+      "mentor": "¿Cómo se ve el éxito en 10 años? Una visión vívida ayuda a las personas a entender hacia qué están construyendo — y si quieren unirse a ti.",
+      "mentorCommunity": "¿Cómo se ve tu comunidad cuando ha sanado y prosperado? Describe el mundo hacia el que trabajas, no solo la ausencia del problema.",
+      "mentorPolicy": "¿Qué cambia cuando tu propuesta se implementa? Describe la diferencia concreta en la vida de las personas, no el lenguaje de la política."
+    },
+    "rdgTags": {
+      "mentor": "Vincular tu trabajo a los Objetivos de Desarrollo Regenerativo muestra que comprendes el panorama más amplio. Los financiadores e iniciativas afines los usan para encontrarse — elige hasta 5 que realmente encajen."
+    },
+    "topicTags": {
+      "mentor": "Añade etiquetas para ayudar a la gente a descubrir tu iniciativa. Usa términos de taxonomía existentes o crea descriptores específicos. Hasta 5 etiquetas. Este paso es opcional."
+    },
+    "stage": {
+      "mentor": "¿Dónde estás en el camino? La honestidad sobre tu etapa ayuda a los colaboradores a calibrar qué tipo de apoyo es más útil ahora.",
+      "mentorStartup": "El pensamiento lean valora saber dónde estás en el ciclo construir-medir-aprender. Estar en la etapa de idea no es una debilidad — es claridad.",
+      "mentorPolicy": "¿Estás en fase de investigación, un borrador de propuesta o una campaña activa? La etapa ayuda a los interesados a saber cómo involucrarse."
+    },
+    "expectedOutcomes": {
+      "mentor": "¿Qué cambios específicos y observables producirá tu trabajo? Los resultados concretos generan credibilidad ante financiadores y socios.",
+      "mentorCommunity": "¿Qué cambiará de manera medible en tu comunidad? Enfócate en los resultados que importan a las personas directamente afectadas, no en indicadores que lucen bien en un informe.",
+      "mentorPolicy": "¿Qué cambio político o regulatorio resultará? Sé específico sobre el texto, el alcance y el cronograma."
+    },
+    "teamDescription": {
+      "mentor": "Quiénes son importa tanto como lo que propones. Compartir la experiencia vivida de tu equipo con este desafío genera confianza antes de que nadie haya visto tus resultados.",
+      "mentorCommunity": "Describe a los miembros de la comunidad detrás de esta iniciativa. La credibilidad aquí viene de la proximidad al problema, no de las credenciales."
+    },
+    "mainObstacles": {
+      "mentor": "¿Qué se interpone entre tú y el éxito? Nombrar los obstáculos con honestidad demuestra pensamiento estratégico — muestra que entiendes el panorama, no solo el escenario ideal.",
+      "mentorPolicy": "¿Qué barreras políticas, institucionales o de recursos dificultan esta propuesta? Reconocerlas demuestra que has pensado en la implementación."
+    },
+    "needs": {
+      "mentor": "Ser claro sobre lo que necesitas facilita que los colaboradores adecuados den un paso adelante. Selecciona todo lo que aplique.",
+      "funding": "Necesita financiamiento",
+      "partners": "Busca socios de implementación",
+      "volunteers": "Busca voluntarios"
+    },
+    "callToAction": {
+      "mentor": "¿Qué quieres que alguien haga después de leer tu propuesta? Una solicitud específica y concreta genera acción. Una solicitud vaga genera buena voluntad y nada más.",
+      "mentorPolicy": "¿Qué quieres que hagan los responsables de políticas, defensores o ciudadanos? Una solicitud específica impulsa la acción."
+    },
+    "protocolLabels": {
+      "mentor": "Si esta iniciativa involucra conocimiento indígena o datos comunitarios, añade las etiquetas de protocolo de Conocimiento Tradicional o Biocultural apropiadas. Este paso es opcional pero importante si aplica."
+    }
+  },
+  "highlight": {
+    "trust": "Construyendo confianza",
+    "clarity": "Creando claridad",
+    "credibility": "Estableciendo credibilidad",
+    "resonance": "Resonancia emocional"
+  },
+  "step": {
+    "optional": "Opcional — puedes omitir este paso"
+  },
+  "nav": {
+    "back": "← Atrás",
+    "next": "Siguiente →",
+    "stepOf": "Paso {{current}} de {{total}}"
+  },
+  "errors": {
+    "required": "Este campo es obligatorio",
+    "selectOne": "Por favor selecciona al menos una opción"
+  },
+  "preview": {
+    "title": "Revisa tu propuesta",
+    "edit": "Editar",
+    "saveDraft": "Guardar como borrador",
+    "savePublish": "Guardar y publicar",
+    "saving": "Guardando…"
+  },
+  "research": {
+    "title": "Profundiza tu investigación",
+    "note": "Copia este prompt en cualquier herramienta de investigación profunda (Perplexity, ChatGPT, Claude) para encontrar evidencias, precedentes y comunidades de expertos relevantes para tu iniciativa.",
+    "badge": "Opcional — muy recomendado",
+    "copy": "Copiar prompt",
+    "copied": "¡Copiado!"
+  },
+  "adversarial": {
+    "title": "Pon a prueba tu propuesta",
+    "note": "Las propuestas más sólidas han sido probadas por una voz crítica antes de hacerse públicas. Usa este prompt para encontrar puntos ciegos, supuestos débiles y contraargumentos — luego fortalece tu propuesta en respuesta."
+  },
+  "shell": {
+    "done": "Tu propuesta ha sido guardada."
+  },
+  "options": {
+    "stage": [
+      { "value": "IDEA", "label": "Idea" },
+      { "value": "RESEARCH", "label": "Investigación" },
+      { "value": "PROTOTYPE", "label": "Prototipo" },
+      { "value": "PILOT", "label": "Piloto" },
+      { "value": "OPERATING", "label": "En operación" },
+      { "value": "SCALING", "label": "Escalando" }
+    ],
+    "protocolLabels": [
+      { "value": "TK_NOTICE", "label": "Aviso TK" },
+      { "value": "TK_ATTRIBUTION", "label": "Atribución TK" },
+      { "value": "BC_NOTICE", "label": "Aviso BC" },
+      { "value": "BC_PROVENANCE", "label": "Procedencia BC" }
+    ]
+  },
+  "patterns": {
+    "title": "Patrones de cambio que podrían encajar con tu propuesta",
+    "note": "Sugeridos a partir de las palabras de tu propuesta. Un punto de partida para investigar, no un veredicto.",
+    "learnMore": "Explorar todos los patrones de cambio"
+  },
+  "related": {
+    "title": "Propuestas relacionadas",
+    "note": "Propuestas publicadas que comparten un objetivo o tema con la tuya. Vale la pena verlas antes de guardar.",
+    "filterNeed": "Necesidades",
+    "filterStage": "Etapa",
+    "all": "Todas",
+    "needFunding": "Financiación",
+    "needPartners": "Socios",
+    "needVolunteers": "Voluntarios",
+    "view": "Ver propuesta completa",
+    "message": "Enviar mensaje",
+    "empty": "Ninguna propuesta relacionada coincide con estos filtros.",
+    "stage": {
+      "IDEA": "Idea",
+      "RESEARCH": "Investigación",
+      "PROTOTYPE": "Prototipo",
+      "PILOT": "Piloto",
+      "OPERATING": "En funcionamiento",
+      "SCALING": "Escalando"
+    }
+  }
+}
